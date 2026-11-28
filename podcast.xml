@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 23:58:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:25:52 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 28 November 2026</title>
+      <description>Four good things: New Zealand Marks a Decade of Sending Seeds to the Arctic Doomsday Vault; Tiny Light-Powered Robots Carry Brain Cancer Drugs Across the Blood-Brain Barrier in Mice; Virtual Volunteer Vending Machine in Tulsa Lets Anyone in the US Help Homeless People by Video Call; First Indigenous Tech Summit Brings Over 300 Leaders to Wellington</description>
+      <itunes:summary>Four good things: New Zealand Marks a Decade of Sending Seeds to the Arctic Doomsday Vault; Tiny Light-Powered Robots Carry Brain Cancer Drugs Across the Blood-Brain Barrier in Mice; Virtual Volunteer Vending Machine in Tulsa Lets Anyone in the US Help Homeless People by Video Call; First Indigenous Tech Summit Brings Over 300 Leaders to Wellington</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-11-28</guid>
+      <pubDate>Sat, 28 Nov 2026 22:25:30 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-28/happy-news-2026-11-28.mp3" length="2871303" type="audio/mpeg" />
+      <itunes:duration>0:05:59</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 27 November 2026</title>
       <description>Six good things: Leatherback Turtles That Cross the Pacific to New Zealand Are Slowly Recovering, Satellite Study Finds; Bangladesh and India Ban Paraquat, a Pesticide Linked to Suicide; Voyaging Waka Gather in Northland to Pass On Traditional Navigation Knowledge; Texas Community Surprises Thanksgiving Cook Who Feeds 2,000 With a New Car</description>
@@ -298,18 +310,6 @@
       <pubDate>Thu, 29 Oct 2026 20:56:21 +0000</pubDate>
       <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-10-29/happy-news-2026-10-29.mp3" length="3691622" type="audio/mpeg" />
       <itunes:duration>0:07:41</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Happy News — 28 October 2026</title>
-      <description>Four good things: Boat Crew Rescues Exhausted Kangaroo Found Swimming Two Miles Off South Australia; Daily Fibre Supplement Eased Knee Arthritis Pain and Boosted Grip Strength in Trial; Six New Calves Lift a Sacred Mekong Irrawaddy Dolphin Population to 118; New Certification Scheme Rewards Solar Farms That Become Havens for Wildlife</description>
-      <itunes:summary>Four good things: Boat Crew Rescues Exhausted Kangaroo Found Swimming Two Miles Off South Australia; Daily Fibre Supplement Eased Knee Arthritis Pain and Boosted Grip Strength in Trial; Six New Calves Lift a Sacred Mekong Irrawaddy Dolphin Population to 118; New Certification Scheme Rewards Solar Farms That Become Havens for Wildlife</itunes:summary>
-      <link>https://www.onato.com/happy-news/</link>
-      <guid isPermaLink="false">happy-news-2026-10-28</guid>
-      <pubDate>Wed, 28 Oct 2026 20:50:08 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-10-28/happy-news-2026-10-28.mp3" length="2550262" type="audio/mpeg" />
-      <itunes:duration>0:05:19</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
