@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 22:25:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 22:30:28 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 29 November 2026</title>
+      <description>Two good things: Species Down to Their Last 50 Animals Can Recover, Study of 141 Birds and Mammals Finds; Hannah Gapes of Rotorua Wins the NCAA Division I Cross Country Title</description>
+      <itunes:summary>Two good things: Species Down to Their Last 50 Animals Can Recover, Study of 141 Birds and Mammals Finds; Hannah Gapes of Rotorua Wins the NCAA Division I Cross Country Title</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 22:30:13 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-29/happy-news-2026-11-29.mp3" length="1356056" type="audio/mpeg" />
+      <itunes:duration>0:02:49</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 28 November 2026</title>
       <description>Four good things: New Zealand Marks a Decade of Sending Seeds to the Arctic Doomsday Vault; Tiny Light-Powered Robots Carry Brain Cancer Drugs Across the Blood-Brain Barrier in Mice; Virtual Volunteer Vending Machine in Tulsa Lets Anyone in the US Help Homeless People by Video Call; First Indigenous Tech Summit Brings Over 300 Leaders to Wellington</description>
@@ -298,18 +310,6 @@
       <pubDate>Fri, 30 Oct 2026 20:28:13 +0000</pubDate>
       <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-10-30/happy-news-2026-10-30.mp3" length="2399716" type="audio/mpeg" />
       <itunes:duration>0:05:00</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Happy News — 29 October 2026</title>
-      <description>Six good things: Russell Nears Becoming the First Pest-Free Town on Mainland New Zealand; Namibia's Lion Rangers Use Smartphones and Ancient Tracking Skills to Protect Desert Lions; Scientists Recreate the Colour-Changing Glass of the Roman Lycurgus Cup; Fernbird Returns to Wellington Region for the First Time in About 70 Years</description>
-      <itunes:summary>Six good things: Russell Nears Becoming the First Pest-Free Town on Mainland New Zealand; Namibia's Lion Rangers Use Smartphones and Ancient Tracking Skills to Protect Desert Lions; Scientists Recreate the Colour-Changing Glass of the Roman Lycurgus Cup; Fernbird Returns to Wellington Region for the First Time in About 70 Years</itunes:summary>
-      <link>https://www.onato.com/happy-news/</link>
-      <guid isPermaLink="false">happy-news-2026-10-29</guid>
-      <pubDate>Thu, 29 Oct 2026 20:56:21 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-10-29/happy-news-2026-10-29.mp3" length="3691622" type="audio/mpeg" />
-      <itunes:duration>0:07:41</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

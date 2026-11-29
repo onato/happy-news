@@ -1,6 +1,32 @@
 {
   "episodes": [
     {
+      "date": "2026-11-29",
+      "title": "Happy News \u2014 29 November 2026",
+      "runKey": "2026-11-29T22:45:00Z",
+      "published": "2026-11-29T22:30:13Z",
+      "duration": 169.36,
+      "bytes": 1356056,
+      "storyCount": 2,
+      "guid": "happy-news-2026-11-29",
+      "summary": "Two good things: Species Down to Their Last 50 Animals Can Recover, Study of 141 Birds and Mammals Finds; Hannah Gapes of Rotorua Wins the NCAA Division I Cross Country Title",
+      "chapters": [
+        {
+          "url": "https://news.mongabay.com/short-article/2026/11/species-down-to-the-last-50-animals-can-recover-but-rarely-without-help/",
+          "headline": "Species Down to Their Last 50 Animals Can Recover, Study of 141 Birds and Mammals Finds",
+          "start": 8.36,
+          "duration": 93.98
+        },
+        {
+          "url": "https://www.rnz.co.nz/news/sport/2727379/new-zealand-athlete-wins-ncaa-title",
+          "headline": "Hannah Gapes of Rotorua Wins the NCAA Division I Cross Country Title",
+          "start": 102.34,
+          "duration": 64.1
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-29/happy-news-2026-11-29.mp3"
+    },
+    {
       "date": "2026-11-28",
       "title": "Happy News \u2014 28 November 2026",
       "runKey": "2026-11-28T22:40:00Z",
@@ -777,57 +803,7 @@
         }
       ],
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-10-30/happy-news-2026-10-30.mp3"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "Happy News \u2014 29 October 2026",
-      "runKey": "2026-10-29T21:05:00Z",
-      "published": "2026-10-29T20:56:21Z",
-      "duration": 461.22,
-      "bytes": 3691622,
-      "storyCount": 6,
-      "guid": "happy-news-2026-10-29",
-      "summary": "Six good things: Russell Nears Becoming the First Pest-Free Town on Mainland New Zealand; Namibia's Lion Rangers Use Smartphones and Ancient Tracking Skills to Protect Desert Lions; Scientists Recreate the Colour-Changing Glass of the Roman Lycurgus Cup; Fernbird Returns to Wellington Region for the First Time in About 70 Years",
-      "chapters": [
-        {
-          "url": "https://www.rnz.co.nz/news/environment/2211834/russell-on-the-cusp-of-becoming-first-mainland-town-to-achieve-pest-free-status",
-          "headline": "Russell Nears Becoming the First Pest-Free Town on Mainland New Zealand",
-          "start": 7.62,
-          "duration": 102.1
-        },
-        {
-          "url": "https://www.positive.news/society/smartphones-ancient-tracking-skills-and-a-future-for-desert-lions/",
-          "headline": "Namibia's Lion Rangers Use Smartphones and Ancient Tracking Skills to Protect Desert Lions",
-          "start": 109.72,
-          "duration": 79.04
-        },
-        {
-          "url": "https://www.theguardian.com/science/2026/oct/25/scientists-rediscover-ancient-roman-colour-changing-glass",
-          "headline": "Scientists Recreate the Colour-Changing Glass of the Roman Lycurgus Cup",
-          "start": 188.76,
-          "duration": 65.38
-        },
-        {
-          "url": "https://www.rnz.co.nz/news/environment/2102490/native-bird-spotted-in-wellington-for-first-time-in-about-70-years",
-          "headline": "Fernbird Returns to Wellington Region for the First Time in About 70 Years",
-          "start": 254.14,
-          "duration": 75.12
-        },
-        {
-          "url": "https://www.rnz.co.nz/news/environment/2070708/no-traces-of-rats-found-in-part-of-raukumara-forest-where-population-of-kiwi-live",
-          "headline": "No Rats Found in Rauk\u016bmara Forest Block Where Kiwi Live After Iwi-Led Pest Control",
-          "start": 329.26,
-          "duration": 76.62
-        },
-        {
-          "url": "https://www.rnz.co.nz/news/environment/2059882/hundreds-of-critically-endangered-nz-weevils-released-back-into-the-wild",
-          "headline": "Hundreds of Critically Endangered Canterbury Knobbled Weevils Released After Lab Breeding",
-          "start": 405.88,
-          "duration": 52.8
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-10-29/happy-news-2026-10-29.mp3"
     }
   ],
-  "updated": "2026-11-28T22:25:52Z"
+  "updated": "2026-11-29T22:30:28Z"
 }
