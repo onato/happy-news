@@ -1,6 +1,28 @@
 {
-  "updated": "2026-11-28T22:40:00Z",
+  "updated": "2026-11-29T22:45:00Z",
   "stories": [
+    {
+      "headline": "Hannah Gapes of Rotorua Wins the NCAA Division I Cross Country Title",
+      "summary": "Rotorua runner Hannah Gapes, racing for North Carolina State, won the NCAA Division I women's cross country championship in Indiana. She is only the second New Zealander to take the title and finished an unbeaten season.",
+      "narrative": "A young runner from Rotorua has won one of American collegiate sport's biggest titles. Hannah Gapes, who runs for North Carolina State, took the women's 6 kilometre race at the NCAA Division I Cross Country Championships in Terre Haute, Indiana.\n\nShe crossed the line in 18 minutes 44 seconds, more than seven seconds clear of the runner-up from South Carolina. It was her final NCAA cross country race, and it capped a season in which she did not lose once.\n\nThe win puts her in rare company. She is only the second New Zealander to win the title, and the first since Kim Smith won on the very same course twenty-two years ago. Her winning time also beat the course record she had set herself in October.\n\nAfterwards she said it was hard to put into words the joy of winning. Three other New Zealand women ran in the same race, from Auckland, Christchurch and Whangārei, a sign of how many Kiwi distance runners are making their way through the American college system.",
+      "url": "https://www.rnz.co.nz/news/sport/2727379/new-zealand-athlete-wins-ncaa-title",
+      "source": "RNZ",
+      "published": "2026-11-21T21:22:00Z",
+      "category": "Culture",
+      "added": "2026-11-29T22:45:00Z",
+      "image": "https://media.rnztools.nz/rnz/image/upload/s--oi8__8rS--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JES8VL_HannahGapes_Credit_Justin_Britton___Athletics_NZ_JPG"
+    },
+    {
+      "headline": "Species Down to Their Last 50 Animals Can Recover, Study of 141 Birds and Mammals Finds",
+      "summary": "A Monash University-led study found that 61% of bird and mammal species that fell below 50 individuals and received direct conservation help recovered to at least 100. Species left alone mostly did not, which shows that giving up on tiny populations is a mistake.",
+      "narrative": "New research suggests that a species reduced to a few dozen animals is far from a lost cause. A team led by Donal Smith at Monash University looked at 141 bird and mammal species whose wild populations dropped below 50 individuals at some point since 1950.\n\nOf the 51 species that received direct help, such as predator control, habitat restoration, captive breeding or moving animals to safer places, 31 climbed back to at least 100 individuals. Only six of them went extinct.\n\nThe contrast with the species left to fend for themselves was stark. Of 90 species with no direct intervention, just two reached 100 animals, while 33 died out.\n\nThe approach that worked best combined removing the cause of the decline, like introduced predators or habitat loss, with actively boosting numbers. Among the recoveries, the median time to reach 100 animals was 18 years, so patience matters. The authors note they cannot be sure how much of the recovery was caused by the help, since easier cases may have been the ones helped.\n\nStill, the message is hopeful: population size alone should not decide whether we give up on a species. The Lord Howe woodhen, for instance, went from about 23 birds in the late 1970s to more than 1,600 today.",
+      "url": "https://news.mongabay.com/short-article/2026/11/species-down-to-the-last-50-animals-can-recover-but-rarely-without-help/",
+      "source": "Mongabay",
+      "published": "2026-11-25T00:00:00Z",
+      "category": "Environment",
+      "added": "2026-11-29T22:45:00Z",
+      "image": "https://mongabay-images.s3.amazonaws.com/rhett/Rhett_20231031_201425828_sq.jpg"
+    },
     {
       "headline": "New Zealand Marks a Decade of Sending Seeds to the Arctic Doomsday Vault",
       "summary": "New Zealand is sending 300 more seed samples from its Palmerston North genebank to Norway's Svalbard Global Seed Vault, ten years after it first contributed. The genebank holds about 180,000 unique seed varieties as insurance for the world's food supply.",
@@ -2107,27 +2129,6 @@
       "published": "2026-09-21T00:00:00Z",
       "category": "Science",
       "added": "2026-09-23T19:33:24Z"
-    },
-    {
-      "headline": "Auckland Researchers Find a Treatment Window to Protect Premature Babies' Brains After Bleeds",
-      "summary": "University of Auckland researchers have found that brain injury after a bleed in premature babies develops more slowly than previously believed, opening a window in which an existing iron-removing drug, deferoxamine, could limit lasting damage. The condition affects around one in five babies born before 32 weeks and roughly 173 babies in New Zealand each year, and currently has no direct treatment.",
-      "narrative": "Brain bleeds are one of the more common and serious complications of being born very early, affecting close to one in five babies born before 32 weeks of pregnancy, and in New Zealand alone accounting for around 173 diagnoses a year. When they cause lasting damage, that damage can mean cerebral palsy, learning difficulties or cognitive impairment for life. Despite how common the problem is, there has been no treatment aimed directly at preventing the brain injury that follows a bleed, only supportive care while doctors wait to see how badly a baby is affected.\n\nWork led by Dr Simerdeep Dhillon at the University of Auckland, under the supervision of Professor Laura Bennett, Associate Professor Joanne Davidson and the late Professor Alistair Gunn, has now identified a possible way in. The team's research shows that the injury that follows a brain bleed does not happen all at once; it unfolds more slowly than doctors previously assumed, driven substantially by iron released as blood breaks down in brain tissue, which in turn fuels inflammation and progressive damage. That slower timeline matters because it implies there is a window, after the bleed itself but before the worst of the injury sets in, during which intervention could still make a difference.\n\nInto that window, the researchers are testing deferoxamine, a drug already approved for treating iron overload in other medical conditions, to see whether removing the excess iron early can blunt the inflammatory cascade and reduce the resulting brain damage. In preclinical trials, the approach has already shown it can lower inflammation and limit injury, promising enough results to justify pushing the work toward eventual clinical trials in premature babies themselves. Alongside the drug trials, the team is also examining physiological signals, changes in blood pressure, heart rate and brain activity patterns, that might let clinicians spot a bleed earlier than they currently can, since earlier detection would make any treatment more effective.\n\nThe Neurological Foundation has backed Dhillon with a Senior Research Fellowship worth $341,924, part of nearly $470,000 in combined funding for the wider research programme. It is the kind of funding that will not produce an approved treatment overnight, but it targets a genuine gap: a common, serious complication of premature birth that has, until now, had no direct way to intervene once it happens.\n\nFor families facing a premature birth, the prospect of a treatment aimed specifically at limiting brain injury after a bleed, rather than simply monitoring for it, would mark a real shift from a field where, for decades, watching and waiting has been the only option.",
-      "url": "https://www.auckland.ac.nz/en/news/2026/09/18/research-tackles-preterm-babies-brain-bleeds.html",
-      "source": "University of Auckland",
-      "published": "2026-09-18T00:00:00Z",
-      "category": "Health",
-      "added": "2026-09-23T19:33:24Z"
-    },
-    {
-      "headline": "The Number of Young Britons Not in Work or Education Falls Below a Million",
-      "summary": "New UK figures show 981,000 young people aged 16-24 were NEET (not in education, employment or training) between April and June, 30,000 fewer than the previous quarter and the first time the total has dropped below a million in recent years. Targeted local programmes combining personalised support with relationship-building are being credited with much of the improvement.",
-      "narrative": "The UK has long had one of the highest rates in Europe of young people who are neither working nor studying, a group officially labelled NEET, not in education, employment or training. New government figures covering April to June show that count falling to 981,000 sixteen-to-24-year-olds, down 30,000 on the previous quarter and enough to push the NEET rate down from 13.5 percent to 13 percent. It is a modest-sounding shift in percentage terms, but it means tens of thousands of young people who were stuck outside both education and the workforce found a way back in over a single quarter.\n\nWhat makes the number encouraging rather than just a statistical blip is what is driving it. Surveys of NEET young people themselves found that 84 percent actively wanted to work or study, undercutting the common assumption that disengagement reflects a lack of interest. The real barriers, researchers found, tend to be practical and personal: poor mental health, caring responsibilities at home, and a labour market that has seen the number of accessible entry-level 'starter' jobs shrink by nearly half over the past decade.\n\nLocal programmes built around those specific barriers are showing results well above the national average. The East Midlands Youth Guarantee Trailblazer, one of several pilots combining one-on-one support with sustained relationship-building rather than one-off job-matching, moved 74 percent of its participants into employment, education or training, a striking success rate for a population that mainstream services often struggle to reach. Scotland's Youth Jobs Guarantee and Stockport's Work & Skills Fund follow a similar model, pairing practical support with the kind of consistent human contact that turns out to matter as much as the job listings themselves.\n\nNational policy has moved to back these local efforts financially, with a Youth Jobs Grant offering employers up to £3,000 to take on a young hire, alongside a wider Jobs Guarantee programme aimed at making sure a route into work exists for anyone who wants one. None of this solves the underlying shortage of entry-level jobs, which remains a structural problem the funding alone cannot fix.\n\nStill, a million fewer young people locked out of both classrooms and workplaces than there might otherwise have been is a concrete result, not a projection, and it suggests that support built around relationships and individual circumstances, rather than generic job-search advice, is a big part of why the trend is finally moving in the right direction.",
-      "url": "https://www.positive.news/society/number-of-young-people-out-of-work-and-education-falls-below-one-million/",
-      "source": "Positive News",
-      "published": "2026-09-21T00:00:00Z",
-      "category": "Community",
-      "added": "2026-09-23T19:33:24Z",
-      "image": "https://www.positive.news/wp-content/uploads/2026/09/new-one-1800x0-c-center.jpg"
     }
   ]
 }
