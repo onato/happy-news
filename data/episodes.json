@@ -1,6 +1,38 @@
 {
   "episodes": [
     {
+      "date": "2026-12-01",
+      "title": "Happy News \u2014 1 December 2026",
+      "runKey": "2026-12-01T06:45:00Z",
+      "published": "2026-12-01T06:29:00Z",
+      "duration": 252.34,
+      "bytes": 2020338,
+      "storyCount": 3,
+      "guid": "happy-news-2026-12-01",
+      "summary": "Three good things: Waipoua Forest's $8m Boardwalk Reopens, Giving Everyone Step-Free Access to Ancient Kauri; 9,000 Hectares of Banks Peninsula Declared Possum-Free as T\u016b\u012b Return to Akaroa; 28 London Black Cabs Take Seriously Ill Children on a Christmas Lights Tour",
+      "chapters": [
+        {
+          "url": "https://www.rnz.co.nz/news/regional/2930417/waipoua-forest-s-living-taonga-accessible-again-as-8m-boardwalk-opens",
+          "headline": "Waipoua Forest's $8m Boardwalk Reopens, Giving Everyone Step-Free Access to Ancient Kauri",
+          "start": 8.22,
+          "duration": 90.9
+        },
+        {
+          "url": "https://www.rnz.co.nz/news/environment/2916698/our-changing-world-removing-possums-from-banks-peninsula",
+          "headline": "9,000 Hectares of Banks Peninsula Declared Possum-Free as T\u016b\u012b Return to Akaroa",
+          "start": 99.12,
+          "duration": 86.64
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
+          "headline": "28 London Black Cabs Take Seriously Ill Children on a Christmas Lights Tour",
+          "start": 185.76,
+          "duration": 63.68
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-01/happy-news-2026-12-01.mp3"
+    },
+    {
       "date": "2026-11-29",
       "title": "Happy News \u2014 29 November 2026",
       "runKey": "2026-11-29T22:45:00Z",
@@ -765,45 +797,7 @@
         }
       ],
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-01/happy-news-2026-11-01.mp3"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "Happy News \u2014 30 October 2026",
-      "runKey": "2026-10-30T09:00:00Z",
-      "published": "2026-10-30T20:28:13Z",
-      "duration": 299.79,
-      "bytes": 2399716,
-      "storyCount": 4,
-      "guid": "happy-news-2026-10-30",
-      "summary": "Four good things: Charity Crowdfunds Millions to Buy 3,800-Hectare Rothbury Estate for Nature; Texas School District Names New Elementary After Beloved Custodian 'Miss Marilyn'; London's Oxford Street Goes Car-Free Along Nearly a Kilometre; Shell by Shell, Volunteers Help Tara-iti Fairy Terns Recover Toward 50 Birds",
-      "chapters": [
-        {
-          "url": "https://www.rnz.co.nz/news/world/2239116/charity-crowdfunds-millions-to-buy-historic-english-estate",
-          "headline": "Charity Crowdfunds Millions to Buy 3,800-Hectare Rothbury Estate for Nature",
-          "start": 7.76,
-          "duration": 91.9
-        },
-        {
-          "url": "https://www.goodnewsnetwork.org/new-texas-school-is-named-for-longtime-janitor-miss-marilyn-watch-her-reaction/",
-          "headline": "Texas School District Names New Elementary After Beloved Custodian 'Miss Marilyn'",
-          "start": 99.66,
-          "duration": 66.68
-        },
-        {
-          "url": "https://www.euronews.com/2026/10/27/londons-most-famous-shopping-street-is-now-pedestrianised",
-          "headline": "London's Oxford Street Goes Car-Free Along Nearly a Kilometre",
-          "start": 166.34,
-          "duration": 58.18
-        },
-        {
-          "url": "https://www.rnz.co.nz/news/environment/2174090/our-changing-world-saving-tara-iti-shell-by-shell",
-          "headline": "Shell by Shell, Volunteers Help Tara-iti Fairy Terns Recover Toward 50 Birds",
-          "start": 224.52,
-          "duration": 72.6
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-10-30/happy-news-2026-10-30.mp3"
     }
   ],
-  "updated": "2026-11-29T22:30:28Z"
+  "updated": "2026-12-01T06:29:19Z"
 }

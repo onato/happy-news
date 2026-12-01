@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 22:30:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:29:19 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 1 December 2026</title>
+      <description>Three good things: Waipoua Forest's $8m Boardwalk Reopens, Giving Everyone Step-Free Access to Ancient Kauri; 9,000 Hectares of Banks Peninsula Declared Possum-Free as Tūī Return to Akaroa; 28 London Black Cabs Take Seriously Ill Children on a Christmas Lights Tour</description>
+      <itunes:summary>Three good things: Waipoua Forest's $8m Boardwalk Reopens, Giving Everyone Step-Free Access to Ancient Kauri; 9,000 Hectares of Banks Peninsula Declared Possum-Free as Tūī Return to Akaroa; 28 London Black Cabs Take Seriously Ill Children on a Christmas Lights Tour</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 06:29:00 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-01/happy-news-2026-12-01.mp3" length="2020338" type="audio/mpeg" />
+      <itunes:duration>0:04:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 29 November 2026</title>
       <description>Two good things: Species Down to Their Last 50 Animals Can Recover, Study of 141 Birds and Mammals Finds; Hannah Gapes of Rotorua Wins the NCAA Division I Cross Country Title</description>
@@ -298,18 +310,6 @@
       <pubDate>Sun, 01 Nov 2026 20:13:00 +0000</pubDate>
       <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-01/happy-news-2026-11-01.mp3" length="1904500" type="audio/mpeg" />
       <itunes:duration>0:03:58</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Happy News — 30 October 2026</title>
-      <description>Four good things: Charity Crowdfunds Millions to Buy 3,800-Hectare Rothbury Estate for Nature; Texas School District Names New Elementary After Beloved Custodian 'Miss Marilyn'; London's Oxford Street Goes Car-Free Along Nearly a Kilometre; Shell by Shell, Volunteers Help Tara-iti Fairy Terns Recover Toward 50 Birds</description>
-      <itunes:summary>Four good things: Charity Crowdfunds Millions to Buy 3,800-Hectare Rothbury Estate for Nature; Texas School District Names New Elementary After Beloved Custodian 'Miss Marilyn'; London's Oxford Street Goes Car-Free Along Nearly a Kilometre; Shell by Shell, Volunteers Help Tara-iti Fairy Terns Recover Toward 50 Birds</itunes:summary>
-      <link>https://www.onato.com/happy-news/</link>
-      <guid isPermaLink="false">happy-news-2026-10-30</guid>
-      <pubDate>Fri, 30 Oct 2026 20:28:13 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-10-30/happy-news-2026-10-30.mp3" length="2399716" type="audio/mpeg" />
-      <itunes:duration>0:05:00</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
