@@ -1,6 +1,32 @@
 {
   "episodes": [
     {
+      "date": "2026-12-02",
+      "title": "Happy News \u2014 2 December 2026",
+      "runKey": "2026-12-02T13:50:00Z",
+      "published": "2026-12-02T13:37:40Z",
+      "duration": 204.61,
+      "bytes": 1638124,
+      "storyCount": 2,
+      "guid": "happy-news-2026-12-02",
+      "summary": "Two good things: Young Parents College Graduates, Including a Mum of Twins, Head Into Nursing, Social Work and More; Kaiteretere Reserve Returned to Descendants of Its Original Owners in Te Tauihu",
+      "chapters": [
+        {
+          "url": "https://www.rnz.co.nz/news/te-manu-korihi/2934790/young-mama-graduate-proving-parenthood-doesn-t-mean-putting-dreams-on-hold",
+          "headline": "Young Parents College Graduates, Including a Mum of Twins, Head Into Nursing, Social Work and More",
+          "start": 8.16,
+          "duration": 95.1
+        },
+        {
+          "url": "https://www.rnz.co.nz/news/te-manu-korihi/2926174/significant-day-kaiteretere-reserve-returned-to-te-here-a-nuku-trust",
+          "headline": "Kaiteretere Reserve Returned to Descendants of Its Original Owners in Te Tauihu",
+          "start": 103.26,
+          "duration": 98.38
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-02/happy-news-2026-12-02.mp3"
+    },
+    {
       "date": "2026-12-01",
       "title": "Happy News \u2014 1 December 2026",
       "runKey": "2026-12-01T06:45:00Z",
@@ -765,39 +791,7 @@
         }
       ],
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-02/happy-news-2026-11-02.mp3"
-    },
-    {
-      "date": "2026-11-01",
-      "title": "Happy News \u2014 1 November 2026",
-      "runKey": "2026-11-01T20:30:00Z",
-      "published": "2026-11-01T20:13:00Z",
-      "duration": 237.9,
-      "bytes": 1904500,
-      "storyCount": 3,
-      "guid": "happy-news-2026-11-01",
-      "summary": "Three good things: Satellite Tags Reveal the Northland and Auckland Harbours Where Green Sea Turtles Feed; High School Fills Entire Football Field With Groceries to Replenish New Jersey Food Banks; Vitamin B5 Supplement Pantethine Eases Psoriasis Symptoms in Early Trial",
-      "chapters": [
-        {
-          "url": "https://www.rnz.co.nz/news/environment/2273474/sea-turtles-favourite-kiwi-hangouts-revealed",
-          "headline": "Satellite Tags Reveal the Northland and Auckland Harbours Where Green Sea Turtles Feed",
-          "start": 7.08,
-          "duration": 92.28
-        },
-        {
-          "url": "https://www.goodnewsnetwork.org/high-school-fills-football-field-with-groceries-for-nj-food-banks/",
-          "headline": "High School Fills Entire Football Field With Groceries to Replenish New Jersey Food Banks",
-          "start": 99.36,
-          "duration": 67.32
-        },
-        {
-          "url": "https://www.goodnewsnetwork.org/b-vitamin-supplement-can-treat-psoriasis/",
-          "headline": "Vitamin B5 Supplement Pantethine Eases Psoriasis Symptoms in Early Trial",
-          "start": 166.68,
-          "duration": 68.68
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-01/happy-news-2026-11-01.mp3"
     }
   ],
-  "updated": "2026-12-01T06:29:19Z"
+  "updated": "2026-12-02T13:37:57Z"
 }

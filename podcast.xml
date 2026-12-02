@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:29:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:37:57 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 2 December 2026</title>
+      <description>Two good things: Young Parents College Graduates, Including a Mum of Twins, Head Into Nursing, Social Work and More; Kaiteretere Reserve Returned to Descendants of Its Original Owners in Te Tauihu</description>
+      <itunes:summary>Two good things: Young Parents College Graduates, Including a Mum of Twins, Head Into Nursing, Social Work and More; Kaiteretere Reserve Returned to Descendants of Its Original Owners in Te Tauihu</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 13:37:40 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-02/happy-news-2026-12-02.mp3" length="1638124" type="audio/mpeg" />
+      <itunes:duration>0:03:25</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 1 December 2026</title>
       <description>Three good things: Waipoua Forest's $8m Boardwalk Reopens, Giving Everyone Step-Free Access to Ancient Kauri; 9,000 Hectares of Banks Peninsula Declared Possum-Free as Tūī Return to Akaroa; 28 London Black Cabs Take Seriously Ill Children on a Christmas Lights Tour</description>
@@ -298,18 +310,6 @@
       <pubDate>Mon, 02 Nov 2026 23:21:58 +0000</pubDate>
       <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-02/happy-news-2026-11-02.mp3" length="3762441" type="audio/mpeg" />
       <itunes:duration>0:07:50</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Happy News — 1 November 2026</title>
-      <description>Three good things: Satellite Tags Reveal the Northland and Auckland Harbours Where Green Sea Turtles Feed; High School Fills Entire Football Field With Groceries to Replenish New Jersey Food Banks; Vitamin B5 Supplement Pantethine Eases Psoriasis Symptoms in Early Trial</description>
-      <itunes:summary>Three good things: Satellite Tags Reveal the Northland and Auckland Harbours Where Green Sea Turtles Feed; High School Fills Entire Football Field With Groceries to Replenish New Jersey Food Banks; Vitamin B5 Supplement Pantethine Eases Psoriasis Symptoms in Early Trial</itunes:summary>
-      <link>https://www.onato.com/happy-news/</link>
-      <guid isPermaLink="false">happy-news-2026-11-01</guid>
-      <pubDate>Sun, 01 Nov 2026 20:13:00 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-01/happy-news-2026-11-01.mp3" length="1904500" type="audio/mpeg" />
-      <itunes:duration>0:03:58</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
