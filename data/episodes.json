@@ -1,6 +1,32 @@
 {
   "episodes": [
     {
+      "date": "2026-12-03",
+      "title": "Happy News \u2014 3 December 2026",
+      "runKey": "2026-12-03T17:55:00Z",
+      "published": "2026-12-03T17:52:56Z",
+      "duration": 205.31,
+      "bytes": 1643671,
+      "storyCount": 2,
+      "guid": "happy-news-2026-12-03",
+      "summary": "Two good things: Oxford Team Finds Solar Material That Loses Electric Charge 75% More Slowly; Potatoes Grow as Well in Simulated Moon Soil as in Earth Soil, Given Worm Compost",
+      "chapters": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+          "headline": "Oxford Team Finds Solar Material That Loses Electric Charge 75% More Slowly",
+          "start": 8.18,
+          "duration": 95.42
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+          "headline": "Potatoes Grow as Well in Simulated Moon Soil as in Earth Soil, Given Worm Compost",
+          "start": 103.6,
+          "duration": 98.76
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-03/happy-news-2026-12-03.mp3"
+    },
+    {
       "date": "2026-12-02",
       "title": "Happy News \u2014 2 December 2026",
       "runKey": "2026-12-02T13:50:00Z",
@@ -741,57 +767,7 @@
         }
       ],
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-03/happy-news-2026-11-03.mp3"
-    },
-    {
-      "date": "2026-11-02",
-      "title": "Happy News \u2014 2 November 2026",
-      "runKey": "2026-11-02T23:30:00Z",
-      "published": "2026-11-02T23:21:58Z",
-      "duration": 470.13,
-      "bytes": 3762441,
-      "storyCount": 6,
-      "guid": "happy-news-2026-11-02",
-      "summary": "Six good things: Southland's Tulip Open Day Draws Thousands and Raises Money for Local Groups; DOC Whale Rescue Teams Free Humpback and First-Ever Southern Right Whale From Fishing Gear; Azores Island Switches Off Streetlights Each October to Guide Young Seabirds to Sea; Rare Arnhem Sheath-Tailed Bat Detected 400 Miles From Its Last Known Home",
-      "chapters": [
-        {
-          "url": "https://dailyencourager.co.nz/multicultural-community-blooms/",
-          "headline": "Southland's Tulip Open Day Draws Thousands and Raises Money for Local Groups",
-          "start": 7.1,
-          "duration": 82.6
-        },
-        {
-          "url": "https://www.rnz.co.nz/news/environment/2305617/our-changing-world-the-tricky-work-of-disentangling-whales",
-          "headline": "DOC Whale Rescue Teams Free Humpback and First-Ever Southern Right Whale From Fishing Gear",
-          "start": 89.7,
-          "duration": 100.52
-        },
-        {
-          "url": "https://www.goodnewsnetwork.org/islands-near-portugal-turn-off-lights-to-protect-seabird-fledglings-every-oct/",
-          "headline": "Azores Island Switches Off Streetlights Each October to Guide Young Seabirds to Sea",
-          "start": 190.22,
-          "duration": 62.48
-        },
-        {
-          "url": "https://www.goodgoodgood.co/articles/endangered-species-microbat-australia",
-          "headline": "Rare Arnhem Sheath-Tailed Bat Detected 400 Miles From Its Last Known Home",
-          "start": 252.7,
-          "duration": 62.66
-        },
-        {
-          "url": "https://www.sciencedaily.com/releases/2026/10/261029072129.htm",
-          "headline": "Over Half of Young Adults With Type 2 Diabetes Reach Remission in Diet and Exercise Trial",
-          "start": 315.36,
-          "duration": 80.04
-        },
-        {
-          "url": "https://www.goodgoodgood.co/articles/buoy-kite-seabirds-fishing-nets",
-          "headline": "Kites and Looming-Eye Buoys Cut Seabird Deaths in Cornish Fishing Nets",
-          "start": 395.4,
-          "duration": 72.18
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-02/happy-news-2026-11-02.mp3"
     }
   ],
-  "updated": "2026-12-02T13:37:57Z"
+  "updated": "2026-12-03T17:53:14Z"
 }

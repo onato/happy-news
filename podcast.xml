@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 13:37:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:53:14 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 3 December 2026</title>
+      <description>Two good things: Oxford Team Finds Solar Material That Loses Electric Charge 75% More Slowly; Potatoes Grow as Well in Simulated Moon Soil as in Earth Soil, Given Worm Compost</description>
+      <itunes:summary>Two good things: Oxford Team Finds Solar Material That Loses Electric Charge 75% More Slowly; Potatoes Grow as Well in Simulated Moon Soil as in Earth Soil, Given Worm Compost</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 17:52:56 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-03/happy-news-2026-12-03.mp3" length="1643671" type="audio/mpeg" />
+      <itunes:duration>0:03:25</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 2 December 2026</title>
       <description>Two good things: Young Parents College Graduates, Including a Mum of Twins, Head Into Nursing, Social Work and More; Kaiteretere Reserve Returned to Descendants of Its Original Owners in Te Tauihu</description>
@@ -298,18 +310,6 @@
       <pubDate>Tue, 03 Nov 2026 21:34:27 +0000</pubDate>
       <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-03/happy-news-2026-11-03.mp3" length="1658092" type="audio/mpeg" />
       <itunes:duration>0:03:27</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Happy News — 2 November 2026</title>
-      <description>Six good things: Southland's Tulip Open Day Draws Thousands and Raises Money for Local Groups; DOC Whale Rescue Teams Free Humpback and First-Ever Southern Right Whale From Fishing Gear; Azores Island Switches Off Streetlights Each October to Guide Young Seabirds to Sea; Rare Arnhem Sheath-Tailed Bat Detected 400 Miles From Its Last Known Home</description>
-      <itunes:summary>Six good things: Southland's Tulip Open Day Draws Thousands and Raises Money for Local Groups; DOC Whale Rescue Teams Free Humpback and First-Ever Southern Right Whale From Fishing Gear; Azores Island Switches Off Streetlights Each October to Guide Young Seabirds to Sea; Rare Arnhem Sheath-Tailed Bat Detected 400 Miles From Its Last Known Home</itunes:summary>
-      <link>https://www.onato.com/happy-news/</link>
-      <guid isPermaLink="false">happy-news-2026-11-02</guid>
-      <pubDate>Mon, 02 Nov 2026 23:21:58 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-02/happy-news-2026-11-02.mp3" length="3762441" type="audio/mpeg" />
-      <itunes:duration>0:07:50</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
