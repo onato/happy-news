@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-02T13:50:00Z",
+  "updated": "2026-12-03T17:55:00Z",
   "stories": [
+    {
+      "headline": "Potatoes Grow as Well in Simulated Moon Soil as in Earth Soil, Given Worm Compost",
+      "summary": "Oregon State University researchers grew potatoes in five types of simulated lunar soil and found that mixing in 30% vermicompost let the plants thrive as they would in Earth soil. The tubers stayed nutritious, with no significant rise in natural toxins. It is a concrete step towards feeding future Moon crews locally.",
+      "narrative": "Scientists at Oregon State University have shown that potatoes can grow in imitation Moon soil about as well as they do in ordinary farmland, as long as the soil is enriched with worm compost.\n\nThe team, led by plant scientist Aymeric Goyer and funded by NASA, tested five different simulated lunar soils. These were made to mimic both the darker plains and the lighter highlands of the Moon. They compared the results against soil from Hermiston, Oregon.\n\nOn its own, the lunar soil was a poor place for a potato. Plants were stunted and their roots barely developed. Adding a small amount of vermicompost, between five and fifteen percent, helped only partly. But at thirty percent, the potatoes grew just as well as in the Earth soil.\n\nThe researchers also checked the potatoes themselves. The harvested tubers kept their nutritional quality, and there was no meaningful increase in glycoalkaloids, the natural toxins that make potato skins turn green and bitter. The team suspects the organic material binds up heavy metals in the moon dust, making them less harmful to roots.\n\nThis matters for NASA's plans for a lasting human presence on the Moon. Food shipped from Earth is enormously expensive, and a potato is a calorie-dense crop that gives a lot of food from a small growing area. Astronauts could carry a modest starter supply of organic matter, then make more compost from their own food and plant waste. A follow-up study on ten potato varieties is already on the way.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+      "source": "ScienceDaily",
+      "published": "2026-12-01T12:00:00Z",
+      "category": "Science",
+      "added": "2026-12-03T17:55:00Z"
+    },
+    {
+      "headline": "Oxford Team Finds Solar Material That Loses Electric Charge 75% More Slowly",
+      "summary": "Researchers at the University of Oxford and Wuhan University found that bismuth sulfide cuts charge loss by about 75% compared with conventional light-absorbing semiconductors. The result, published in Nature, suggests a long-accepted trade-off in solar materials isn't unavoidable. It points the way to more efficient solar panels and solar fuels.",
+      "narrative": "A team of physicists at the University of Oxford, working with colleagues at Wuhan University in China, has found a material that gets around a rule long thought to limit solar energy.\n\nThe rule goes like this. Semiconductors that soak up sunlight very well tend to lose the electrical charges they create quickly, which wastes energy. Good absorption and long-lived charges have usually been a trade-off.\n\nThe material in question is bismuth sulfide. Led by Professor Laura Herz, the team fired brief laser pulses at thin films of it and tracked what happened with ultrafast terahertz spectroscopy, across temperatures from room temperature down to near absolute zero. Calculations by Professor Marina Filip's group helped explain the results.\n\nThey found that bismuth sulfide has two closely spaced energy pathways. The main one absorbs light strongly, while a slightly lower one acts like a reservoir where charges can wait. At room temperature, that cuts the rate of charge loss by roughly seventy-five percent compared with conventional semiconductors that absorb light equally well. Unusually, cooling the material makes the effect stronger.\n\nThe researchers are clear that this is a demonstrated physical mechanism rather than a finished solar cell, and more work is needed. Even so, the finding, published in the journal Nature, shows the trade-off isn't a law of nature, and gives engineers a new design principle for more efficient solar panels and solar fuel production.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+      "source": "ScienceDaily",
+      "published": "2026-12-02T12:00:00Z",
+      "category": "Science",
+      "added": "2026-12-03T17:55:00Z"
+    },
     {
       "headline": "Kaiteretere Reserve Returned to Descendants of Its Original Owners in Te Tauihu",
       "summary": "Ownership of the Kaiteretere Recreation Reserve has returned to Te Here-ā-Nuku Trust, on behalf of the descendants of its original Māori owners. The Nelson Tenths settlement returns 3,068 hectares and includes $420 million in compensation, and the beach stays open to the public.",
@@ -2111,28 +2131,6 @@
       "category": "Health",
       "added": "2026-09-24T00:00:00Z",
       "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/06/woman-scientist-microscope-research-lab-test-pubdomain-National-Cancer-Institute.jpg"
-    },
-    {
-      "headline": "Newly Trained Drone Pilots Helped Mozambique Survive Its Worst Flood in Decades With Zero Deaths",
-      "summary": "A South Korean-backed program that trained 30 Mozambican officials to fly disaster-response drones proved its worth in January's severe flooding, guiding rescuers to stranded families and recording zero fatalities during the region's worst flood in decades.",
-      "narrative": "In January this year, weeks of heavy rain sent Mozambique's Incomati River over its banks, flooding the Marracuene district in the country's north in what officials would later call the worst flooding the region had seen in decades. In disasters like this, the deadliest hours are often the first ones, when rescuers don't yet know who's stranded or which roads are still passable.\n\nThis time, Mozambique had a new tool. A training program launched in April last year by the African Development Bank's KOAFEC Trust Fund, run with South Korean drone instructors, had been teaching 30 Mozambican public servants, drawn from meteorology, road mapping, water management and disaster response agencies, how to fly and interpret data from disaster-response drones. The flooding struck midway through their training.\n\nRather than wait, the partly trained pilots deployed anyway, flying drones fitted with LiDAR sensors over the flood zone. The equipment could measure water depth in real time and beam back detailed maps of roads that had washed out or vanished under water, letting rescue coordinators route boats and vehicles around hazards they otherwise wouldn't have seen until it was too late. Newly trained pilot Katia Manjate was among those in the air during the response, working alongside local officials like councilwoman Marcia Moiane on the ground.\n\nThe flooding was severe enough that fatalities would ordinarily have been expected among both residents and the rescue teams sent to reach them. Instead, the operation recorded zero deaths.\n\nBy August, all 30 pilots had completed the program, with ten qualifying as instructors who can now train the next generation of Mozambican drone operators themselves. What started as a training exercise interrupted by disaster has become a template: a relatively small investment in drone skills and hardware turned into a life-saving capability precisely when the country needed it most, and one Mozambique can now sustain on its own.",
-      "url": "https://www.goodnewsnetwork.org/korean-drone-rescue-program-helps-mozambique-achieve-zero-fatalities-during-worst-flood-in-decades/",
-      "source": "Good News Network",
-      "published": "2026-09-21T00:00:00Z",
-      "category": "Community",
-      "added": "2026-09-24T00:00:00Z",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/09/A-Mozambique-pilot-learns-to-pilot-a-drone-from-an-experienced-South-Korean-operator-credit-African-Development-Bank-released.jpg"
-    },
-    {
-      "headline": "Cornell Scientists Find a Chemical Bath That Restores Aging EV Batteries to Near-Factory Condition",
-      "summary": "Cornell researchers have developed a cheap chemical bath method that restores worn-out electric vehicle battery electrodes to up to 95% of their original capacity, potentially extending battery life and cutting the cost of recycling.",
-      "narrative": "As electric vehicles age, their batteries gradually lose capacity, largely because a crusty layer called the solid electrolyte interphase builds up on the battery's electrodes over repeated charge cycles, gumming up the chemical reactions that store energy. Once that happens, the usual fix is to shred the whole battery and extract the raw metals through an energy-intensive process called pyrometallurgy, essentially melting it down and starting from scratch.\n\nCornell University researchers think they've found a much gentler option. Their method, which they call Direct Electrode-to-Electrode Regeneration, involves simply immersing worn battery electrodes in a chemical bath using a solvent called DMI, which dissolves away that built-up interphase layer without damaging the underlying electrode structure.\n\nThe results were better than the researchers expected. Treated electrodes recovered up to 95% of their original maximum charge capacity, and in some tests the regenerated batteries actually outlasted brand-new factory batteries before their capacity began dropping again. The process can even be repeated a second time on the same battery, though with somewhat smaller gains the second time around.\n\nIt's also markedly cheaper than the alternative: the researchers put the cost at around $15.25 per kilogram, compared to $26.31 per kilogram for traditional pyrometallurgical recycling. That's a meaningful difference at the scale automakers and recyclers are operating at as EV adoption grows and the first generation of EV batteries starts to age out.\n\nThe method won't fix every dead battery. It only works when capacity loss comes from that interphase buildup, not from physical damage or the loss of lithium itself. But for the large share of batteries that fail for exactly that reason, it offers a path to a genuinely circular battery industry, one where aging batteries get a second life instead of a trip to the smelter, cutting both cost and emissions along the way.",
-      "url": "https://www.goodnewsnetwork.org/scientists-pioneer-chemical-bath-method-to-restore-aging-ev-batteries-without-breaking-them-down/",
-      "source": "Good News Network",
-      "published": "2026-09-23T00:00:00Z",
-      "category": "Science",
-      "added": "2026-09-24T00:00:00Z",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/09/A-conventional-battery-pack-credit-Getty-Images-via-Unsplash-.jpg"
     }
   ]
 }
