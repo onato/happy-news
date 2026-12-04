@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-03T17:55:00Z",
+  "updated": "2026-12-04T23:10:00Z",
   "stories": [
+    {
+      "headline": "Two Gorillas Form an Ingenious 'Living Ladder' to Outsmart an Electric Fence",
+      "summary": "Two half-sister gorillas at Israel's Ramat Gan Safari were filmed working together, one standing as a platform while the other climbed her back to reach food guarded by an electric barrier. Researchers say it is a rare, unprompted example of cooperative problem-solving in gorillas.",
+      "narrative": "At the Ramat Gan Safari in Israel, two adult female western lowland gorillas have worked out a clever way to get a snack that neither could reach alone.\n\nThe food was leafy branches high in a tree, about four and a half metres up. An electric barrier around the trunk stopped the gorillas from simply climbing it. So one of them, Lisha, stood on all fours beside the tree and acted as a steady platform, while her half-sister Amelia climbed onto her back and stretched up to the branches.\n\nResearchers from Tel Aviv University went back through the safari's camera footage and found the trick on record three times, in 2021, 2024 and 2025. The clearest clip, from September 2024, shows the whole sequence. Nobody trained the animals to do it. In a later clip, Lisha even walked over and took up her position unprompted.\n\nThe pair are not especially close. They rarely groom each other and sleep apart, which suggests that teamwork in gorillas doesn't need a deep friendship. Teamwork also didn't guarantee sharing: on one occasion only Amelia got to eat.\n\nThe researchers are careful to say this rests on just two animals and three incidents, and the video can't show whether they planned it or signalled to each other. Still, it is a charming, well-documented glimpse of gorillas solving a problem together, published in the journal Primates.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
+      "source": "ScienceDaily",
+      "published": "2026-12-03T00:00:00Z",
+      "category": "Animals",
+      "added": "2026-12-04T23:10:00Z"
+    },
     {
       "headline": "Potatoes Grow as Well in Simulated Moon Soil as in Earth Soil, Given Worm Compost",
       "summary": "Oregon State University researchers grew potatoes in five types of simulated lunar soil and found that mixing in 30% vermicompost let the plants thrive as they would in Earth soil. The tubers stayed nutritious, with no significant rise in natural toxins. It is a concrete step towards feeding future Moon crews locally.",
@@ -2120,17 +2130,6 @@
       "published": "2026-09-21T00:00:00Z",
       "category": "Animals",
       "added": "2026-09-24T00:00:00Z"
-    },
-    {
-      "headline": "A Simple Urine Test Caught 92% of Bladder Cancers in a New UK Study",
-      "summary": "A UK study of nearly 1,000 patients found a new genetic urine test, GALEAS Bladder, detected 92% of bladder cancers and virtually all of the most dangerous, muscle-invasive cases, offering a far less invasive alternative to cystoscopy.",
-      "narrative": "Diagnosing bladder cancer has traditionally meant cystoscopy, a procedure where doctors thread a camera into the bladder through the urethra. It works, but it's invasive, uncomfortable and expensive, and it's the main reason bladder cancer investigations are often slow and unpleasant for patients who are usually referred after noticing blood in their urine.\n\nA new study published in European Urology Oncology suggests there may be a far simpler way. Researchers tested GALEAS Bladder, a genetic test developed by Nonacus Clinical Services that analyses 23 genes linked to bladder cancer from nothing more than a urine sample, on 964 patients who had been urgently referred for blood-in-urine screening in the UK.\n\nThe results were striking. The test correctly identified 71 of 77 confirmed bladder cancer cases, a 92% detection rate, and caught every single one of the 17 muscle-invasive cancers in the group, the most dangerous form of the disease, where early detection matters most. It also picked up 35 of 36 late-stage cancers. Just as importantly, its negative predictive value topped 99%, meaning a patient who tests negative can be reassured with real confidence that they don't have bladder cancer.\n\nThat combination, catching almost every serious cancer while reliably clearing patients who don't have it, is what makes the test genuinely useful rather than just a novelty. It raises the prospect of triaging patients with a simple, non-invasive urine sample, reserving cystoscopy for those who actually need it rather than putting every patient with blood in their urine through the full invasive workup.\n\nFor a cancer where speed of diagnosis directly affects survival odds, a cheap, simple test that can be rolled out at scale could mean more patients are caught earlier, with far less discomfort along the way.",
-      "url": "https://www.goodnewsnetwork.org/exceptional-detection-rates-of-bladder-cancer-recorded-in-study-of-simple-yet-state-of-the-art-test/",
-      "source": "Good News Network",
-      "published": "2026-09-22T00:00:00Z",
-      "category": "Health",
-      "added": "2026-09-24T00:00:00Z",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/06/woman-scientist-microscope-research-lab-test-pubdomain-National-Cancer-Institute.jpg"
     }
   ]
 }
