@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 17:53:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:01:08 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 4 December 2026</title>
+      <description>One good things: Two Gorillas Form an Ingenious 'Living Ladder' to Outsmart an Electric Fence</description>
+      <itunes:summary>One good things: Two Gorillas Form an Ingenious 'Living Ladder' to Outsmart an Electric Fence</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 23:00:55 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-04/happy-news-2026-12-04.mp3" length="827013" type="audio/mpeg" />
+      <itunes:duration>0:01:43</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 3 December 2026</title>
       <description>Two good things: Oxford Team Finds Solar Material That Loses Electric Charge 75% More Slowly; Potatoes Grow as Well in Simulated Moon Soil as in Earth Soil, Given Worm Compost</description>
@@ -298,18 +310,6 @@
       <pubDate>Wed, 04 Nov 2026 21:45:56 +0000</pubDate>
       <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-04/happy-news-2026-11-04.mp3" length="2179036" type="audio/mpeg" />
       <itunes:duration>0:04:32</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Happy News — 3 November 2026</title>
-      <description>Two good things: Botswana Villages Earn Money From Camera-Trap Photos of the Wildlife They Live Alongside; Pemba Fishers Help Create Two Community-Managed Marine Protected Areas Covering 1,300 km²</description>
-      <itunes:summary>Two good things: Botswana Villages Earn Money From Camera-Trap Photos of the Wildlife They Live Alongside; Pemba Fishers Help Create Two Community-Managed Marine Protected Areas Covering 1,300 km²</itunes:summary>
-      <link>https://www.onato.com/happy-news/</link>
-      <guid isPermaLink="false">happy-news-2026-11-03</guid>
-      <pubDate>Tue, 03 Nov 2026 21:34:27 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-03/happy-news-2026-11-03.mp3" length="1658092" type="audio/mpeg" />
-      <itunes:duration>0:03:27</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

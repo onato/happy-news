@@ -1,6 +1,26 @@
 {
   "episodes": [
     {
+      "date": "2026-12-04",
+      "title": "Happy News \u2014 4 December 2026",
+      "runKey": "2026-12-04T23:10:00Z",
+      "published": "2026-12-04T23:00:55Z",
+      "duration": 103.24,
+      "bytes": 827013,
+      "storyCount": 1,
+      "guid": "happy-news-2026-12-04",
+      "summary": "One good things: Two Gorillas Form an Ingenious 'Living Ladder' to Outsmart an Electric Fence",
+      "chapters": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
+          "headline": "Two Gorillas Form an Ingenious 'Living Ladder' to Outsmart an Electric Fence",
+          "start": 7.9,
+          "duration": 92.4
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-04/happy-news-2026-12-04.mp3"
+    },
+    {
       "date": "2026-12-03",
       "title": "Happy News \u2014 3 December 2026",
       "runKey": "2026-12-03T17:55:00Z",
@@ -741,33 +761,7 @@
         }
       ],
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-04/happy-news-2026-11-04.mp3"
-    },
-    {
-      "date": "2026-11-03",
-      "title": "Happy News \u2014 3 November 2026",
-      "runKey": "2026-11-03T22:15:00Z",
-      "published": "2026-11-03T21:34:27Z",
-      "duration": 207.08,
-      "bytes": 1658092,
-      "storyCount": 2,
-      "guid": "happy-news-2026-11-03",
-      "summary": "Two good things: Botswana Villages Earn Money From Camera-Trap Photos of the Wildlife They Live Alongside; Pemba Fishers Help Create Two Community-Managed Marine Protected Areas Covering 1,300 km\u00b2",
-      "chapters": [
-        {
-          "url": "https://news.mongabay.com/short-article/2026/11/payment-scheme-in-botswana-pays-communities-to-coexist-with-wildlife/",
-          "headline": "Botswana Villages Earn Money From Camera-Trap Photos of the Wildlife They Live Alongside",
-          "start": 6.9,
-          "duration": 96.76
-        },
-        {
-          "url": "https://news.mongabay.com/2026/10/pembas-new-marine-protected-areas-show-the-power-of-collaboration-to-meet-30x30-goal/",
-          "headline": "Pemba Fishers Help Create Two Community-Managed Marine Protected Areas Covering 1,300 km\u00b2",
-          "start": 103.66,
-          "duration": 100.88
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-03/happy-news-2026-11-03.mp3"
     }
   ],
-  "updated": "2026-12-03T17:53:14Z"
+  "updated": "2026-12-04T23:01:08Z"
 }
