@@ -1,6 +1,56 @@
 {
   "episodes": [
     {
+      "date": "2026-12-05",
+      "title": "Happy News \u2014 5 December 2026",
+      "runKey": "2026-12-05T22:50:00Z",
+      "published": "2026-12-05T22:39:43Z",
+      "duration": 470.37,
+      "bytes": 3764774,
+      "storyCount": 6,
+      "guid": "happy-news-2026-12-05",
+      "summary": "Six good things: Giant W\u0113t\u0101punga Insect Returns From the Brink in New Zealand After 15-Year Breeding Effort; Two Rescued Brown Bear Cubs Released Back Into Armenia's Mountains; World's Largest Wildlife Crossing Opens Over the 101 Freeway Near Los Angeles; Electric Cars Outsell Petrol Cars Across the EU Over a Full Year for the First Time",
+      "chapters": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+          "headline": "Giant W\u0113t\u0101punga Insect Returns From the Brink in New Zealand After 15-Year Breeding Effort",
+          "start": 8.12,
+          "duration": 108.74
+        },
+        {
+          "url": "https://discoverwildlife.com/animal-facts/mammals/bear-cubs-release-armenia",
+          "headline": "Two Rescued Brown Bear Cubs Released Back Into Armenia's Mountains",
+          "start": 116.86,
+          "duration": 54.46
+        },
+        {
+          "url": "https://abcnews.com/US/worlds-largest-wildlife-crossing-los-angeles-county/story?id=138633776",
+          "headline": "World's Largest Wildlife Crossing Opens Over the 101 Freeway Near Los Angeles",
+          "start": 171.32,
+          "duration": 76.26
+        },
+        {
+          "url": "https://euronews.com/2026/12/02/fully-electric-cars-outsell-petrol-cars-in-the-eu-which-countries-are-leading-the-shift",
+          "headline": "Electric Cars Outsell Petrol Cars Across the EU Over a Full Year for the First Time",
+          "start": 247.58,
+          "duration": 79.48
+        },
+        {
+          "url": "https://afro.who.int/countries/namibia/news/namibia-eliminates-trachoma-public-health-problem",
+          "headline": "Namibia Eliminates Trachoma, the World's Leading Infectious Cause of Blindness",
+          "start": 327.06,
+          "duration": 59.62
+        },
+        {
+          "url": "https://www.paho.org/en/news/1-12-2026-paho-congratulates-guyana-eliminating-mother-child-transmission-hiv-and-syphilis",
+          "headline": "Guyana Eliminates Mother-to-Child Transmission of HIV and Syphilis",
+          "start": 386.68,
+          "duration": 80.74
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-05/happy-news-2026-12-05.mp3"
+    },
+    {
       "date": "2026-12-04",
       "title": "Happy News \u2014 4 December 2026",
       "runKey": "2026-12-04T23:10:00Z",
@@ -729,39 +779,7 @@
         }
       ],
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-05/happy-news-2026-11-05.mp3"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "Happy News \u2014 4 November 2026",
-      "runKey": "2026-11-04T22:00:00Z",
-      "published": "2026-11-04T21:45:56Z",
-      "duration": 272.22,
-      "bytes": 2179036,
-      "storyCount": 3,
-      "guid": "happy-news-2026-11-04",
-      "summary": "Three good things: Woman Becomes First Person to Swim the Entire California Coastline; Brazil Expands Pantanal Matogrossense National Park by More Than a Quarter; Philippine Village Uses Bamboo, Oyster Shells and Coconut Husks to Hold Back Floods",
-      "chapters": [
-        {
-          "url": "https://www.goodnewsnetwork.org/woman-becomes-first-person-to-swim-the-entire-california-coastline/",
-          "headline": "Woman Becomes First Person to Swim the Entire California Coastline",
-          "start": 7.18,
-          "duration": 89.26
-        },
-        {
-          "url": "https://www.goodnewsnetwork.org/brazil-expands-protected-area-for-one-of-the-richest-and-most-sensitive-biomes-on-the-planet/",
-          "headline": "Brazil Expands Pantanal Matogrossense National Park by More Than a Quarter",
-          "start": 96.44,
-          "duration": 83.74
-        },
-        {
-          "url": "https://news.mongabay.com/2026/10/philippine-village-uses-nature-to-defend-against-floods-with-bamboo-shells-and-husks/",
-          "headline": "Philippine Village Uses Bamboo, Oyster Shells and Coconut Husks to Hold Back Floods",
-          "start": 180.18,
-          "duration": 89.5
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-04/happy-news-2026-11-04.mp3"
     }
   ],
-  "updated": "2026-12-04T23:01:08Z"
+  "updated": "2026-12-05T22:40:09Z"
 }

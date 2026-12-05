@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:01:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 22:40:09 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 5 December 2026</title>
+      <description>Six good things: Giant Wētāpunga Insect Returns From the Brink in New Zealand After 15-Year Breeding Effort; Two Rescued Brown Bear Cubs Released Back Into Armenia's Mountains; World's Largest Wildlife Crossing Opens Over the 101 Freeway Near Los Angeles; Electric Cars Outsell Petrol Cars Across the EU Over a Full Year for the First Time</description>
+      <itunes:summary>Six good things: Giant Wētāpunga Insect Returns From the Brink in New Zealand After 15-Year Breeding Effort; Two Rescued Brown Bear Cubs Released Back Into Armenia's Mountains; World's Largest Wildlife Crossing Opens Over the 101 Freeway Near Los Angeles; Electric Cars Outsell Petrol Cars Across the EU Over a Full Year for the First Time</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 22:39:43 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-05/happy-news-2026-12-05.mp3" length="3764774" type="audio/mpeg" />
+      <itunes:duration>0:07:50</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 4 December 2026</title>
       <description>One good things: Two Gorillas Form an Ingenious 'Living Ladder' to Outsmart an Electric Fence</description>
@@ -298,18 +310,6 @@
       <pubDate>Thu, 05 Nov 2026 22:11:56 +0000</pubDate>
       <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-05/happy-news-2026-11-05.mp3" length="850264" type="audio/mpeg" />
       <itunes:duration>0:01:46</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Happy News — 4 November 2026</title>
-      <description>Three good things: Woman Becomes First Person to Swim the Entire California Coastline; Brazil Expands Pantanal Matogrossense National Park by More Than a Quarter; Philippine Village Uses Bamboo, Oyster Shells and Coconut Husks to Hold Back Floods</description>
-      <itunes:summary>Three good things: Woman Becomes First Person to Swim the Entire California Coastline; Brazil Expands Pantanal Matogrossense National Park by More Than a Quarter; Philippine Village Uses Bamboo, Oyster Shells and Coconut Husks to Hold Back Floods</itunes:summary>
-      <link>https://www.onato.com/happy-news/</link>
-      <guid isPermaLink="false">happy-news-2026-11-04</guid>
-      <pubDate>Wed, 04 Nov 2026 21:45:56 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-04/happy-news-2026-11-04.mp3" length="2179036" type="audio/mpeg" />
-      <itunes:duration>0:04:32</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
