@@ -1,6 +1,26 @@
 {
   "episodes": [
     {
+      "date": "2026-12-06",
+      "title": "Happy News \u2014 6 December 2026",
+      "runKey": "2026-12-06T22:45:00Z",
+      "published": "2026-12-06T22:39:05Z",
+      "duration": 86.9,
+      "bytes": 696260,
+      "storyCount": 1,
+      "guid": "happy-news-2026-12-06",
+      "summary": "One good things: Sei Whale and Arabian Oryx Move Down the IUCN Red List as Conservation Wins",
+      "chapters": [
+        {
+          "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red",
+          "headline": "Sei Whale and Arabian Oryx Move Down the IUCN Red List as Conservation Wins",
+          "start": 7.76,
+          "duration": 76.24
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-06/happy-news-2026-12-06.mp3"
+    },
+    {
       "date": "2026-12-05",
       "title": "Happy News \u2014 5 December 2026",
       "runKey": "2026-12-05T22:50:00Z",
@@ -759,27 +779,7 @@
         }
       ],
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-06/happy-news-2026-11-06.mp3"
-    },
-    {
-      "date": "2026-11-05",
-      "title": "Happy News \u2014 5 November 2026",
-      "runKey": "2026-11-05T22:00:00Z",
-      "published": "2026-11-05T22:11:56Z",
-      "duration": 106.15,
-      "bytes": 850264,
-      "storyCount": 1,
-      "guid": "happy-news-2026-11-05",
-      "summary": "One good things: Study Finds Species Down to Fewer Than 50 Individuals Can Recover When Conservationists Step In",
-      "chapters": [
-        {
-          "url": "https://phys.org/news/2026-11-tiny-animal-populations-recover-assumptions.html",
-          "headline": "Study Finds Species Down to Fewer Than 50 Individuals Can Recover When Conservationists Step In",
-          "start": 7.52,
-          "duration": 96.1
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-05/happy-news-2026-11-05.mp3"
     }
   ],
-  "updated": "2026-12-05T22:40:09Z"
+  "updated": "2026-12-06T22:39:15Z"
 }

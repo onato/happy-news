@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 22:40:09 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 22:39:15 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 6 December 2026</title>
+      <description>One good things: Sei Whale and Arabian Oryx Move Down the IUCN Red List as Conservation Wins</description>
+      <itunes:summary>One good things: Sei Whale and Arabian Oryx Move Down the IUCN Red List as Conservation Wins</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 22:39:05 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-06/happy-news-2026-12-06.mp3" length="696260" type="audio/mpeg" />
+      <itunes:duration>0:01:27</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 5 December 2026</title>
       <description>Six good things: Giant Wētāpunga Insect Returns From the Brink in New Zealand After 15-Year Breeding Effort; Two Rescued Brown Bear Cubs Released Back Into Armenia's Mountains; World's Largest Wildlife Crossing Opens Over the 101 Freeway Near Los Angeles; Electric Cars Outsell Petrol Cars Across the EU Over a Full Year for the First Time</description>
@@ -298,18 +310,6 @@
       <pubDate>Fri, 06 Nov 2026 21:18:45 +0000</pubDate>
       <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-06/happy-news-2026-11-06.mp3" length="2752477" type="audio/mpeg" />
       <itunes:duration>0:05:44</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Happy News — 5 November 2026</title>
-      <description>One good things: Study Finds Species Down to Fewer Than 50 Individuals Can Recover When Conservationists Step In</description>
-      <itunes:summary>One good things: Study Finds Species Down to Fewer Than 50 Individuals Can Recover When Conservationists Step In</itunes:summary>
-      <link>https://www.onato.com/happy-news/</link>
-      <guid isPermaLink="false">happy-news-2026-11-05</guid>
-      <pubDate>Thu, 05 Nov 2026 22:11:56 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-05/happy-news-2026-11-05.mp3" length="850264" type="audio/mpeg" />
-      <itunes:duration>0:01:46</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
