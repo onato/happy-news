@@ -1,6 +1,50 @@
 {
   "episodes": [
     {
+      "date": "2026-12-08",
+      "title": "Happy News \u2014 8 December 2026",
+      "runKey": "2026-12-08T04:59:00Z",
+      "published": "2026-12-08T04:50:19Z",
+      "duration": 406.79,
+      "bytes": 3256124,
+      "storyCount": 5,
+      "guid": "happy-news-2026-12-08",
+      "summary": "Five good things: Oldest Known Tara Iti Fairy Tern Becomes a Dad Again at 23; Native Oysters Breed in Scotland's Dornoch Firth for the First Time in Over a Century; World's Most Threatened Bird, the Fatu Hiva Monarch, Gains Four Captive-Bred Chicks; South Island K\u0101k\u0101 Recover in Waitutu Forest as Females Now Outnumber Males",
+      "chapters": [
+        {
+          "url": "https://www.rnz.co.nz/news/environment/3090767/oldest-tara-iti-nz-fairy-tern-becomes-a-dad-again",
+          "headline": "Oldest Known Tara Iti Fairy Tern Becomes a Dad Again at 23",
+          "start": 8.04,
+          "duration": 89.0
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/oysters-are-making-a-comeack-after-extinction-from-scottish-highlands-over-100-years-ago/",
+          "headline": "Native Oysters Breed in Scotland's Dornoch Firth for the First Time in Over a Century",
+          "start": 97.04,
+          "duration": 78.74
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/new-hope-for-worlds-most-threatened-bird-the-fatu-hiva-monarch/",
+          "headline": "World's Most Threatened Bird, the Fatu Hiva Monarch, Gains Four Captive-Bred Chicks",
+          "start": 175.78,
+          "duration": 76.46
+        },
+        {
+          "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-mums-fuel-remarkable-kaka-comeback/",
+          "headline": "South Island K\u0101k\u0101 Recover in Waitutu Forest as Females Now Outnumber Males",
+          "start": 252.24,
+          "duration": 82.44
+        },
+        {
+          "url": "https://ox.ac.uk/news/2026-12-02-ai-technology-that-predicts-heart-attack-risk-approved-for-nhs-use",
+          "headline": "AI Tool That Predicts Heart Attack Risk Approved for NHS Use in England",
+          "start": 334.68,
+          "duration": 69.08
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-08/happy-news-2026-12-08.mp3"
+    },
+    {
       "date": "2026-12-06",
       "title": "Happy News \u2014 6 December 2026",
       "runKey": "2026-12-06T22:45:00Z",
@@ -715,71 +759,7 @@
         }
       ],
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-08/happy-news-2026-11-08.mp3"
-    },
-    {
-      "date": "2026-11-07",
-      "title": "Happy News \u2014 7 November 2026",
-      "runKey": "2026-11-07T19:53:58Z",
-      "published": "2026-11-07T19:54:31Z",
-      "duration": 174.81,
-      "bytes": 1399655,
-      "storyCount": 2,
-      "guid": "happy-news-2026-11-07",
-      "summary": "Two good things: Captive-Bred Broad-Headed Snakes Released Into the Wild in a World First, With at Least Four Surviving; Sikhs and Hindus Help Rebuild Punjab Mosques Destroyed After Partition",
-      "chapters": [
-        {
-          "url": "https://phys.org/news/2026-11-world-successful-wild-endangered-broad.html",
-          "headline": "Captive-Bred Broad-Headed Snakes Released Into the Wild in a World First, With at Least Four Surviving",
-          "start": 7.44,
-          "duration": 98.28
-        },
-        {
-          "url": "https://www.goodnewsnetwork.org/rebuilding-mosques-brings-sikhs-hindus-and-muslims-together-after-punjab-violence/",
-          "headline": "Sikhs and Hindus Help Rebuild Punjab Mosques Destroyed After Partition",
-          "start": 105.72,
-          "duration": 66.64
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-07/happy-news-2026-11-07.mp3"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "Happy News \u2014 6 November 2026",
-      "runKey": "2026-11-06T21:30:00Z",
-      "published": "2026-11-06T21:18:45Z",
-      "duration": 343.87,
-      "bytes": 2752477,
-      "storyCount": 4,
-      "guid": "happy-news-2026-11-06",
-      "summary": "Four good things: Drones and AI Help Tongariro National Park Recover One Year After Destructive Fires; Venomous Primate Feared Extinct for 100 Years Found Alive on Indonesia's Bangka Island; Dunedin Marae Night Markets Bring Hangi, Free Health Checks and Community Together; Terns Return to Pagham Harbour Colony Wiped Out by Avian Flu, With 756 Sandwich Terns Nesting Again",
-      "chapters": [
-        {
-          "url": "https://www.rnz.co.nz/news/environment/2394212/drones-ai-helping-tongariro-national-park-regeneration-efforts-after-destructive-fires",
-          "headline": "Drones and AI Help Tongariro National Park Recover One Year After Destructive Fires",
-          "start": 7.02,
-          "duration": 79.92
-        },
-        {
-          "url": "https://www.goodnewsnetwork.org/venomous-primate-believed-extinct-for-100-years-was-hiding-in-plain-sight-all-along/",
-          "headline": "Venomous Primate Feared Extinct for 100 Years Found Alive on Indonesia's Bangka Island",
-          "start": 86.94,
-          "duration": 85.92
-        },
-        {
-          "url": "https://dailyencourager.co.nz/hangi-and-hang-outs-at-night-markets/",
-          "headline": "Dunedin Marae Night Markets Bring Hangi, Free Health Checks and Community Together",
-          "start": 172.86,
-          "duration": 71.74
-        },
-        {
-          "url": "https://www.goodnewsnetwork.org/miracle-recovery-sees-seabirds-reclaim-former-colony-after-avian-flu-wiped-them-out/",
-          "headline": "Terns Return to Pagham Harbour Colony Wiped Out by Avian Flu, With 756 Sandwich Terns Nesting Again",
-          "start": 244.6,
-          "duration": 96.7
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-06/happy-news-2026-11-06.mp3"
     }
   ],
-  "updated": "2026-12-06T22:39:15Z"
+  "updated": "2026-12-08T04:50:50Z"
 }
