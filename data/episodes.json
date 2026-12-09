@@ -1,6 +1,44 @@
 {
   "episodes": [
     {
+      "date": "2026-12-09",
+      "title": "Happy News \u2014 9 December 2026",
+      "runKey": "2026-12-09T01:55:00Z",
+      "published": "2026-12-09T01:42:48Z",
+      "duration": 372.31,
+      "bytes": 2980170,
+      "storyCount": 4,
+      "guid": "happy-news-2026-12-09",
+      "summary": "Four good things: New 'Tohu Kaitiaki M\u0101nuka' Certification Trademark Registered in the EU and UK; Neighbours Harvest Injured Firefighter's Bumper Barley Crop in a Few Hours; Cancer Drug Shrinks Tumours in Pancreatic and Lung Cancer by Targeting RAS Mutations in Early Trial; K\u0101piti Special Olympics Athletes Lower Blood Pressure and Gain Confidence in New Health Programme",
+      "chapters": [
+        {
+          "url": "https://www.rnz.co.nz/news/environment/3117943/mana-of-manuka-tree-key-to-new-honey-trademark-after-trans-tasman-tussle",
+          "headline": "New 'Tohu Kaitiaki M\u0101nuka' Certification Trademark Registered in the EU and UK",
+          "start": 8.04,
+          "duration": 111.56
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/local-farmers-volunteer-to-harvest-firefighters-barley-after-he-was-injured-battling-crop-fires/",
+          "headline": "Neighbours Harvest Injured Firefighter's Bumper Barley Crop in a Few Hours",
+          "start": 119.6,
+          "duration": 69.56
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201005905.htm",
+          "headline": "Cancer Drug Shrinks Tumours in Pancreatic and Lung Cancer by Targeting RAS Mutations in Early Trial",
+          "start": 189.16,
+          "duration": 90.38
+        },
+        {
+          "url": "https://dailyencourager.co.nz/kapiti-athletes-transformed-by-health-education/",
+          "headline": "K\u0101piti Special Olympics Athletes Lower Blood Pressure and Gain Confidence in New Health Programme",
+          "start": 279.54,
+          "duration": 89.82
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-09/happy-news-2026-12-09.mp3"
+    },
+    {
       "date": "2026-12-08",
       "title": "Happy News \u2014 8 December 2026",
       "runKey": "2026-12-08T04:59:00Z",
@@ -739,27 +777,7 @@
         }
       ],
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-10/happy-news-2026-11-10.mp3"
-    },
-    {
-      "date": "2026-11-08",
-      "title": "Happy News \u2014 8 November 2026",
-      "runKey": "2026-11-08T09:00:00Z",
-      "published": "2026-11-08T20:14:31Z",
-      "duration": 30.98,
-      "bytes": 248920,
-      "storyCount": 1,
-      "guid": "happy-news-2026-11-08",
-      "summary": "One good things: Puhoi Volunteer Fire Brigade Named National Volunteer Brigade of the Year, a First for the Town",
-      "chapters": [
-        {
-          "url": "https://www.localmatters.co.nz/health/brigade-punches-above-its-weight/",
-          "headline": "Puhoi Volunteer Fire Brigade Named National Volunteer Brigade of the Year, a First for the Town",
-          "start": 6.7,
-          "duration": 21.72
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-08/happy-news-2026-11-08.mp3"
     }
   ],
-  "updated": "2026-12-08T04:50:50Z"
+  "updated": "2026-12-09T01:43:10Z"
 }

@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:50:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:43:10 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 9 December 2026</title>
+      <description>Four good things: New 'Tohu Kaitiaki Mānuka' Certification Trademark Registered in the EU and UK; Neighbours Harvest Injured Firefighter's Bumper Barley Crop in a Few Hours; Cancer Drug Shrinks Tumours in Pancreatic and Lung Cancer by Targeting RAS Mutations in Early Trial; Kāpiti Special Olympics Athletes Lower Blood Pressure and Gain Confidence in New Health Programme</description>
+      <itunes:summary>Four good things: New 'Tohu Kaitiaki Mānuka' Certification Trademark Registered in the EU and UK; Neighbours Harvest Injured Firefighter's Bumper Barley Crop in a Few Hours; Cancer Drug Shrinks Tumours in Pancreatic and Lung Cancer by Targeting RAS Mutations in Early Trial; Kāpiti Special Olympics Athletes Lower Blood Pressure and Gain Confidence in New Health Programme</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 01:42:48 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-09/happy-news-2026-12-09.mp3" length="2980170" type="audio/mpeg" />
+      <itunes:duration>0:06:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 8 December 2026</title>
       <description>Five good things: Oldest Known Tara Iti Fairy Tern Becomes a Dad Again at 23; Native Oysters Breed in Scotland's Dornoch Firth for the First Time in Over a Century; World's Most Threatened Bird, the Fatu Hiva Monarch, Gains Four Captive-Bred Chicks; South Island Kākā Recover in Waitutu Forest as Females Now Outnumber Males</description>
@@ -286,18 +298,6 @@
       <pubDate>Tue, 10 Nov 2026 21:41:15 +0000</pubDate>
       <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-10/happy-news-2026-11-10.mp3" length="957195" type="audio/mpeg" />
       <itunes:duration>0:02:00</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Happy News — 8 November 2026</title>
-      <description>One good things: Puhoi Volunteer Fire Brigade Named National Volunteer Brigade of the Year, a First for the Town</description>
-      <itunes:summary>One good things: Puhoi Volunteer Fire Brigade Named National Volunteer Brigade of the Year, a First for the Town</itunes:summary>
-      <link>https://www.onato.com/happy-news/</link>
-      <guid isPermaLink="false">happy-news-2026-11-08</guid>
-      <pubDate>Sun, 08 Nov 2026 20:14:31 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-08/happy-news-2026-11-08.mp3" length="248920" type="audio/mpeg" />
-      <itunes:duration>0:00:31</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
