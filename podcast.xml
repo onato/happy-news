@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 01:43:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:08:52 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 10 December 2026</title>
+      <description>Three good things: Atlanta Hospital Becomes First in US History to Perform 1,000 Transplants in a Single Year; Mysterious Snake Collected in 1965 Turns Out to Be an Entirely New Species; Nearly 200,000 Acorns Collected to Rebuild Appalachian Forests Devastated by Hurricane Helene</description>
+      <itunes:summary>Three good things: Atlanta Hospital Becomes First in US History to Perform 1,000 Transplants in a Single Year; Mysterious Snake Collected in 1965 Turns Out to Be an Entirely New Species; Nearly 200,000 Acorns Collected to Rebuild Appalachian Forests Devastated by Hurricane Helene</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 06:08:32 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-10/happy-news-2026-12-10.mp3" length="2053312" type="audio/mpeg" />
+      <itunes:duration>0:04:16</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 9 December 2026</title>
       <description>Four good things: New 'Tohu Kaitiaki Mānuka' Certification Trademark Registered in the EU and UK; Neighbours Harvest Injured Firefighter's Bumper Barley Crop in a Few Hours; Cancer Drug Shrinks Tumours in Pancreatic and Lung Cancer by Targeting RAS Mutations in Early Trial; Kāpiti Special Olympics Athletes Lower Blood Pressure and Gain Confidence in New Health Programme</description>

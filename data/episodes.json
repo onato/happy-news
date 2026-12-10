@@ -1,6 +1,38 @@
 {
   "episodes": [
     {
+      "date": "2026-12-10",
+      "title": "Happy News \u2014 10 December 2026",
+      "runKey": "2026-12-10T06:20:00Z",
+      "published": "2026-12-10T06:08:32Z",
+      "duration": 256.5,
+      "bytes": 2053312,
+      "storyCount": 3,
+      "guid": "happy-news-2026-12-10",
+      "summary": "Three good things: Atlanta Hospital Becomes First in US History to Perform 1,000 Transplants in a Single Year; Mysterious Snake Collected in 1965 Turns Out to Be an Entirely New Species; Nearly 200,000 Acorns Collected to Rebuild Appalachian Forests Devastated by Hurricane Helene",
+      "chapters": [
+        {
+          "url": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/",
+          "headline": "Atlanta Hospital Becomes First in US History to Perform 1,000 Transplants in a Single Year",
+          "start": 8.28,
+          "duration": 80.06
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+          "headline": "Mysterious Snake Collected in 1965 Turns Out to Be an Entirely New Species",
+          "start": 88.34,
+          "duration": 76.84
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/nearly-200000-acorns-collected-to-rebuild-appalachian-forests-devastated-by-hurricane-helene/",
+          "headline": "Nearly 200,000 Acorns Collected to Rebuild Appalachian Forests Devastated by Hurricane Helene",
+          "start": 165.18,
+          "duration": 88.32
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-10/happy-news-2026-12-10.mp3"
+    },
+    {
       "date": "2026-12-09",
       "title": "Happy News \u2014 9 December 2026",
       "runKey": "2026-12-09T01:55:00Z",
@@ -779,5 +811,5 @@
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-10/happy-news-2026-11-10.mp3"
     }
   ],
-  "updated": "2026-12-09T01:43:10Z"
+  "updated": "2026-12-10T06:08:51Z"
 }
