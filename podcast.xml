@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:08:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:05:11 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 12 December 2026</title>
+      <description>Six good things: Two Lifesaving Kidney Transplants Sparked by a Single Facebook Post; District Court Returns to Ohakune After Four Years, Sitting at Maungārongo Marae; Lithuania's Last Old-Growth Oak Stands Protected From Logging After a One-Month Fundraiser; Better Water, Sanitation and Hygiene Have Saved 3.8 Million Lives Since 2000, WHO Finds</description>
+      <itunes:summary>Six good things: Two Lifesaving Kidney Transplants Sparked by a Single Facebook Post; District Court Returns to Ohakune After Four Years, Sitting at Maungārongo Marae; Lithuania's Last Old-Growth Oak Stands Protected From Logging After a One-Month Fundraiser; Better Water, Sanitation and Hygiene Have Saved 3.8 Million Lives Since 2000, WHO Finds</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 08:04:31 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-12/happy-news-2026-12-12.mp3" length="4046056" type="audio/mpeg" />
+      <itunes:duration>0:08:26</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 10 December 2026</title>
       <description>Three good things: Atlanta Hospital Becomes First in US History to Perform 1,000 Transplants in a Single Year; Mysterious Snake Collected in 1965 Turns Out to Be an Entirely New Species; Nearly 200,000 Acorns Collected to Rebuild Appalachian Forests Devastated by Hurricane Helene</description>
@@ -286,30 +298,6 @@
       <pubDate>Thu, 12 Nov 2026 22:05:22 +0000</pubDate>
       <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-12/happy-news-2026-11-12.mp3" length="2016981" type="audio/mpeg" />
       <itunes:duration>0:04:12</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Happy News — 11 November 2026</title>
-      <description>Four good things: Fiordland National Park Becomes the Southern Hemisphere's Largest International Dark Sky Park; Brown Bear Population in Spain Doubles as Its Breeding Range Expands; Chile's Atacama Desert Erupts in Its Biggest Wildflower Bloom in Decades; Archaeologists Find 280 Ice Age Engravings Hidden in Plain Sight in a Catalan Cave</description>
-      <itunes:summary>Four good things: Fiordland National Park Becomes the Southern Hemisphere's Largest International Dark Sky Park; Brown Bear Population in Spain Doubles as Its Breeding Range Expands; Chile's Atacama Desert Erupts in Its Biggest Wildflower Bloom in Decades; Archaeologists Find 280 Ice Age Engravings Hidden in Plain Sight in a Catalan Cave</itunes:summary>
-      <link>https://www.onato.com/happy-news/</link>
-      <guid isPermaLink="false">happy-news-2026-11-11</guid>
-      <pubDate>Wed, 11 Nov 2026 22:31:38 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-11/happy-news-2026-11-11.mp3" length="2571388" type="audio/mpeg" />
-      <itunes:duration>0:05:21</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Happy News — 10 November 2026</title>
-      <description>One good things: Newborn Deaths Fell by Half in Flint After Cash Program for New Parents Launched</description>
-      <itunes:summary>One good things: Newborn Deaths Fell by Half in Flint After Cash Program for New Parents Launched</itunes:summary>
-      <link>https://www.onato.com/happy-news/</link>
-      <guid isPermaLink="false">happy-news-2026-11-10</guid>
-      <pubDate>Tue, 10 Nov 2026 21:41:15 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-10/happy-news-2026-11-10.mp3" length="957195" type="audio/mpeg" />
-      <itunes:duration>0:02:00</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

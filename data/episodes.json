@@ -1,6 +1,56 @@
 {
   "episodes": [
     {
+      "date": "2026-12-12",
+      "title": "Happy News \u2014 12 December 2026",
+      "runKey": "2026-12-12T08:30:00Z",
+      "published": "2026-12-12T08:04:31Z",
+      "duration": 505.53,
+      "bytes": 4046056,
+      "storyCount": 6,
+      "guid": "happy-news-2026-12-12",
+      "summary": "Six good things: Two Lifesaving Kidney Transplants Sparked by a Single Facebook Post; District Court Returns to Ohakune After Four Years, Sitting at Maung\u0101rongo Marae; Lithuania's Last Old-Growth Oak Stands Protected From Logging After a One-Month Fundraiser; Better Water, Sanitation and Hygiene Have Saved 3.8 Million Lives Since 2000, WHO Finds",
+      "chapters": [
+        {
+          "url": "https://www.goodnewsnetwork.org/facebook-post-kidney-transplants-pinellas-teachers/",
+          "headline": "Two Lifesaving Kidney Transplants Sparked by a Single Facebook Post",
+          "start": 8.24,
+          "duration": 63.22
+        },
+        {
+          "url": "https://www.rnz.co.nz/news/te-manu-korihi/3167703/district-court-returns-to-ohakune-after-four-year-absence",
+          "headline": "District Court Returns to Ohakune After Four Years, Sitting at Maung\u0101rongo Marae",
+          "start": 71.46,
+          "duration": 75.28
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/countrys-few-remaining-old-growth-oak-forests-protected-from-logging-after-rapid-fundraiser/",
+          "headline": "Lithuania's Last Old-Growth Oak Stands Protected From Logging After a One-Month Fundraiser",
+          "start": 146.74,
+          "duration": 81.52
+        },
+        {
+          "url": "https://www.who.int/publications/m/item/burden-of-disease-from-unsafe-drinking-water--sanitation-and-hygiene--levels-and-trends-2000-2023",
+          "headline": "Better Water, Sanitation and Hygiene Have Saved 3.8 Million Lives Since 2000, WHO Finds",
+          "start": 228.26,
+          "duration": 82.5
+        },
+        {
+          "url": "https://nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
+          "headline": "NASA's Roman Space Telescope Releases Its First Images, Including a 10-Billion-Pixel View of the Milky Way's Core",
+          "start": 310.76,
+          "duration": 103.14
+        },
+        {
+          "url": "https://nation.cymru/news/otters-make-a-comeback-across-wales/",
+          "headline": "Otters Make a Remarkable Comeback Across Wales, Found at 93% of Survey Sites",
+          "start": 413.9,
+          "duration": 88.7
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-12/happy-news-2026-12-12.mp3"
+    },
+    {
       "date": "2026-12-10",
       "title": "Happy News \u2014 10 December 2026",
       "runKey": "2026-12-10T06:20:00Z",
@@ -751,65 +801,7 @@
         }
       ],
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-12/happy-news-2026-11-12.mp3"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "Happy News \u2014 11 November 2026",
-      "runKey": "2026-11-11T22:40:00Z",
-      "published": "2026-11-11T22:31:38Z",
-      "duration": 321.25,
-      "bytes": 2571388,
-      "storyCount": 4,
-      "guid": "happy-news-2026-11-11",
-      "summary": "Four good things: Fiordland National Park Becomes the Southern Hemisphere's Largest International Dark Sky Park; Brown Bear Population in Spain Doubles as Its Breeding Range Expands; Chile's Atacama Desert Erupts in Its Biggest Wildflower Bloom in Decades; Archaeologists Find 280 Ice Age Engravings Hidden in Plain Sight in a Catalan Cave",
-      "chapters": [
-        {
-          "url": "https://www.rnz.co.nz/news/environment/2551341/international-dark-sky-park-status-for-fiordland-national-park",
-          "headline": "Fiordland National Park Becomes the Southern Hemisphere's Largest International Dark Sky Park",
-          "start": 8.38,
-          "duration": 75.74
-        },
-        {
-          "url": "https://www.goodnewsnetwork.org/spain-sees-incredible-doubling-of-her-brown-bear-population-and-its-breeding-range/",
-          "headline": "Brown Bear Population in Spain Doubles as Its Breeding Range Expands",
-          "start": 84.12,
-          "duration": 70.48
-        },
-        {
-          "url": "https://www.kuow.org/npr-news/2026-11-08/a-desert-stirs-to-life-chiles-atacama-erupts-in-its-biggest-floral-display-in-decades",
-          "headline": "Chile's Atacama Desert Erupts in Its Biggest Wildflower Bloom in Decades",
-          "start": 154.6,
-          "duration": 85.14
-        },
-        {
-          "url": "https://www.smithsonianmag.com/smart-news/for-centuries-visitors-walked-right-by-280-ice-age-engravings-in-a-catalan-cave-the-newly-discovered-rock-art-is-rewriting-catalonias-prehistory-180989827/",
-          "headline": "Archaeologists Find 280 Ice Age Engravings Hidden in Plain Sight in a Catalan Cave",
-          "start": 239.74,
-          "duration": 78.52
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-11/happy-news-2026-11-11.mp3"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "Happy News \u2014 10 November 2026",
-      "runKey": "2026-11-10T21:55:00Z",
-      "published": "2026-11-10T21:41:15Z",
-      "duration": 119.5,
-      "bytes": 957195,
-      "storyCount": 1,
-      "guid": "happy-news-2026-11-10",
-      "summary": "One good things: Newborn Deaths Fell by Half in Flint After Cash Program for New Parents Launched",
-      "chapters": [
-        {
-          "url": "https://medicalxpress.com/news/2026-11-newborn-deaths-fell-flint-rx.html",
-          "headline": "Newborn Deaths Fell by Half in Flint After Cash Program for New Parents Launched",
-          "start": 7.92,
-          "duration": 108.6
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-10/happy-news-2026-11-10.mp3"
     }
   ],
-  "updated": "2026-12-10T06:08:51Z"
+  "updated": "2026-12-12T08:05:11Z"
 }
