@@ -3,31 +3,19 @@
     {
       "date": "2026-12-16",
       "title": "Happy News \u2014 16 December 2026",
-      "runKey": "2026-12-16T07:50:00Z",
-      "published": "2026-12-16T07:39:45Z",
-      "duration": 251.14,
-      "bytes": 2010746,
-      "storyCount": 3,
+      "runKey": "2026-12-16T23:00:00Z",
+      "published": "2026-12-16T22:55:35Z",
+      "duration": 90.06,
+      "bytes": 721617,
+      "storyCount": 1,
       "guid": "happy-news-2026-12-16",
-      "summary": "Three good things: Scientists Turn a Tobacco Relative Into a Factory for the Chemotherapy Drug Paclitaxel; Mother Dingo Flags Down a Motorist to Help Rescue Her Buried Pup; Hanalei Land Once Slated for a Luxury Resort Is Gifted to Become a Permanent Preserve on Kaua\u02bbi",
+      "summary": "One good things: Spaniel Who Fell 300ft From a Cliff Is Reunited With the Lifeboat Crew Who Rescued Her",
       "chapters": [
         {
-          "url": "https://www.goodnewsnetwork.org/scientists-help-tobacco-turn-over-new-leaf-as-a-producer-of-critical-chemo-drug/",
-          "headline": "Scientists Turn a Tobacco Relative Into a Factory for the Chemotherapy Drug Paclitaxel",
-          "start": 8.32,
-          "duration": 76.1
-        },
-        {
-          "url": "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive/",
-          "headline": "Mother Dingo Flags Down a Motorist to Help Rescue Her Buried Pup",
-          "start": 84.42,
-          "duration": 57.8
-        },
-        {
-          "url": "https://www.thegardenisland.com/2026/12/11/lifestyles/hawaii-land-trust-receives-gift-of-122-acres-in-hanalei/",
-          "headline": "Hanalei Land Once Slated for a Luxury Resort Is Gifted to Become a Permanent Preserve on Kaua\u02bbi",
-          "start": 142.22,
-          "duration": 106.02
+          "url": "https://nation.cymru/news/spaniel-saved-after-300ft-cliff-fall-reunited-with-rnli-rescuers",
+          "headline": "Spaniel Who Fell 300ft From a Cliff Is Reunited With the Lifeboat Crew Who Rescued Her",
+          "start": 8.12,
+          "duration": 78.98
         }
       ],
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-16/happy-news-2026-12-16.mp3"
@@ -739,5 +727,5 @@
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-17/happy-news-2026-11-17.mp3"
     }
   ],
-  "updated": "2026-12-16T07:40:06Z"
+  "updated": "2026-12-16T22:55:43Z"
 }

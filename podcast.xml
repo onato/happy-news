@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:40:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:55:43 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -27,13 +27,13 @@
     </image>
     <item>
       <title>Happy News — 16 December 2026</title>
-      <description>Three good things: Scientists Turn a Tobacco Relative Into a Factory for the Chemotherapy Drug Paclitaxel; Mother Dingo Flags Down a Motorist to Help Rescue Her Buried Pup; Hanalei Land Once Slated for a Luxury Resort Is Gifted to Become a Permanent Preserve on Kauaʻi</description>
-      <itunes:summary>Three good things: Scientists Turn a Tobacco Relative Into a Factory for the Chemotherapy Drug Paclitaxel; Mother Dingo Flags Down a Motorist to Help Rescue Her Buried Pup; Hanalei Land Once Slated for a Luxury Resort Is Gifted to Become a Permanent Preserve on Kauaʻi</itunes:summary>
+      <description>One good things: Spaniel Who Fell 300ft From a Cliff Is Reunited With the Lifeboat Crew Who Rescued Her</description>
+      <itunes:summary>One good things: Spaniel Who Fell 300ft From a Cliff Is Reunited With the Lifeboat Crew Who Rescued Her</itunes:summary>
       <link>https://www.onato.com/happy-news/</link>
       <guid isPermaLink="false">happy-news-2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 07:39:45 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-16/happy-news-2026-12-16.mp3" length="2010746" type="audio/mpeg" />
-      <itunes:duration>0:04:11</itunes:duration>
+      <pubDate>Wed, 16 Dec 2026 22:55:35 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-16/happy-news-2026-12-16.mp3" length="721617" type="audio/mpeg" />
+      <itunes:duration>0:01:30</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
