@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-12T08:30:00Z",
+  "updated": "2026-12-16T07:50:00Z",
   "stories": [
+    {
+      "headline": "Hanalei Land Once Slated for a Luxury Resort Is Gifted to Become a Permanent Preserve on Kauaʻi",
+      "summary": "Pierre and Pam Omidyar have donated all 122 acres of their Hanalei landholdings to Hawaiʻi Land Trust, valued at $91.9 million. The land, including a fishpond with a seawall dating to around 1390, will be protected as the Hanalei Iki Preserve.",
+      "narrative": "On Kauaʻi's north shore, a stretch of land that once looked destined to become a luxury resort has instead been given away for permanent protection. Pierre and Pam Omidyar have donated all 122 acres of their Hanalei holdings to the Hawaiʻi Land Trust, which announced the gift on the tenth of December.\n\nThe trust appraised the property at about 91.9 million dollars, the most valuable land it has ever been given. It spreads across eleven parcels, running from a ridge above Hanalei Bay down to a wetland delta at the shore. The couple also provided funding and other support to look after it in the long term.\n\nThe centrepiece is an ancient fishpond, Kamoʻomaikaʻi Loko Iʻa, enclosed by a basalt sea wall nearly thirteen hundred feet long. The trust dates it to as early as the year 1390, and says it is the only documented wall of its kind on Kauaʻi. The wetlands also shelter endangered species, including the Hawaiian gallinule and the Hawaiian hoary bat.\n\nThe land was bought in 2007 as a resort site, and plans in 2012 drew hundreds of residents to a community meeting. The resort was never built, and after another proposal fell through in 2017, the owners chose to give the land to the community instead.\n\nThe trust says planning will begin in 2027 with local elders, descendants and cultural practitioners, with community days earlier in the year. Possible uses include cultural and ecological restoration, education, farming and housing, and a public path to the shoreline stays open. For a place so loved, it is a hopeful ending.",
+      "url": "https://www.thegardenisland.com/2026/12/11/lifestyles/hawaii-land-trust-receives-gift-of-122-acres-in-hanalei/",
+      "source": "The Garden Island",
+      "published": "2026-12-11T00:00:00Z",
+      "category": "Environment",
+      "added": "2026-12-16T07:50:00Z"
+    },
+    {
+      "headline": "Scientists Turn a Tobacco Relative Into a Factory for the Chemotherapy Drug Paclitaxel",
+      "summary": "University of Copenhagen researchers mapped how yew trees make paclitaxel (Taxol) and rebuilt the pathway in a tobacco relative, boosting output more than 500-fold to yew-bark levels. It could make a key cancer drug cheaper and easier to produce.",
+      "narrative": "Paclitaxel, sold as Taxol, is a widely used chemotherapy drug for breast, ovarian, cervical and some lung cancers. It was first found in the bark of the Pacific yew, which makes only tiny amounts, and its complicated structure has made it costly to manufacture.\n\nResearchers at the University of Copenhagen have now worked out the full set of steps yew trees use to build it. They identified and confirmed the enzymes responsible at each stage, then moved the whole pathway into Nicotiana benthamiana, a fast-growing relative of tobacco.\n\nEarly attempts produced only traces. After tuning the pathway, the team lifted output more than five-hundred-fold, to a level comparable to what is found in yew bark.\n\nThe lead researcher described the result as a blueprint, a recipe that could be used in plants, yeast or other systems. Yeast fermentation is seen as a promising route too.\n\nThere are hurdles. The genes would need to be built stably into the plant genome, and the economics must be proven. Still, cracking a puzzle scientists have chased for decades is a real step toward cheaper cancer medicine.",
+      "url": "https://www.goodnewsnetwork.org/scientists-help-tobacco-turn-over-new-leaf-as-a-producer-of-critical-chemo-drug/",
+      "source": "Good News Network",
+      "published": "2026-12-15T00:00:00Z",
+      "category": "Science",
+      "added": "2026-12-16T07:50:00Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Low-Res_tobacco-plant-e1797343737901.jpg"
+    },
+    {
+      "headline": "Mother Dingo Flags Down a Motorist to Help Rescue Her Buried Pup",
+      "summary": "In Australia's Simpson Desert, a mother dingo howled and approached a passing driver, then led him to her pup trapped in a collapsed den. He dug the pup out, gave it water and returned it to her.",
+      "narrative": "In the remote Simpson Desert, a passing driver got an unusual greeting. Chris Wallace, who runs a wildlife education business called Lake Mac Zoo, saw a dingo that did not flee as dingoes usually do. She howled, came close, and kept getting his attention.\n\nShe led him a short way into the bush, where her pup had been trapped when its sandy den collapsed. Only its snout, ears and eyes were showing.\n\nWallace dug the pup out and spent several minutes washing sand from its face with bottled water before offering it a drink. He then carried it to its mother, who waited at a distance, and set it down in the shade of a tree.\n\nHe shared video online, where a filmmaker known as Outback Mike saw it. Three weeks earlier he had met what may have been the same dingo, and wondered whether she had been trying to alert him too. Wallace called the experience pretty special.",
+      "url": "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive/",
+      "source": "Good News Network",
+      "published": "2026-12-15T00:00:00Z",
+      "category": "Animals",
+      "added": "2026-12-16T07:50:00Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Chris-Wallace@lakemaczoo.jpg"
+    },
     {
       "headline": "NASA's Roman Space Telescope Releases Its First Images, Including a 10-Billion-Pixel View of the Milky Way's Core",
       "summary": "NASA unveiled seven first-look images from the new Nancy Grace Roman Space Telescope, which launched in August. The images show it can map huge areas of sky in hours, work that would take older telescopes weeks.",
@@ -2103,37 +2135,6 @@
       "published": "2026-09-30T00:00:00Z",
       "category": "Animals",
       "added": "2026-10-02T12:00:00Z"
-    },
-    {
-      "headline": "Sycamore Gap Stump Sprouts a Ring of Shoots Up to Three Feet Tall",
-      "summary": "Three years after the famous Northumberland tree was illegally felled, the National Trust has shared images of a thick ring of vigorous new shoots around the stump. Protective measures such as reducing soil compaction around the roots appear to be paying off.",
-      "narrative": "The Sycamore Gap tree, a much-loved landmark beside Hadrian's Wall in Northumberland, was cut down in 2023. Many people assumed that was the end of it.\n\nNow, three years on, the National Trust has released pictures showing a dense ring of new shoots rising from the stump, some two to three feet tall.\n\nThe Trust's general manager for Hadrian's Wall says the growth is encouraging and shows that the special care taken at the site is working. That care includes reducing soil compaction around the roots and limiting how much people disturb the area.\n\nAlongside the regrowth, 49 saplings grown from the tree's seed have been given to communities across the UK, so its legacy is spreading as well as recovering at home.",
-      "url": "https://www.itv.com/news/tyne-tees/2026-09-28/sycamore-gap-stump-shows-ring-of-shoots-three-years-on-from-felling",
-      "source": "ITV News",
-      "published": "2026-09-28T12:00:00Z",
-      "category": "Environment",
-      "added": "2026-10-01T20:55:00Z"
-    },
-    {
-      "headline": "First Ever Olive Ridley Sea Turtle Nests Recorded on America's West Coast",
-      "summary": "Two olive ridley turtles laid eggs on Orange County beaches in Southern California, the first recorded nests of the species on the US West Coast. Officials rescued 204 eggs ahead of a hurricane and are incubating them at the Aquarium of the Pacific.",
-      "narrative": "For the first time on record, olive ridley sea turtles have nested on the US West Coast. Two turtles laid eggs on beaches near Seal Beach and Huntington Beach in Orange County, about eight miles apart.\n\nScientists were surprised. Back-to-back marine heatwaves to the south may have pushed the vulnerable species north.\n\nWith a hurricane approaching, NOAA and the Fish and Wildlife Service recovered 204 eggs and took them in coolers to the Aquarium of the Pacific in Long Beach, California's first turtle egg rescue. They are now in climate-controlled incubators, and while it is not yet clear how many will hatch, officials are hopeful.",
-      "url": "https://www.goodnewsnetwork.org/first-ever-recorded-sea-turtle-nests-on-americas-west-coast/",
-      "source": "Good News Network",
-      "published": "2026-09-30T12:00:00Z",
-      "category": "Animals",
-      "added": "2026-10-01T20:55:00Z"
-    },
-    {
-      "headline": "Indigenous Asháninka Fire Brigades Cut Wildfires in Their Peruvian Forest to Zero",
-      "summary": "Asháninka communities in Peru's Ene and Tambo river region cut burned area by 81% in a year and recorded no wildfires at all in 2025. Their Paamari programme pairs traditional knowledge with drones, satellite alerts and trained community firefighters.",
-      "narrative": "In the Ene and Tambo river region of Peru's Amazon, Asháninka Indigenous communities have achieved something remarkable: in 2025, their territory recorded no wildfires at all.\n\nThe programme behind it is called Paamari, a word meaning fire in the Asháninka language. It began in 2023 as a partnership between the Central Asháninka of the Ene River, known as CARE, and the charity Cool Earth. It covers 45 member communities and combines prevention, early warning, safe burning practices and rapid response.\n\nThe numbers show how quickly it worked. Between 2023 and 2024, the number of fires across the communities fell from 25 to nine, and the area burned dropped from about 2,600 hectares to under 500, a fall of 81 percent. That came just after Peru's worst fire season in memory, when a severe drought fuelled more than ten thousand fires nationwide.\n\nCommunity members trained as brigadistas use satellite imagery, drones and radios to spot and respond to fires early. Project staff say the approach works because communities helped design it from the start, rather than having it imposed on them, and because it respects traditional burning for farming, which government rules otherwise prohibit without permits.\n\nCool Earth now plans to extend fire training to neighbouring communities ahead of a possible strong El Niño. Organisers are realistic that fire is only one of several threats, alongside mining, logging and illegal crops. Still, a research review this year found Indigenous-managed lands deliver conservation results comparable to, or better than, formal protected areas, and this is a vivid example.",
-      "url": "https://positive.news/environment/the-forest-is-life-how-indigenous-communities-in-peru-are-preventing-wildfires",
-      "source": "Positive News",
-      "published": "2026-09-29T00:00:00Z",
-      "category": "Environment",
-      "added": "2026-09-30T20:45:00Z",
-      "image": "https://www.positive.news/wp-content/uploads/2026/09/RS2995_IMG_7832-1_lpr-1800x0-c-center.jpg"
     }
   ]
 }
