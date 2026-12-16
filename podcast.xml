@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:05:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:40:06 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 16 December 2026</title>
+      <description>Three good things: Scientists Turn a Tobacco Relative Into a Factory for the Chemotherapy Drug Paclitaxel; Mother Dingo Flags Down a Motorist to Help Rescue Her Buried Pup; Hanalei Land Once Slated for a Luxury Resort Is Gifted to Become a Permanent Preserve on Kauaʻi</description>
+      <itunes:summary>Three good things: Scientists Turn a Tobacco Relative Into a Factory for the Chemotherapy Drug Paclitaxel; Mother Dingo Flags Down a Motorist to Help Rescue Her Buried Pup; Hanalei Land Once Slated for a Luxury Resort Is Gifted to Become a Permanent Preserve on Kauaʻi</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 07:39:45 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-16/happy-news-2026-12-16.mp3" length="2010746" type="audio/mpeg" />
+      <itunes:duration>0:04:11</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 12 December 2026</title>
       <description>Six good things: Two Lifesaving Kidney Transplants Sparked by a Single Facebook Post; District Court Returns to Ohakune After Four Years, Sitting at Maungārongo Marae; Lithuania's Last Old-Growth Oak Stands Protected From Logging After a One-Month Fundraiser; Better Water, Sanitation and Hygiene Have Saved 3.8 Million Lives Since 2000, WHO Finds</description>
@@ -262,42 +274,6 @@
       <pubDate>Tue, 17 Nov 2026 23:22:55 +0000</pubDate>
       <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-17/happy-news-2026-11-17.mp3" length="2922280" type="audio/mpeg" />
       <itunes:duration>0:06:05</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Happy News — 15 November 2026</title>
-      <description>Four good things: Doctors Use Marrow From a Deceased Organ Donor to Treat Severe Aplastic Anemia in a First; Two of the Pacific's Last Untouched Atolls Become the Marshall Islands' First National Marine Sanctuary; King Charles's Farms to Trial Southland Deer Farmer's Edible Bale Netting; Wellington Town Hall Nears Reopening After 13 Years, With a New National Music Centre</description>
-      <itunes:summary>Four good things: Doctors Use Marrow From a Deceased Organ Donor to Treat Severe Aplastic Anemia in a First; Two of the Pacific's Last Untouched Atolls Become the Marshall Islands' First National Marine Sanctuary; King Charles's Farms to Trial Southland Deer Farmer's Edible Bale Netting; Wellington Town Hall Nears Reopening After 13 Years, With a New National Music Centre</itunes:summary>
-      <link>https://www.onato.com/happy-news/</link>
-      <guid isPermaLink="false">happy-news-2026-11-15</guid>
-      <pubDate>Sun, 15 Nov 2026 20:53:13 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-15/happy-news-2026-11-15.mp3" length="2864799" type="audio/mpeg" />
-      <itunes:duration>0:05:58</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Happy News — 13 November 2026</title>
-      <description>Two good things: Tiny One-Gram Trackers Let Scientists Follow Nationally Critical Long-Tailed Bats Through Fiordland Nights; China's Emissions Fall 3.1% in Third Quarter, Biggest Quarterly Drop Since 2022, as Clean Power and EVs Surge</description>
-      <itunes:summary>Two good things: Tiny One-Gram Trackers Let Scientists Follow Nationally Critical Long-Tailed Bats Through Fiordland Nights; China's Emissions Fall 3.1% in Third Quarter, Biggest Quarterly Drop Since 2022, as Clean Power and EVs Surge</itunes:summary>
-      <link>https://www.onato.com/happy-news/</link>
-      <guid isPermaLink="false">happy-news-2026-11-13</guid>
-      <pubDate>Fri, 13 Nov 2026 21:50:55 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-13/happy-news-2026-11-13.mp3" length="1676948" type="audio/mpeg" />
-      <itunes:duration>0:03:29</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Happy News — 12 November 2026</title>
-      <description>Three good things: China Switches On the World's Largest Liquid-Air Energy Storage Plant; Lost Georgia O'Keeffe Painting Found in a Manhattan Closet Heads to Auction; Actor, 85, Takes to the Stage in Beckett Despite Alzheimer's Diagnosis</description>
-      <itunes:summary>Three good things: China Switches On the World's Largest Liquid-Air Energy Storage Plant; Lost Georgia O'Keeffe Painting Found in a Manhattan Closet Heads to Auction; Actor, 85, Takes to the Stage in Beckett Despite Alzheimer's Diagnosis</itunes:summary>
-      <link>https://www.onato.com/happy-news/</link>
-      <guid isPermaLink="false">happy-news-2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 22:05:22 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-12/happy-news-2026-11-12.mp3" length="2016981" type="audio/mpeg" />
-      <itunes:duration>0:04:12</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

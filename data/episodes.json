@@ -1,6 +1,38 @@
 {
   "episodes": [
     {
+      "date": "2026-12-16",
+      "title": "Happy News \u2014 16 December 2026",
+      "runKey": "2026-12-16T07:50:00Z",
+      "published": "2026-12-16T07:39:45Z",
+      "duration": 251.14,
+      "bytes": 2010746,
+      "storyCount": 3,
+      "guid": "happy-news-2026-12-16",
+      "summary": "Three good things: Scientists Turn a Tobacco Relative Into a Factory for the Chemotherapy Drug Paclitaxel; Mother Dingo Flags Down a Motorist to Help Rescue Her Buried Pup; Hanalei Land Once Slated for a Luxury Resort Is Gifted to Become a Permanent Preserve on Kaua\u02bbi",
+      "chapters": [
+        {
+          "url": "https://www.goodnewsnetwork.org/scientists-help-tobacco-turn-over-new-leaf-as-a-producer-of-critical-chemo-drug/",
+          "headline": "Scientists Turn a Tobacco Relative Into a Factory for the Chemotherapy Drug Paclitaxel",
+          "start": 8.32,
+          "duration": 76.1
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive/",
+          "headline": "Mother Dingo Flags Down a Motorist to Help Rescue Her Buried Pup",
+          "start": 84.42,
+          "duration": 57.8
+        },
+        {
+          "url": "https://www.thegardenisland.com/2026/12/11/lifestyles/hawaii-land-trust-receives-gift-of-122-acres-in-hanalei/",
+          "headline": "Hanalei Land Once Slated for a Luxury Resort Is Gifted to Become a Permanent Preserve on Kaua\u02bbi",
+          "start": 142.22,
+          "duration": 106.02
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-16/happy-news-2026-12-16.mp3"
+    },
+    {
       "date": "2026-12-12",
       "title": "Happy News \u2014 12 December 2026",
       "runKey": "2026-12-12T08:30:00Z",
@@ -705,103 +737,7 @@
         }
       ],
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-17/happy-news-2026-11-17.mp3"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "Happy News \u2014 15 November 2026",
-      "runKey": "2026-11-15T21:00:00Z",
-      "published": "2026-11-15T20:53:13Z",
-      "duration": 357.93,
-      "bytes": 2864799,
-      "storyCount": 4,
-      "guid": "happy-news-2026-11-15",
-      "summary": "Four good things: Doctors Use Marrow From a Deceased Organ Donor to Treat Severe Aplastic Anemia in a First; Two of the Pacific's Last Untouched Atolls Become the Marshall Islands' First National Marine Sanctuary; King Charles's Farms to Trial Southland Deer Farmer's Edible Bale Netting; Wellington Town Hall Nears Reopening After 13 Years, With a New National Music Centre",
-      "chapters": [
-        {
-          "url": "https://www.goodnewsnetwork.org/world-first-bone-marrow-transplant-successfully-treats-non-malignant-disease/",
-          "headline": "Doctors Use Marrow From a Deceased Organ Donor to Treat Severe Aplastic Anemia in a First",
-          "start": 8.16,
-          "duration": 99.82
-        },
-        {
-          "url": "https://www.goodnewsnetwork.org/two-of-last-wild-ecosystems-untouched-by-humans-declared-new-sanctuaries/",
-          "headline": "Two of the Pacific's Last Untouched Atolls Become the Marshall Islands' First National Marine Sanctuary",
-          "start": 107.98,
-          "duration": 85.66
-        },
-        {
-          "url": "https://www.rnz.co.nz/news/country/2551859/king-charles-cottons-on-to-kiwi-s-eco-friendly-bale-netting",
-          "headline": "King Charles's Farms to Trial Southland Deer Farmer's Edible Bale Netting",
-          "start": 193.64,
-          "duration": 72.04
-        },
-        {
-          "url": "https://www.rnz.co.nz/news/national/2508279/inside-the-wellington-town-hall-after-13-years-shut",
-          "headline": "Wellington Town Hall Nears Reopening After 13 Years, With a New National Music Centre",
-          "start": 265.68,
-          "duration": 89.32
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-15/happy-news-2026-11-15.mp3"
-    },
-    {
-      "date": "2026-11-13",
-      "title": "Happy News \u2014 13 November 2026",
-      "runKey": "2026-11-13T21:55:00Z",
-      "published": "2026-11-13T21:50:55Z",
-      "duration": 209.46,
-      "bytes": 1676948,
-      "storyCount": 2,
-      "guid": "happy-news-2026-11-13",
-      "summary": "Two good things: Tiny One-Gram Trackers Let Scientists Follow Nationally Critical Long-Tailed Bats Through Fiordland Nights; China's Emissions Fall 3.1% in Third Quarter, Biggest Quarterly Drop Since 2022, as Clean Power and EVs Surge",
-      "chapters": [
-        {
-          "url": "https://dailyencourager.co.nz/new-technology-offers-window-into-secret-life-of-bats",
-          "headline": "Tiny One-Gram Trackers Let Scientists Follow Nationally Critical Long-Tailed Bats Through Fiordland Nights",
-          "start": 8.22,
-          "duration": 97.82
-        },
-        {
-          "url": "https://www.carbonbrief.org/analysis-chinas-quarterly-co2-falls-3-in-largest-drop-since-covid",
-          "headline": "China's Emissions Fall 3.1% in Third Quarter, Biggest Quarterly Drop Since 2022, as Clean Power and EVs Surge",
-          "start": 106.04,
-          "duration": 100.48
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-13/happy-news-2026-11-13.mp3"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "Happy News \u2014 12 November 2026",
-      "runKey": "2026-11-12T22:30:00Z",
-      "published": "2026-11-12T22:05:22Z",
-      "duration": 251.95,
-      "bytes": 2016981,
-      "storyCount": 3,
-      "guid": "happy-news-2026-11-12",
-      "summary": "Three good things: China Switches On the World's Largest Liquid-Air Energy Storage Plant; Lost Georgia O'Keeffe Painting Found in a Manhattan Closet Heads to Auction; Actor, 85, Takes to the Stage in Beckett Despite Alzheimer's Diagnosis",
-      "chapters": [
-        {
-          "url": "https://www.goodnewsnetwork.org/worlds-largest-liquid-air-renewable-energy-storage-system-switches-on/",
-          "headline": "China Switches On the World's Largest Liquid-Air Energy Storage Plant",
-          "start": 8.22,
-          "duration": 94.76
-        },
-        {
-          "url": "https://www.goodnewsnetwork.org/theres-a-georgia-okeefe-in-the-closet-words-that-led-to-paintings-joyous-rediscovery/",
-          "headline": "Lost Georgia O'Keeffe Painting Found in a Manhattan Closet Heads to Auction",
-          "start": 102.98,
-          "duration": 71.16
-        },
-        {
-          "url": "https://www.positive.news/society/actor-85-takes-to-the-stage-despite-alzheimers-diagnosis/",
-          "headline": "Actor, 85, Takes to the Stage in Beckett Despite Alzheimer's Diagnosis",
-          "start": 174.14,
-          "duration": 74.92
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-12/happy-news-2026-11-12.mp3"
     }
   ],
-  "updated": "2026-12-12T08:05:11Z"
+  "updated": "2026-12-16T07:40:06Z"
 }
