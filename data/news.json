@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-16T23:00:00Z",
+  "updated": "2026-12-17T09:30:00Z",
   "stories": [
+    {
+      "headline": "Gollans Valley Opens to the Public After 150 Years in Private Hands, Expanding Wellington's East Harbour Regional Park",
+      "summary": "About 1,300 hectares of wetlands and native bush on the eastern side of Wellington Harbour opens to walkers and cyclists this weekend. Greater Wellington bought the land in 2025, and restoration is already under way, with a threatened fernbird recently found in the wetlands.",
+      "narrative": "A big new piece of green space is about to open for Wellingtonians. Gollans Valley, on the eastern side of the harbour, has been privately owned for more than a century and a half, and this weekend the public can walk into it for the first time.\n\nThe land covers roughly thirteen hundred hectares of wetlands and native bush, running from Butterfly Creek across to the Parangarahu Lakes near the Pencarrow coast. Greater Wellington Regional Council bought it in July 2025 for about nine million dollars, and one councillor called it a once in a generation opportunity.\n\nThe valley has a colourful past. Farmers struggled for over a hundred years on its shallow, windswept soils, and its history includes feuds, raids on illegal stills, and abandoned proposals for a sewage plant, an airport and even a nuclear reactor. The lakes and wetlands are sacred to Taranaki Whānui, and there is evidence of Māori occupation in parts of the valley.\n\nRestoration has already begun. Rangers have removed nearly a thousand goats, deer, pigs and feral sheep, and plans include planting tōtara, with kererū expected to spread the seed. A threatened fernbird, the mātātā, was recently found in the wetlands, a sign the habitat is in good shape.\n\nVisitors will find a new track linking the Butterfly Creek picnic area to the northern end of the valley, and a bike route along the ridge to the summit of Mount Cameron, with views over the harbour and city. The park is undeveloped, so rangers suggest bringing rain jackets and water. For a city, gaining a backyard this size is a lasting gift.",
+      "url": "https://www.rnz.co.nz/news/regions_wellington/3255498/new-section-of-east-harbour-regional-park-opens-to-public-after-150-years-in-private-hands",
+      "source": "RNZ",
+      "published": "2026-12-17T18:13:00Z",
+      "category": "Environment",
+      "added": "2026-12-17T09:00:00Z",
+      "image": "https://media.rnztools.nz/rnz/image/upload/s--jKTdjbjF--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JDW4RN_Gollan_s_valley_1_4_jpg"
+    },
+    {
+      "headline": "Food Allergy Rates Among Children Have Fallen by a Third Since Early-Feeding Guidelines",
+      "summary": "A study of more than 7,200 Melbourne children found food allergy at age 6 dropped 31% in the decade after Australia advised introducing peanut and egg early. The fall was driven mainly by fewer peanut and cashew allergies.",
+      "narrative": "Ten years ago, Australian guidelines changed the advice for feeding babies. Instead of delaying foods like peanut and egg until a child was one to three years old, parents were told to introduce them from around six months. Now there is evidence it worked.\n\nResearchers at the Murdoch Children's Research Institute compared two groups of Melbourne children. One group was recruited before the guidelines in 2016, the other after. Together they included more than seven thousand children, and allergies were confirmed by supervised food challenges rather than parents' reports.\n\nBy age six, food allergy prevalence had fallen by thirty-one percent. Most of the drop came from fewer peanut and cashew allergies, while milk and egg allergy rates stayed about the same at that age. An earlier study from the same institute this year found infant egg allergy had fallen seventeen percent.\n\nAustralia has among the highest childhood food allergy rates in the world, affecting about one in twenty six-year-olds, so the change matters. One of the researchers cautioned that diet is probably not the whole story, with factors like vitamin D and early microbial exposure possibly playing a part.\n\nThe result, published in the journal Pediatrics, shows a simple change in advice can protect thousands of children from a lifelong condition.",
+      "url": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/",
+      "source": "Good News Network",
+      "published": "2026-12-16T12:00:00Z",
+      "category": "Health",
+      "added": "2026-12-17T09:00:00Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Jess-and-her-baby-Elsie-who-has-benefited-from-the-new-infant-feeding-guidelines-credit-MCRI.jpg"
+    },
+    {
+      "headline": "New Jaguar Refuge Closes a Key Gap in a Pantanal Wildlife Corridor Bigger Than Belgium",
+      "summary": "Brazil's Mato Grosso state has created a 110,000-acre Jaguar Wildlife Refuge linking existing parks. Together with a Bolivian reserve it forms a protected corridor across the Pantanal that holds around 1,000 jaguars.",
+      "narrative": "Brazil's Mato Grosso state has created a new protected area for jaguars in the Pantanal, the world's largest wetland. The Jaguar Wildlife Refuge covers about 110,000 acres and fills in a missing link between existing protected lands.\n\nThe refuge connects Pantanal Matogrossense National Park with Encontro das Águas State Park, making a mosaic of nearly one and a half million acres. Together with the neighbouring San Matías reserve in Bolivia, it forms a continuous corridor larger than Belgium, stretching from Brazil's border with Paraguay into Bolivia.\n\nAround a thousand jaguars are estimated to live in the area. Because about ninety percent of the Pantanal is privately owned, mostly by cattle ranchers, the refuge category allows low-impact grazing alongside research, ecotourism and education. The conservation group Panthera has spent years testing ways to reduce conflict between ranchers and big cats, and worked on the project with Rainforest Trust and the Brazilian fund FUNBIO.\n\nThe governor said the refuge will expand protection of the Pantanal and encourage tourism, while Rainforest Trust's chief executive said it gives jaguars the connected habitat they need to thrive. Connected land is what lets big cats roam, find mates and keep populations healthy.",
+      "url": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/",
+      "source": "Good News Network",
+      "published": "2026-12-17T00:00:00Z",
+      "category": "Environment",
+      "added": "2026-12-17T09:00:00Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Steve-WinterPanthera.jpg"
+    },
+    {
+      "headline": "Western Australian Cattle Station Becomes a 498-Square-Mile Wildlife Sanctuary After Record Donation",
+      "summary": "The Luckock Family Foundation gave about $25 million so the Australian Wildlife Conservancy could buy Wooleen Station in the Murchison region. The sanctuary shelters 228 bird species, and reintroductions of bilbies and numbats are being investigated.",
+      "narrative": "A large former cattle station in Western Australia's Murchison region is being turned into a wildlife sanctuary, thanks to a donation of about twenty-five million dollars from the Luckock Family Foundation. It is described as the largest sum a UK philanthropist has given to an Australian conservation project.\n\nThe Australian Wildlife Conservancy is buying Wooleen Station, which covers around 1,290 square kilometres. The property has wetlands that are a haven for birds, with 228 species recorded, including threatened ones such as the Australian painted-snipe.\n\nThe Murchison has lost many of its mammals. Of 51 species once recorded there, 21 are now extinct locally or globally. The conservancy will study whether bilbies, numbats, western quolls and burrowing bettongs can be brought back, depending on habitat checks.\n\nThe previous owners, David and Frances Pollock, ran the station with regenerative practices and a focus on conservation. The land is the traditional country of the Wajarri Yamaji people, who will stay involved in its future. The purchase moves the conservancy closer to its goal of protecting five percent of Australia's land by 2035.",
+      "url": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/",
+      "source": "Good News Network",
+      "published": "2026-12-16T12:00:00Z",
+      "category": "Environment",
+      "added": "2026-12-17T09:00:00Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Wooleen-stations-wetlands-are-a-haven-for-birds-credit-Brad-Leue-AWC-released-e1797425465965.jpg"
+    },
     {
       "headline": "Spaniel Who Fell 300ft From a Cliff Is Reunited With the Lifeboat Crew Who Rescued Her",
       "summary": "Luna the spaniel fell from Constitution Hill in Aberystwyth, breaking her pelvis and a leg, and was coaxed aboard an RNLI lifeboat the next morning. After surgery funded by a community appeal, she has made what her owner calls a miraculous recovery and has now met her rescuers again.",
@@ -2092,49 +2136,6 @@
       "published": "2026-10-01T00:00:00Z",
       "category": "Animals",
       "added": "2026-10-03T19:30:00Z"
-    },
-    {
-      "headline": "UN Adopts First Declaration Protecting Island Nations' Statehood From Rising Seas",
-      "summary": "World leaders unanimously agreed that countries losing land to sea-level rise keep their statehood, maritime zones and UN membership. Pacific and Caribbean small island states had pushed for it.",
-      "narrative": "At the UN General Assembly on the twenty-fourth of September, world leaders unanimously adopted the first-ever declaration on sea-level rise. It affirms that island nations will not lose their statehood, their maritime rights or their seat at the United Nations if their land is swallowed by the ocean.\n\nThe declaration was driven by small island states, especially in the Pacific and the Caribbean, and was co-facilitated by Cabo Verde and Australia. For Pacific nations, where seas are rising at roughly twice the global average, this is far from abstract.\n\nIt builds on earlier legal rulings. The international tribunal on the law of the sea backed the principle in 2024, and the International Court of Justice repeated it in 2025. Now governments themselves have signed on to it.\n\nThe text also calls for stronger early warning systems, coastal protection and adaptation finance, with around 770 million people living within five metres of the high-tide line. As Palau's president put it, rising seas threaten coasts and homes but do not threaten legal rights.\n\nIsland leaders note that only stronger climate action will limit further rise, but securing their nationhood and identity is a real and hard-won victory.",
-      "url": "https://www.climatechangenews.com/2026/09/24/submerged-rising-seas-small-islands-statehood-new-york-unga/",
-      "source": "Climate Home News",
-      "published": "2026-09-24T00:00:00Z",
-      "category": "Community",
-      "image": "https://www.climatechangenews.com/wp-content/files/2026/09/UN71154207__ME22312_.jpg",
-      "added": "2026-10-03T19:30:00Z"
-    },
-    {
-      "headline": "Right Livelihood 'Alternative Nobel' Honours Four Women-Led Champions of Rights and Democracy",
-      "summary": "The 2026 Right Livelihood Award goes to Timnit Gebru, Pakistani lawyer Jalila Haider, the Rural Women's Assembly of Southern Africa and the Georgian Young Lawyers' Association. Every laureate is a woman or a women-led group.",
-      "narrative": "The Right Livelihood Foundation in Stockholm announced its 2026 laureates on the thirtieth of September, and every winner is a woman or a women-led organisation.\n\nJalila Haider is the first female lawyer from Pakistan's Hazara community and has won justice for thousands of marginalised people facing ethnic, state and patriarchal persecution. The Rural Women's Assembly brings together more than one hundred seventy thousand small-scale farmers across eleven southern African nations, and has helped secure a Zambian land law and Eswatini legislation against domestic violence.\n\nThe Georgian Young Lawyers' Association, founded in 1994, has given Georgians around one and a half million free legal consultations and kept defending democracy during an autocratic crackdown. It is Georgia's first laureate. The fourth winner is AI researcher Timnit Gebru, honoured for challenging concentrated power in artificial intelligence and building technology rooted in justice.\n\nThe awards will be presented in Stockholm on the first of December. Recognition like this brings attention, protection and support to people who often work at real personal risk.",
-      "url": "https://rightlivelihood.org/news/2026-laureates-challenge-autocracy-patriarchy-and-ai-bias/",
-      "source": "Right Livelihood Foundation",
-      "published": "2026-09-30T00:00:00Z",
-      "category": "Culture",
-      "image": "https://www.positive.news/wp-content/uploads/2026/10/RS24644_Timnit-Gebru-2026-right-livelihood-laureate-002-1800x0-c-center.jpg",
-      "added": "2026-10-03T19:30:00Z"
-    },
-    {
-      "headline": "Reintroduced Gorilla Lulingu Gives Birth in the Wild in Virunga National Park",
-      "summary": "Lulingu, a Grauer's gorilla rescued from traffickers as a baby and returned to the wild in 2024, has given birth on Mount Tshiaberimu. The baby, fathered by a wild silverback, is a genetic boost for a tiny, isolated population of a critically endangered ape.",
-      "narrative": "A gorilla who was once a trafficked orphan is now a mother in the wild. Lulingu, a Grauer's gorilla, gave birth in May on Mount Tshiaberimu in Virunga National Park in the Democratic Republic of Congo, and the news has now been shared publicly.\n\nLulingu was rescued from the illegal wildlife trade in 2016, when she was around eighteen months old. She was raised and rehabilitated at the GRACE sanctuary, and at the end of 2024 she was one of four females moved to the mountain in the culmination of a rewilding effort that took more than five years.\n\nThe baby's father is a wild silverback named Mwasa, which suggests she has been accepted and integrated into the local group. That matters a great deal, because the gorillas on this mountain form a small and isolated population, and new genes are valuable.\n\nGrauer's gorillas are critically endangered, with numbers falling by roughly three quarters since the mid-1990s. The work continues despite serious security problems in the region. GRACE's country director said mother and baby are doing perfectly well, and described the joy of watching an animal they knew as an infant now raising her own.\n\nIt is good news because it shows a hard, long project has worked: a rescued animal has returned to the wild and is helping rebuild her species.",
-      "url": "https://news.mongabay.com/short-article/2026/09/reintroduced-grauers-gorilla-gives-birth-in-drc-national-park-makes-us-happy/",
-      "source": "Mongabay",
-      "published": "2026-09-28T00:00:00Z",
-      "category": "Animals",
-      "added": "2026-10-02T12:00:00Z",
-      "image": "https://imgs.mongabay.com/wp-content/uploads/sites/26/2024/10/30114016/IMG_3789-Elodie-Toto-scaled.jpeg"
-    },
-    {
-      "headline": "Norway Creates Its Largest Marine Protected Area to Shelter Coral Reefs and Whales",
-      "summary": "Norway has protected Andfjorden, about 1,850 square kilometres of Arctic coastal sea with coral reefs, kelp forests, whales and seabirds. A board including the Sámi Parliament will manage it.",
-      "narrative": "Norway has created its biggest marine protected area to date. The new Andfjorden reserve, decided on September 18, covers about 1,850 square kilometres of sea off Andøy, Harstad and Senja in the north of the country, an area roughly the size of 260,000 football pitches.\n\nThe fjord is rich in life. Surveys have found coral reefs and coral gardens, sponge and sea pen communities, kelp forests, and shell-sand and maerl beds that serve as spawning and nursery grounds for fish. Large numbers of whales and seabirds feed there too.\n\nThe area will be run by a dedicated board that includes representatives of the local municipalities, the county, and the Sámi Parliament, giving local and Indigenous voices a direct role.\n\nWith this addition, protected waters off mainland Norway rise from 4.8 to 6 percent, and 24 of 36 planned marine areas are now in place. The environment minister said the protection will let future generations enjoy the fjord's natural values.\n\nIt is good news because a real, legally binding protection is now in place for habitats that were barely mapped until recently.",
-      "url": "https://www.goodnewsnetwork.org/norways-newest-marine-protected-area-shelters-rich-marine-habitat-whales-and-seabirds/",
-      "source": "Good News Network",
-      "published": "2026-09-29T00:00:00Z",
-      "category": "Environment",
-      "added": "2026-10-02T12:00:00Z"
     }
   ]
 }
