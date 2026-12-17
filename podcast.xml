@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:55:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:19:37 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 17 December 2026</title>
+      <description>Four good things: Gollans Valley Opens to the Public After 150 Years in Private Hands, Expanding Wellington's East Harbour Regional Park; New Jaguar Refuge Closes a Key Gap in a Pantanal Wildlife Corridor Bigger Than Belgium; Food Allergy Rates Among Children Have Fallen by a Third Since Early-Feeding Guidelines; Western Australian Cattle Station Becomes a 498-Square-Mile Wildlife Sanctuary After Record Donation</description>
+      <itunes:summary>Four good things: Gollans Valley Opens to the Public After 150 Years in Private Hands, Expanding Wellington's East Harbour Regional Park; New Jaguar Refuge Closes a Key Gap in a Pantanal Wildlife Corridor Bigger Than Belgium; Food Allergy Rates Among Children Have Fallen by a Third Since Early-Feeding Guidelines; Western Australian Cattle Station Becomes a 498-Square-Mile Wildlife Sanctuary After Record Donation</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 20:19:22 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-17/happy-news-2026-12-17.mp3" length="2994824" type="audio/mpeg" />
+      <itunes:duration>0:06:14</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 16 December 2026</title>
       <description>One good things: Spaniel Who Fell 300ft From a Cliff Is Reunited With the Lifeboat Crew Who Rescued Her</description>

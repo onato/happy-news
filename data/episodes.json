@@ -1,6 +1,44 @@
 {
   "episodes": [
     {
+      "date": "2026-12-17",
+      "title": "Happy News \u2014 17 December 2026",
+      "runKey": "2026-12-17T09:00:00Z",
+      "published": "2026-12-17T20:19:22Z",
+      "duration": 374.16,
+      "bytes": 2994824,
+      "storyCount": 4,
+      "guid": "happy-news-2026-12-17",
+      "summary": "Four good things: Gollans Valley Opens to the Public After 150 Years in Private Hands, Expanding Wellington's East Harbour Regional Park; New Jaguar Refuge Closes a Key Gap in a Pantanal Wildlife Corridor Bigger Than Belgium; Food Allergy Rates Among Children Have Fallen by a Third Since Early-Feeding Guidelines; Western Australian Cattle Station Becomes a 498-Square-Mile Wildlife Sanctuary After Record Donation",
+      "chapters": [
+        {
+          "url": "https://www.rnz.co.nz/news/regions_wellington/3255498/new-section-of-east-harbour-regional-park-opens-to-public-after-150-years-in-private-hands",
+          "headline": "Gollans Valley Opens to the Public After 150 Years in Private Hands, Expanding Wellington's East Harbour Regional Park",
+          "start": 8.46,
+          "duration": 106.28
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/",
+          "headline": "New Jaguar Refuge Closes a Key Gap in a Pantanal Wildlife Corridor Bigger Than Belgium",
+          "start": 114.74,
+          "duration": 84.24
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/",
+          "headline": "Food Allergy Rates Among Children Have Fallen by a Third Since Early-Feeding Guidelines",
+          "start": 198.98,
+          "duration": 87.04
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/",
+          "headline": "Western Australian Cattle Station Becomes a 498-Square-Mile Wildlife Sanctuary After Record Donation",
+          "start": 286.02,
+          "duration": 85.16
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-17/happy-news-2026-12-17.mp3"
+    },
+    {
       "date": "2026-12-16",
       "title": "Happy News \u2014 16 December 2026",
       "runKey": "2026-12-16T23:00:00Z",
@@ -727,5 +765,5 @@
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-17/happy-news-2026-11-17.mp3"
     }
   ],
-  "updated": "2026-12-16T22:55:43Z"
+  "updated": "2026-12-17T20:19:36Z"
 }
