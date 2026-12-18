@@ -1,6 +1,44 @@
 {
   "episodes": [
     {
+      "date": "2026-12-18",
+      "title": "Happy News \u2014 18 December 2026",
+      "runKey": "2026-12-18T09:00:00Z",
+      "published": "2026-12-18T20:20:39Z",
+      "duration": 302.48,
+      "bytes": 2421227,
+      "storyCount": 4,
+      "guid": "happy-news-2026-12-18",
+      "summary": "Four good things: Critically Endangered Orinoco Crocodiles Released in Colombia in 'Miracle on the Orinoco'; Newly Found 1666 Manuscript Describes a Four-Lens Telescope Attributed to Galileo; 'Sistine Chapel of the Andes' Reopens in Bolivia After Restoration; Bhutan Certified Malaria-Free by the World Health Organization",
+      "chapters": [
+        {
+          "url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
+          "headline": "Critically Endangered Orinoco Crocodiles Released in Colombia in 'Miracle on the Orinoco'",
+          "start": 8.06,
+          "duration": 73.12
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope/",
+          "headline": "Newly Found 1666 Manuscript Describes a Four-Lens Telescope Attributed to Galileo",
+          "start": 81.18,
+          "duration": 82.32
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/sistine-chapel-of-the-andes-and-its-sumptuous-murals-reopen-following-years-of-restoration/",
+          "headline": "'Sistine Chapel of the Andes' Reopens in Bolivia After Restoration",
+          "start": 163.5,
+          "duration": 62.74
+        },
+        {
+          "url": "https://newsonair.gov.in/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-commitment/",
+          "headline": "Bhutan Certified Malaria-Free by the World Health Organization",
+          "start": 226.24,
+          "duration": 73.38
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-18/happy-news-2026-12-18.mp3"
+    },
+    {
       "date": "2026-12-17",
       "title": "Happy News \u2014 17 December 2026",
       "runKey": "2026-12-17T09:00:00Z",
@@ -719,51 +757,7 @@
         }
       ],
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-18/happy-news-2026-11-18.mp3"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "Happy News \u2014 17 November 2026",
-      "runKey": "2026-11-17T23:45:00Z",
-      "published": "2026-11-17T23:22:55Z",
-      "duration": 365.05,
-      "bytes": 2922280,
-      "storyCount": 5,
-      "guid": "happy-news-2026-11-17",
-      "summary": "Five good things: Auckland Hobbyist's Refurbished Bikes Give Kids a Christmas Present and Families a Ride; Earthshot Prize Awards \u00a31 Million Each to Five Climate Solutions in Mumbai; West Coast's First Recorded Sea Turtle Nests Produce Hatchlings Released Into the Pacific; Forever Chemicals Fall About 30% in England's Rivers and 49% in Fish",
-      "chapters": [
-        {
-          "url": "https://www.rnz.co.nz/news/community/2647412/refurbished-bikes-bring-christmas-cheer",
-          "headline": "Auckland Hobbyist's Refurbished Bikes Give Kids a Christmas Present and Families a Ride",
-          "start": 8.5,
-          "duration": 56.52
-        },
-        {
-          "url": "https://news.mongabay.com/short-article/2026/11/prince-williams-presents-earthshot-prize-winners-with-1-3m-each-in-mumbai/",
-          "headline": "Earthshot Prize Awards \u00a31 Million Each to Five Climate Solutions in Mumbai",
-          "start": 65.02,
-          "duration": 57.66
-        },
-        {
-          "url": "https://www.goodnewsnetwork.org/west-coasts-first-ever-sea-turtle-hatchlings-released-into-the-pacific-look/",
-          "headline": "West Coast's First Recorded Sea Turtle Nests Produce Hatchlings Released Into the Pacific",
-          "start": 122.68,
-          "duration": 95.3
-        },
-        {
-          "url": "https://www.goodnewsnetwork.org/30-drop-in-levels-of-forever-chemicals-in-englands-rivers-49-in-fish-brilliant-to-see/",
-          "headline": "Forever Chemicals Fall About 30% in England's Rivers and 49% in Fish",
-          "start": 217.98,
-          "duration": 86.92
-        },
-        {
-          "url": "https://www.sciencedaily.com/releases/2026/11/261112230450.htm",
-          "headline": "Fibre Supplement Improves Gut Health in People With IBS in Randomised Trial",
-          "start": 304.9,
-          "duration": 57.22
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-17/happy-news-2026-11-17.mp3"
     }
   ],
-  "updated": "2026-12-17T20:19:36Z"
+  "updated": "2026-12-18T20:21:02Z"
 }

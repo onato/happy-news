@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:19:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 20:21:02 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 18 December 2026</title>
+      <description>Four good things: Critically Endangered Orinoco Crocodiles Released in Colombia in 'Miracle on the Orinoco'; Newly Found 1666 Manuscript Describes a Four-Lens Telescope Attributed to Galileo; 'Sistine Chapel of the Andes' Reopens in Bolivia After Restoration; Bhutan Certified Malaria-Free by the World Health Organization</description>
+      <itunes:summary>Four good things: Critically Endangered Orinoco Crocodiles Released in Colombia in 'Miracle on the Orinoco'; Newly Found 1666 Manuscript Describes a Four-Lens Telescope Attributed to Galileo; 'Sistine Chapel of the Andes' Reopens in Bolivia After Restoration; Bhutan Certified Malaria-Free by the World Health Organization</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 20:20:39 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-18/happy-news-2026-12-18.mp3" length="2421227" type="audio/mpeg" />
+      <itunes:duration>0:05:02</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 17 December 2026</title>
       <description>Four good things: Gollans Valley Opens to the Public After 150 Years in Private Hands, Expanding Wellington's East Harbour Regional Park; New Jaguar Refuge Closes a Key Gap in a Pantanal Wildlife Corridor Bigger Than Belgium; Food Allergy Rates Among Children Have Fallen by a Third Since Early-Feeding Guidelines; Western Australian Cattle Station Becomes a 498-Square-Mile Wildlife Sanctuary After Record Donation</description>
@@ -274,18 +286,6 @@
       <pubDate>Wed, 18 Nov 2026 22:52:54 +0000</pubDate>
       <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-18/happy-news-2026-11-18.mp3" length="1617183" type="audio/mpeg" />
       <itunes:duration>0:03:22</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Happy News — 17 November 2026</title>
-      <description>Five good things: Auckland Hobbyist's Refurbished Bikes Give Kids a Christmas Present and Families a Ride; Earthshot Prize Awards £1 Million Each to Five Climate Solutions in Mumbai; West Coast's First Recorded Sea Turtle Nests Produce Hatchlings Released Into the Pacific; Forever Chemicals Fall About 30% in England's Rivers and 49% in Fish</description>
-      <itunes:summary>Five good things: Auckland Hobbyist's Refurbished Bikes Give Kids a Christmas Present and Families a Ride; Earthshot Prize Awards £1 Million Each to Five Climate Solutions in Mumbai; West Coast's First Recorded Sea Turtle Nests Produce Hatchlings Released Into the Pacific; Forever Chemicals Fall About 30% in England's Rivers and 49% in Fish</itunes:summary>
-      <link>https://www.onato.com/happy-news/</link>
-      <guid isPermaLink="false">happy-news-2026-11-17</guid>
-      <pubDate>Tue, 17 Nov 2026 23:22:55 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-17/happy-news-2026-11-17.mp3" length="2922280" type="audio/mpeg" />
-      <itunes:duration>0:06:05</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
