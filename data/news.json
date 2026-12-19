@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-18T09:00:00Z",
+  "updated": "2026-12-19T09:00:00Z",
   "stories": [
+    {
+      "headline": "Honeybee Semen Contains Natural Acids That Fight a Deadly Gut Parasite",
+      "summary": "UC Riverside researchers found male honeybees' seminal fluid carries antifungal acids that guard against the Nosema parasite. Feeding those acids to infected bees cut infection by about 73% in lab tests, pointing to a possible new tool for beekeepers.",
+      "narrative": "Honeybees have a new ally in the fight against one of their most widespread parasites, and it comes from an unlikely place.\n\nResearchers at the University of California, Riverside studied Nosema ceranae, a fungal parasite that lives in a bee's midgut and eats away the tissue it needs to absorb nutrients. Infected bees can look healthy but die sooner, and in a Spanish field study untreated colonies produced roughly half the honey of treated ones.\n\nThe team, led by entomologist Boris Baer, analysed the seminal fluid of male honeybees and found 165 compounds. Among them were three known antifungal acids: benzoic, citric and oxalic acid, plus a protein that helps defend against the parasite. Because drones can pass Nosema to queens when they mate, the defence probably evolved to protect the hive's future queen.\n\nWhen the researchers added the acids to sugar water and fed it to infected bees, infection fell by about seventy-three percent compared with plain sugar water. Citric acid also reduced deaths, and even bees that stayed infected carried fewer spores. The acids occur naturally in foods like lemons and rhubarb.\n\nThe work was done in the lab, and the team now plans to test it in working hives. Baer cautions that supplements should be kept for serious outbreaks, because bees are good at handling parasites themselves. Still, it is a promising, low-tech lead for protecting pollinators that so much of our food depends on. The findings appear in the journal Proceedings of the National Academy of Sciences.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+      "source": "ScienceDaily",
+      "published": "2026-12-18T12:00:00Z",
+      "category": "Science",
+      "added": "2026-12-19T09:00:00Z"
+    },
+    {
+      "headline": "Philadelphia Nursing Home Throws 105-Year-Old Resident a Winter Wonderland Prom",
+      "summary": "Staff at Maplewood Nursing and Rehabilitation Center made up for two uncelebrated birthdays with a prom for Lucy Taylor, who turned 105. Community members donated time and the city council supplied food.",
+      "narrative": "Lucy Taylor turned 105 on December thirteenth, and this week she was crowned prom queen.\n\nTaylor has lived at Maplewood Nursing and Rehabilitation Center in Philadelphia for seventeen years. When assistant director of nursing Kalima Johnson started there, Taylor was about to turn 103, and Johnson learned nobody had marked her birthday. For her 105th, the staff decided to make up for lost time.\n\nOn Tuesday they held a winter wonderland prom for Taylor and every resident. There was a photo booth, a catered dinner, a live DJ and entertainment. Johnson and her boss spent a weekend shopping so everyone could dress up, and she says they called in a few favours. Taylor wore a glittery dress, a sash and a tiara.\n\nCommunity members gave their time, and the city council provided the food. Resident Richie Correa said events like this matter most for people who may not have family to go home to. As for the secret to a long life, Johnson says Taylor takes no medication at all, not even a vitamin.",
+      "url": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
+      "source": "Good News Network",
+      "published": "2026-12-17T12:00:00Z",
+      "category": "Community",
+      "added": "2026-12-19T09:00:00Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-22.jpg"
+    },
+    {
+      "headline": "Woman Who Asked for Christmas Cards as a Dying Child in 1960 Is Alive 66 Years Later",
+      "summary": "Dorothy Ridgeway, thought to be dying at nine, received over 500,000 Christmas cards in 1960. She recovered, and a Virginia TV anchor has now tracked her down and told her story.",
+      "narrative": "In 1960, nine-year-old Dorothy Ridgeway of Hardy, Virginia, was believed to be dying of a rare illness now called Langerhans cell histiocytosis. She asked for Christmas cards.\n\nThe news travelled over the weather wire, and cards poured in by the truckload from England, Finland, Russia and beyond, along with dolls and stuffed animals and a card from first lady Mamie Eisenhower. The mail overwhelmed the village's one-room post office, so it moved to a community centre, and the Air Force flew in a transport plane to help carry it.\n\nDorothy lived with her parents and three sisters in a four-room farmhouse with no indoor plumbing, and the neighbours pitched in to sort the avalanche. Most of the cards have since been lost to time and a leaky roof, but a few remain, including a Scandinavian doll and a card from Moscow.\n\nShe beat the disease. After many major surgeries she stands about four feet tall, and her older sister Polly Vincent has long cared for her. This month, TV anchor John Carlin asked viewers what became of her, Polly replied, and the sisters shared the story. Dorothy, now in Boones Mill, still welcomes Christmas cards.",
+      "url": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
+      "source": "Good News Network",
+      "published": "2026-12-18T12:00:00Z",
+      "category": "Community",
+      "added": "2026-12-19T09:00:00Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-20.jpg"
+    },
     {
       "headline": "Bhutan Certified Malaria-Free by the World Health Organization",
       "summary": "The WHO has certified Bhutan as malaria-free after decades of sustained effort. Cases fell from about 40,000 in 1994 to a single local case in 2021.",
@@ -2103,37 +2135,6 @@
       "category": "Animals",
       "added": "2026-10-07T21:10:00Z",
       "image": "https://sdhumane.org/wp-content/uploads/2026/10/Bobcat-Screenshot-2026-10-05-at-10.49.01-AM.png"
-    },
-    {
-      "headline": "NASA's Roman Space Telescope Passes Stability Tests and Its Coronagraph Sees First Light",
-      "summary": "NASA's Nancy Grace Roman Space Telescope held steady to better than 1/100,000 of a degree in pointing tests, and its Coronagraph Instrument captured its first starlight on September 22. The results show the planet-imaging technology works as designed.",
-      "narrative": "NASA's Nancy Grace Roman Space Telescope has cleared two big hurdles on the way to full science operations. Engineers tested its fine-guidance system from September 15 to 21, and the telescope held its aim steady to better than one hundred-thousandth of a degree, for half an hour with the Wide Field Instrument and for eight hours with the Coronagraph.\n\nNASA compares this to holding a laser steady on a dime from about 150 miles away, with a target of about 230 miles. The system works by tracking reference stars with precisely known positions and making tiny corrections about four times a second.\n\nOn September 22 the Coronagraph Instrument received cosmic light for the first time. Its first image, of a faint star in the Large Magellanic Cloud, was noisy because the detectors were still warmer than their final operating temperature. A second observation, after cooling, captured several stars in one frame and confirmed that the pointing and sensitivity are as expected.\n\nThe coronagraph is a technology demonstration designed to block starlight so faint planets can be seen, a step toward imaging Earth-like worlds. In the coming weeks the team plans to test a new spectral guiding mode as well.",
-      "url": "https://www.sciencedaily.com/releases/2026/10/261001214057.htm",
-      "source": "ScienceDaily",
-      "published": "2026-10-02T00:00:00Z",
-      "category": "Science",
-      "added": "2026-10-07T21:10:00Z"
-    },
-    {
-      "headline": "Underwater Shades Protected Florida Brain Corals During Record Heat and Helped Them Regain Colour",
-      "summary": "In a Florida Keys experiment during the second-hottest summer on record, small umbrella-like shades over brain corals minimised bleaching and let some corals recover colour. Researchers say it could offer temporary protection for small, high-value reef patches.",
-      "narrative": "Scientists in the Florida Keys have tested a surprisingly simple way to help coral survive marine heatwaves: give it some shade.\n\nIn the summer of 2024, which was the second-hottest on record in those waters, the team set up twenty custom-made shades over ten colonies of two species of brain coral. Each shade was a frame of pipes with nylon cloth stretched across it, tied to the seabed and floating about thirty centimetres above the coral. Twenty matching corals without shades were monitored as a comparison.\n\nThe shades cannot cool the water. What they do is block ultraviolet light and intense sunlight, which make heat damage far worse. The shaded corals bleached much less, and some even regained some of their colour, a sign that their health was improving.\n\nThe researchers are upfront that this is a small-scale, temporary measure, and it will not save reefs on its own. But for a few especially valuable colonies, such as ones used in restoration work, it could buy precious time through the worst weeks of a heatwave.\n\nIt is a hopeful result in a field that often delivers grim news: a cheap, low-tech tool that measurably helped living coral get through extreme heat.",
-      "url": "https://www.frontiersin.org/news/2026/10/02/underwater-umbrellas-coral-reefs-could-help-protect-against-heat-damage-frontiers-marine-science",
-      "source": "Frontiers",
-      "published": "2026-10-02T00:00:00Z",
-      "category": "Environment",
-      "added": "2026-10-05T12:00:00Z"
-    },
-    {
-      "headline": "Giant Wētāpunga Bred for 15 Years Has Gone From Endangered to Increasing",
-      "summary": "New Zealand's heaviest insect has been bred in captivity and released at ten new wild sites, with around 11,000 wētā moved in 45 translocations. Its conservation status has improved from Nationally Endangered to Nationally Increasing, and several generations are now being born in the wild.",
-      "narrative": "A new scientific paper has pulled together one of the most thorough accounts ever written of bringing an invertebrate back from the brink in Aotearoa New Zealand, and the news is good. The wētāpunga, the country's heaviest insect, is recovering.\n\nFor a long time the giant wētā survived in just one place, Te Hauturu-o-Toi, also known as Little Barrier Island, because introduced rats, stoats and other pests had wiped it out everywhere else. A small number were collected from the island to start a breeding colony at Butterfly Creek, and Auckland Zoo joined in with its own breeding work.\n\nOver about fifteen years, tens of thousands of wētāpunga were bred. Around eleven thousand of them were released across forty-five separate translocations to ten new wild sites, including predator-free islands in the Hauraki Gulf and Bay of Islands and, more recently, mainland reserves.\n\nThe results are showing up in the wild. At least four generations have now been born on Motuora and Tiritiri Matangi islands, which means the insects are not just surviving but breeding and establishing themselves. Their official threat status has moved from Nationally Endangered in 2004 to Nationally Increasing in 2022.\n\nNgāti Manuhiri, the kaitiaki of the wētāpunga on Hauturu, have been a central partner in the work, alongside the zoo, community groups and funders. It is a reminder that even the less cuddly species can be saved with patience over a decade and a half.",
-      "url": "https://phys.org/news/2026-10-success-story-zealand-heaviest-insect.html",
-      "source": "Phys.org",
-      "published": "2026-10-02T00:00:00Z",
-      "category": "Animals",
-      "added": "2026-10-04T19:30:00Z",
-      "image": "https://scx1.b-cdn.net/csz/news/800a/2026/wtpunga-recovery-a-con-3.jpg"
     }
   ]
 }
