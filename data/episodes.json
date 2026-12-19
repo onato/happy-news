@@ -1,6 +1,38 @@
 {
   "episodes": [
     {
+      "date": "2026-12-19",
+      "title": "Happy News \u2014 19 December 2026",
+      "runKey": "2026-12-19T09:00:00Z",
+      "published": "2026-12-19T19:32:34Z",
+      "duration": 262.8,
+      "bytes": 2103784,
+      "storyCount": 3,
+      "guid": "happy-news-2026-12-19",
+      "summary": "Three good things: Honeybee Semen Contains Natural Acids That Fight a Deadly Gut Parasite; Woman Who Asked for Christmas Cards as a Dying Child in 1960 Is Alive 66 Years Later; Philadelphia Nursing Home Throws 105-Year-Old Resident a Winter Wonderland Prom",
+      "chapters": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+          "headline": "Honeybee Semen Contains Natural Acids That Fight a Deadly Gut Parasite",
+          "start": 8.4,
+          "duration": 101.76
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
+          "headline": "Woman Who Asked for Christmas Cards as a Dying Child in 1960 Is Alive 66 Years Later",
+          "start": 110.16,
+          "duration": 78.62
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
+          "headline": "Philadelphia Nursing Home Throws 105-Year-Old Resident a Winter Wonderland Prom",
+          "start": 188.78,
+          "duration": 71.06
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-19/happy-news-2026-12-19.mp3"
+    },
+    {
       "date": "2026-12-18",
       "title": "Happy News \u2014 18 December 2026",
       "runKey": "2026-12-18T09:00:00Z",
@@ -731,33 +763,7 @@
         }
       ],
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-20/happy-news-2026-11-20.mp3"
-    },
-    {
-      "date": "2026-11-18",
-      "title": "Happy News \u2014 18 November 2026",
-      "runKey": "2026-11-18T22:55:00Z",
-      "published": "2026-11-18T22:52:54Z",
-      "duration": 201.99,
-      "bytes": 1617183,
-      "storyCount": 2,
-      "guid": "happy-news-2026-11-18",
-      "summary": "Two good things: Bay of Plenty Volunteer Helps Get Free Tracking Devices to People at Risk of Going Missing; Algeria Repays Kansas Town's World Cup Welcome With a Trip of a Lifetime",
-      "chapters": [
-        {
-          "url": "https://dailyencourager.co.nz/corey-helps-keep-people-safe/",
-          "headline": "Bay of Plenty Volunteer Helps Get Free Tracking Devices to People at Risk of Going Missing",
-          "start": 8.02,
-          "duration": 103.82
-        },
-        {
-          "url": "https://www.goodnewsnetwork.org/algeria-returns-kindness-shown-by-kansans-who-welcomed-its-world-cup-team-with-the-trip-of-a-lifetime/",
-          "headline": "Algeria Repays Kansas Town's World Cup Welcome With a Trip of a Lifetime",
-          "start": 111.84,
-          "duration": 87.2
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-18/happy-news-2026-11-18.mp3"
     }
   ],
-  "updated": "2026-12-18T20:21:02Z"
+  "updated": "2026-12-19T19:32:55Z"
 }

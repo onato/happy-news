@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 20:21:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:32:55 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 19 December 2026</title>
+      <description>Three good things: Honeybee Semen Contains Natural Acids That Fight a Deadly Gut Parasite; Woman Who Asked for Christmas Cards as a Dying Child in 1960 Is Alive 66 Years Later; Philadelphia Nursing Home Throws 105-Year-Old Resident a Winter Wonderland Prom</description>
+      <itunes:summary>Three good things: Honeybee Semen Contains Natural Acids That Fight a Deadly Gut Parasite; Woman Who Asked for Christmas Cards as a Dying Child in 1960 Is Alive 66 Years Later; Philadelphia Nursing Home Throws 105-Year-Old Resident a Winter Wonderland Prom</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 19:32:34 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-19/happy-news-2026-12-19.mp3" length="2103784" type="audio/mpeg" />
+      <itunes:duration>0:04:23</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 18 December 2026</title>
       <description>Four good things: Critically Endangered Orinoco Crocodiles Released in Colombia in 'Miracle on the Orinoco'; Newly Found 1666 Manuscript Describes a Four-Lens Telescope Attributed to Galileo; 'Sistine Chapel of the Andes' Reopens in Bolivia After Restoration; Bhutan Certified Malaria-Free by the World Health Organization</description>
@@ -274,18 +286,6 @@
       <pubDate>Fri, 20 Nov 2026 22:31:34 +0000</pubDate>
       <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-20/happy-news-2026-11-20.mp3" length="2284530" type="audio/mpeg" />
       <itunes:duration>0:04:45</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Happy News — 18 November 2026</title>
-      <description>Two good things: Bay of Plenty Volunteer Helps Get Free Tracking Devices to People at Risk of Going Missing; Algeria Repays Kansas Town's World Cup Welcome With a Trip of a Lifetime</description>
-      <itunes:summary>Two good things: Bay of Plenty Volunteer Helps Get Free Tracking Devices to People at Risk of Going Missing; Algeria Repays Kansas Town's World Cup Welcome With a Trip of a Lifetime</itunes:summary>
-      <link>https://www.onato.com/happy-news/</link>
-      <guid isPermaLink="false">happy-news-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 22:52:54 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-18/happy-news-2026-11-18.mp3" length="1617183" type="audio/mpeg" />
-      <itunes:duration>0:03:22</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
