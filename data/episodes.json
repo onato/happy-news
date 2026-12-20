@@ -1,6 +1,32 @@
 {
   "episodes": [
     {
+      "date": "2026-12-20",
+      "title": "Happy News \u2014 20 December 2026",
+      "runKey": "2026-12-20T19:55:00Z",
+      "published": "2026-12-20T19:49:04Z",
+      "duration": 164.0,
+      "bytes": 1313246,
+      "storyCount": 2,
+      "guid": "happy-news-2026-12-20",
+      "summary": "Two good things: MacKenzie Scott Gives $1 Billion to Feeding America, the Largest Gift in Its History; Tahoe Martis Headwaters: 7,539 Acres Near Lake Tahoe Protected as Public Land",
+      "chapters": [
+        {
+          "url": "https://www.kptv.com/2026/12/16/philanthropist-mackenzie-scott-donates-1-billion-feeding-america-help-fight-hunger-us/",
+          "headline": "MacKenzie Scott Gives $1 Billion to Feeding America, the Largest Gift in Its History",
+          "start": 8.04,
+          "duration": 80.36
+        },
+        {
+          "url": "https://www.nature.org/en-us/newsroom/ca-tahoe-martis-protection/",
+          "headline": "Tahoe Martis Headwaters: 7,539 Acres Near Lake Tahoe Protected as Public Land",
+          "start": 88.4,
+          "duration": 72.74
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-20/happy-news-2026-12-20.mp3"
+    },
+    {
       "date": "2026-12-19",
       "title": "Happy News \u2014 19 December 2026",
       "runKey": "2026-12-19T09:00:00Z",
@@ -765,5 +791,5 @@
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-20/happy-news-2026-11-20.mp3"
     }
   ],
-  "updated": "2026-12-19T19:32:55Z"
+  "updated": "2026-12-20T19:49:12Z"
 }
