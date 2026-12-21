@@ -1,6 +1,44 @@
 {
   "episodes": [
     {
+      "date": "2026-12-21",
+      "title": "Happy News \u2014 21 December 2026",
+      "runKey": "2026-12-21T22:55:00Z",
+      "published": "2026-12-21T22:53:21Z",
+      "duration": 354.01,
+      "bytes": 2833888,
+      "storyCount": 4,
+      "guid": "happy-news-2026-12-21",
+      "summary": "Four good things: S\u00e3o Paulo Barber Makes Free Custom Hairpieces for Children Who Lost Their Hair After Injuries; Non-Verbal Autistic Man in Canberra Recycles Over a Million Bottles and Cans, Raising $32,000 for Charity; Festival Wee Is Being Turned Into Fertiliser to Grow 4,500 Native Trees in Wales; Marine Protected Areas Are Bringing Oceans Back to Life, From Turkey to Zanzibar",
+      "chapters": [
+        {
+          "url": "https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/",
+          "headline": "S\u00e3o Paulo Barber Makes Free Custom Hairpieces for Children Who Lost Their Hair After Injuries",
+          "start": 8.14,
+          "duration": 72.32
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
+          "headline": "Non-Verbal Autistic Man in Canberra Recycles Over a Million Bottles and Cans, Raising $32,000 for Charity",
+          "start": 80.46,
+          "duration": 64.5
+        },
+        {
+          "url": "https://www.positive.news/society/wee-cycling-the-startup-feeding-trees-with-festival-waste/",
+          "headline": "Festival Wee Is Being Turned Into Fertiliser to Grow 4,500 Native Trees in Wales",
+          "start": 144.96,
+          "duration": 90.36
+        },
+        {
+          "url": "https://www.positive.news/society/what-happens-when-we-give-the-oceans-time/",
+          "headline": "Marine Protected Areas Are Bringing Oceans Back to Life, From Turkey to Zanzibar",
+          "start": 235.32,
+          "duration": 115.8
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-21/happy-news-2026-12-21.mp3"
+    },
+    {
       "date": "2026-12-20",
       "title": "Happy News \u2014 20 December 2026",
       "runKey": "2026-12-20T19:55:00Z",
@@ -757,39 +795,7 @@
         }
       ],
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-22/happy-news-2026-11-22.mp3"
-    },
-    {
-      "date": "2026-11-20",
-      "title": "Happy News \u2014 20 November 2026",
-      "runKey": "2026-11-20T22:45:00Z",
-      "published": "2026-11-20T22:31:34Z",
-      "duration": 285.38,
-      "bytes": 2284530,
-      "storyCount": 3,
-      "guid": "happy-news-2026-11-20",
-      "summary": "Three good things: Takah\u0113 Chick Hatches at Farewell Spit Just Months After Birds Were Released There; Ladakh's Black-Necked Crane Count Climbs 25% to 108 as Ex-Servicemen Guard Nests; Leukemia Vaccine Extends Survival in Phase 3 Trial, Cutting Risk of Death by 41%",
-      "chapters": [
-        {
-          "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/new-takahe-chick-a-boost-for-conservation-at-onetahuafarewell-spit/",
-          "headline": "Takah\u0113 Chick Hatches at Farewell Spit Just Months After Birds Were Released There",
-          "start": 8.1,
-          "duration": 95.82
-        },
-        {
-          "url": "http://www.dailyexcelsior.com/lg-appreciates-epf-as-black-necked-crane-population-reaches-108-in-2026",
-          "headline": "Ladakh's Black-Necked Crane Count Climbs 25% to 108 as Ex-Servicemen Guard Nests",
-          "start": 103.92,
-          "duration": 78.26
-        },
-        {
-          "url": "https://www.mskcc.org/news-releases/investigational-peptide-vaccine-demonstrates-survival-benefit-in-people-with-acute-myeloid-leukemia",
-          "headline": "Leukemia Vaccine Extends Survival in Phase 3 Trial, Cutting Risk of Death by 41%",
-          "start": 182.18,
-          "duration": 100.24
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-20/happy-news-2026-11-20.mp3"
     }
   ],
-  "updated": "2026-12-20T19:49:12Z"
+  "updated": "2026-12-21T22:53:41Z"
 }

@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 19:49:13 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:53:41 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 21 December 2026</title>
+      <description>Four good things: São Paulo Barber Makes Free Custom Hairpieces for Children Who Lost Their Hair After Injuries; Non-Verbal Autistic Man in Canberra Recycles Over a Million Bottles and Cans, Raising $32,000 for Charity; Festival Wee Is Being Turned Into Fertiliser to Grow 4,500 Native Trees in Wales; Marine Protected Areas Are Bringing Oceans Back to Life, From Turkey to Zanzibar</description>
+      <itunes:summary>Four good things: São Paulo Barber Makes Free Custom Hairpieces for Children Who Lost Their Hair After Injuries; Non-Verbal Autistic Man in Canberra Recycles Over a Million Bottles and Cans, Raising $32,000 for Charity; Festival Wee Is Being Turned Into Fertiliser to Grow 4,500 Native Trees in Wales; Marine Protected Areas Are Bringing Oceans Back to Life, From Turkey to Zanzibar</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 22:53:21 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-21/happy-news-2026-12-21.mp3" length="2833888" type="audio/mpeg" />
+      <itunes:duration>0:05:54</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 20 December 2026</title>
       <description>Two good things: MacKenzie Scott Gives $1 Billion to Feeding America, the Largest Gift in Its History; Tahoe Martis Headwaters: 7,539 Acres Near Lake Tahoe Protected as Public Land</description>
@@ -286,18 +298,6 @@
       <pubDate>Sun, 22 Nov 2026 21:35:50 +0000</pubDate>
       <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-22/happy-news-2026-11-22.mp3" length="3217289" type="audio/mpeg" />
       <itunes:duration>0:06:42</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Happy News — 20 November 2026</title>
-      <description>Three good things: Takahē Chick Hatches at Farewell Spit Just Months After Birds Were Released There; Ladakh's Black-Necked Crane Count Climbs 25% to 108 as Ex-Servicemen Guard Nests; Leukemia Vaccine Extends Survival in Phase 3 Trial, Cutting Risk of Death by 41%</description>
-      <itunes:summary>Three good things: Takahē Chick Hatches at Farewell Spit Just Months After Birds Were Released There; Ladakh's Black-Necked Crane Count Climbs 25% to 108 as Ex-Servicemen Guard Nests; Leukemia Vaccine Extends Survival in Phase 3 Trial, Cutting Risk of Death by 41%</itunes:summary>
-      <link>https://www.onato.com/happy-news/</link>
-      <guid isPermaLink="false">happy-news-2026-11-20</guid>
-      <pubDate>Fri, 20 Nov 2026 22:31:34 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-20/happy-news-2026-11-20.mp3" length="2284530" type="audio/mpeg" />
-      <itunes:duration>0:04:45</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
