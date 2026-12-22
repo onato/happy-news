@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:53:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:17:35 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 22 December 2026</title>
+      <description>Four good things: Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband's Brain Cancer Diagnosis; Solar Panels Floating on Its Reservoir Now Power an Ohio Water Treatment Plant; Omaha Volunteers Help Chicago Man Find His Dog Sunny After He Bolted Hundreds of Miles From Home; Tiny Colorado Shrew Becomes the First New US Land Mammal Species Found in Nearly 90 Years</description>
+      <itunes:summary>Four good things: Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband's Brain Cancer Diagnosis; Solar Panels Floating on Its Reservoir Now Power an Ohio Water Treatment Plant; Omaha Volunteers Help Chicago Man Find His Dog Sunny After He Bolted Hundreds of Miles From Home; Tiny Colorado Shrew Becomes the First New US Land Mammal Species Found in Nearly 90 Years</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 21:17:16 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-22/happy-news-2026-12-22.mp3" length="2453551" type="audio/mpeg" />
+      <itunes:duration>0:05:07</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 21 December 2026</title>
       <description>Four good things: São Paulo Barber Makes Free Custom Hairpieces for Children Who Lost Their Hair After Injuries; Non-Verbal Autistic Man in Canberra Recycles Over a Million Bottles and Cans, Raising $32,000 for Charity; Festival Wee Is Being Turned Into Fertiliser to Grow 4,500 Native Trees in Wales; Marine Protected Areas Are Bringing Oceans Back to Life, From Turkey to Zanzibar</description>

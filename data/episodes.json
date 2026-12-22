@@ -1,6 +1,44 @@
 {
   "episodes": [
     {
+      "date": "2026-12-22",
+      "title": "Happy News \u2014 22 December 2026",
+      "runKey": "2026-12-22T21:40:00Z",
+      "published": "2026-12-22T21:17:16Z",
+      "duration": 306.52,
+      "bytes": 2453551,
+      "storyCount": 4,
+      "guid": "happy-news-2026-12-22",
+      "summary": "Four good things: Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband's Brain Cancer Diagnosis; Solar Panels Floating on Its Reservoir Now Power an Ohio Water Treatment Plant; Omaha Volunteers Help Chicago Man Find His Dog Sunny After He Bolted Hundreds of Miles From Home; Tiny Colorado Shrew Becomes the First New US Land Mammal Species Found in Nearly 90 Years",
+      "chapters": [
+        {
+          "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
+          "headline": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband's Brain Cancer Diagnosis",
+          "start": 8.52,
+          "duration": 63.02
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
+          "headline": "Solar Panels Floating on Its Reservoir Now Power an Ohio Water Treatment Plant",
+          "start": 71.54,
+          "duration": 82.38
+        },
+        {
+          "url": "https://www.wowt.com/2026/12/18/omaha-area-volunteers-help-chicago-man-find-lost-dog/",
+          "headline": "Omaha Volunteers Help Chicago Man Find His Dog Sunny After He Bolted Hundreds of Miles From Home",
+          "start": 153.92,
+          "duration": 52.56
+        },
+        {
+          "url": "https://www.axios.com/local/boulder/2026/12/15/new-shrew-species-colorado-mammal-discovery",
+          "headline": "Tiny Colorado Shrew Becomes the First New US Land Mammal Species Found in Nearly 90 Years",
+          "start": 206.48,
+          "duration": 97.08
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-22/happy-news-2026-12-22.mp3"
+    },
+    {
       "date": "2026-12-21",
       "title": "Happy News \u2014 21 December 2026",
       "runKey": "2026-12-21T22:55:00Z",
@@ -797,5 +835,5 @@
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-22/happy-news-2026-11-22.mp3"
     }
   ],
-  "updated": "2026-12-21T22:53:41Z"
+  "updated": "2026-12-22T21:17:34Z"
 }
