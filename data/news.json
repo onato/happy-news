@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-22T21:40:00Z",
+  "updated": "2026-12-23T21:30:00Z",
   "stories": [
+    {
+      "headline": "Manukau Harbour Recognised as an International Site for Migratory Shorebirds",
+      "summary": "Auckland's Manukau Harbour has been formally added to the East Asian-Australasian Flyway network, recognising its importance to godwits, knots and thousands of other migratory waterbirds. The listing is expected to support stronger protection and shared conservation work with sites along the flyway.",
+      "narrative": "Manukau Harbour, on Auckland's western side, has been formally welcomed into the East Asian-Australasian Flyway Site Network, an international chain of places that migratory waterbirds rely on.\n\nEvery spring, shorebirds arrive in New Zealand after epic journeys from as far away as Alaska and Siberia. At the Manukau, bar-tailed godwits, known in te reo as kuaka, and red knots, or huahou, rest and feed on the tidal flats, hunting shellfish, snails, crustaceans and worms. More than twenty thousand migratory waterbirds use the harbour each year, and many fatten up and grow their breeding plumage there before heading north again.\n\nThe nomination was led by the Department of Conservation, with backing from Auckland Council and the flyway partnership, and mana whenua advised on the harbour's significance. Those involved say the harbour holds deep cultural value as well as ecological importance.\n\nMany of these bird populations are declining because of habitat loss, predators and disturbance from people. The recognition is voluntary and not legally binding, but officials expect it to strengthen future protection, raise public awareness of the birds' remarkable travels, and open the door to shared projects with other network sites, such as an existing sister-site link between Pūkorokoro Miranda and Yalu Jiang in China.\n\nFor Aucklanders, it is a reminder that one of the world's great migrations ends on their doorstep, and that looking after the harbour helps keep it going.",
+      "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/international-recognition-for-manukau-harbour/",
+      "source": "Department of Conservation",
+      "published": "2026-12-17T00:00:00Z",
+      "category": "Environment",
+      "added": "2026-12-23T21:30:00Z"
+    },
+    {
+      "headline": "Ancient Forests Swallowed by the Sea Have Become 'Peat Reefs' Teeming With Marine Life",
+      "summary": "Scientists in Mozambique have found submerged peat deposits, remnants of ancient coastal forests, that now host fish diversity comparable to nearby coral reefs. The discovery suggests similar habitats may exist elsewhere and offers new refuges for marine life.",
+      "narrative": "Off the coast of Mozambique, researchers have found a kind of reef nobody had studied before, built not from coral but from the remains of drowned forests.\n\nThe team, from the Bazaruto Center for Scientific Studies, surveyed three so-called peat reefs in the Bazaruto Archipelago. The peat formed between roughly three hundred and five thousand years ago from coastal swamps and trees. Over time, waves stripped away the sand covering it, leaving firm platforms that sea life could settle on.\n\nThere is no living coral on them, yet the fish are abundant. Each reef held between twenty-six and thirty-six small fish species, similar to a coral reef nearby, and sharks, rays, turtles, dugongs and lobsters visit too. Seagrass and seaweed grow across the surface, and young fish shelter in the crevices.\n\nThe reefs sit in shallow water, are exposed by tides, and swing in temperature through the day, so they are tough habitats. Some samples are up to forty percent organic carbon, but how much carbon they store, or release, is still an open question the scientists plan to answer.\n\nThe finding, published in Scientific Reports, is good news because it reveals unexpected shelter for wildlife at a time when coral reefs are struggling, and the authors think similar reefs may be waiting to be found in Southeast Asia, the Caribbean and West Africa.",
+      "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+      "source": "Good News Network",
+      "published": "2026-12-22T00:00:00Z",
+      "category": "Science",
+      "added": "2026-12-23T21:30:00Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Peat-reef-habitat-fauna-with-a-bluebanded-snapper-credit-Bazaruto-Center-for-Scientific-Studies-BCSS-Ocean-Observatory.jpg"
+    },
+    {
+      "headline": "Man Spends Seven Years Walking Portugal's Coast, Collecting 1.6 Tons of Plastic and a Million Cigarette Butts",
+      "summary": "German-born Andreas Noe, known as the Trash Traveller, has finished a seven-year project walking Portugal's mainland coast, Madeira and the Azores, cleaning beaches as he went. He worked with schoolchildren and locals and now gives talks on what he found.",
+      "narrative": "Andreas Noe, a German-born nomad known as the Trash Traveller, has finished a seven-year walk around Portugal's shores, picking up litter all the way.\n\nHe began in 2019 with a seven-hundred-mile trek along the mainland coast, then extended the project to Madeira, Porto Santo and all nine inhabited islands of the Azores. His final leg, about six hundred miles across the Azores, ended this summer.\n\nBy his estimate he gathered around one and a half tons of plastic and roughly one point one million cigarette butts. Water bottles and butts were the most common finds, along with surprising numbers of doll heads. In the Azores he even found pieces of lobster traps from North American fisheries, showing how far ocean currents carry rubbish.\n\nAlong the way he worked with schoolchildren, researchers and local groups, who joined him in cleaning beaches, and his parents walked with him for two weeks. He says the project turned into a journey about people and a systemic problem rather than just litter. He now gives workshops and talks to schools and companies.",
+      "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
+      "source": "Good News Network",
+      "published": "2026-12-23T00:00:00Z",
+      "category": "Community",
+      "added": "2026-12-23T21:30:00Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-The-Trash-Traveller.jpg"
+    },
     {
       "headline": "Tiny Colorado Shrew Becomes the First New US Land Mammal Species Found in Nearly 90 Years",
       "summary": "Researchers at CU Boulder have described the Miipʉvʉchi shrew, a creature weighing about as much as a penny, living in Colorado's San Juan Mountains. It is the first new US land mammal identified from newly collected animals since 1938.",
@@ -2103,27 +2135,6 @@
       "published": "2026-10-08T00:00:00Z",
       "category": "Health",
       "added": "2026-10-14T20:15:00Z"
-    },
-    {
-      "headline": "Eight Orangutans Rescued From Borneo Wildfires Are Released Back Into the Forest",
-      "summary": "Three mothers, their three daughters and two adult males were freed in a reserve in western Borneo after being rescued from summer wildfires. The release site has food, water and links to other forest.",
-      "narrative": "Eight orangutans rescued from this year's devastating wildfires in Borneo have been returned to the wild. On Friday the ninth of October, three mothers, their three daughters and two adult males were released into a reserve in the west of the island, in an operation by International Animal Rescue Indonesia and the country's forestry ministry.\n\nThey were among 46 orangutans that Indonesian authorities rescued in August and September, when fires made worse by a very strong El Niño and by land clearing swept through their habitat. Some were found stranded in plantations. One mother, Nopi, was picked up from a coconut and rubber plantation with three of her young. Another, Lifa, was found in a patch of acacia trees surrounded by oil palm. A third, called Man, had been watched since June, then evacuated with her baby when flames cut off her route to other forest.\n\nThe release site was chosen because it has plenty of food and water and connects to other forest areas, so the animals have room to settle. The charity's chief executive called the move a necessary step, and a representative said the aim is a real chance of survival in their natural home.\n\nThe wider picture is still worrying, with only around 104,000 orangutans left in Borneo and Sumatra. But for these eight, and the many rescuers who worked for weeks to save them, it is a joyful result: families that were nearly lost to the flames are back in the trees.",
-      "url": "https://www.yahoo.com/news/world/articles/orangutans-released-back-borneo-forest-191022244.html",
-      "source": "BBC News via Yahoo",
-      "published": "2026-10-11T21:53:00Z",
-      "category": "Animals",
-      "added": "2026-10-14T20:15:00Z",
-      "image": "https://media.zenfs.com/en/bbc_us_articles_995/56e483ec9dfef0639ad647aedf0785ac.jpg"
-    },
-    {
-      "headline": "FDA Approves the First Drug for Alexander Disease, a Deadly Rare Brain Disorder",
-      "summary": "The US Food and Drug Administration has approved Zanvastro, the first treatment that targets the cause of Alexander disease. In a 54-patient trial, treated patients walked faster than untreated ones, and some improved. It arrives about thirty years after the underlying research began.",
-      "narrative": "For families affected by Alexander disease, there has never been a treatment aimed at the illness itself. That changed this week, when the US Food and Drug Administration approved a drug called Zanvastro for the rare brain disorder, which affects fewer than one person in a million.\n\nAlexander disease is caused by mutations in the gene that makes a protein called GFAP. Too much of this protein builds up in brain cells and damages them, and over time the condition can interfere with movement, thinking, breathing and heart rate. It can be fatal, and until now doctors could only manage symptoms.\n\nZanvastro is an antisense drug, which means it is designed to turn down the production of GFAP. A health professional delivers it by injection into the spinal canal once every three months. It is approved for patients from infancy through adulthood.\n\nIn an international trial across thirteen sites, fifty-four patients took part. After just over a year, those who received the drug walked significantly faster than those who did not. For most, motor function held steady, and some people got better, which is striking for a disease that normally only gets worse.\n\nThe story has deep roots. In the late 1990s, researchers at the University of Wisconsin-Madison, led by Albee Messing, found that mice engineered to make extra GFAP developed the same kind of brain deposits seen in the human disease. That pointed to the genetic cause and eventually to a way to treat it. Ionis Pharmaceuticals developed the drug, and the treatment is expected to reach patients in the United States within weeks.\n\nIt is a reminder of how patient, basic research on a very rare illness can pay off decades later, and of what that means for the families who have waited for it.",
-      "url": "https://sciencedaily.com/releases/2026/10/261007042111.htm",
-      "source": "ScienceDaily",
-      "published": "2026-10-12T12:00:00Z",
-      "category": "Health",
-      "added": "2026-10-13T21:10:00Z"
     }
   ]
 }
