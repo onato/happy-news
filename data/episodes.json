@@ -1,6 +1,38 @@
 {
   "episodes": [
     {
+      "date": "2026-12-23",
+      "title": "Happy News \u2014 23 December 2026",
+      "runKey": "2026-12-23T21:30:00Z",
+      "published": "2026-12-23T21:06:07Z",
+      "duration": 273.6,
+      "bytes": 2190222,
+      "storyCount": 3,
+      "guid": "happy-news-2026-12-23",
+      "summary": "Three good things: Man Spends Seven Years Walking Portugal's Coast, Collecting 1.6 Tons of Plastic and a Million Cigarette Butts; Ancient Forests Swallowed by the Sea Have Become 'Peat Reefs' Teeming With Marine Life; Manukau Harbour Recognised as an International Site for Migratory Shorebirds",
+      "chapters": [
+        {
+          "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
+          "headline": "Man Spends Seven Years Walking Portugal's Coast, Collecting 1.6 Tons of Plastic and a Million Cigarette Butts",
+          "start": 8.48,
+          "duration": 76.34
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+          "headline": "Ancient Forests Swallowed by the Sea Have Become 'Peat Reefs' Teeming With Marine Life",
+          "start": 84.82,
+          "duration": 88.82
+        },
+        {
+          "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/international-recognition-for-manukau-harbour/",
+          "headline": "Manukau Harbour Recognised as an International Site for Migratory Shorebirds",
+          "start": 173.64,
+          "duration": 97.04
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-23/happy-news-2026-12-23.mp3"
+    },
+    {
       "date": "2026-12-22",
       "title": "Happy News \u2014 22 December 2026",
       "runKey": "2026-12-22T21:40:00Z",
@@ -795,45 +827,7 @@
         }
       ],
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-24/happy-news-2026-11-24.mp3"
-    },
-    {
-      "date": "2026-11-22",
-      "title": "Happy News \u2014 22 November 2026",
-      "runKey": "2026-11-22T21:50:00Z",
-      "published": "2026-11-22T21:35:50Z",
-      "duration": 401.98,
-      "bytes": 3217289,
-      "storyCount": 4,
-      "guid": "happy-news-2026-11-22",
-      "summary": "Four good things: Hormone-Driven High Blood Pressure Eased for Up to Two Years After Drug Treatment Stopped; Ancient DNA Reveals a New Subspecies of New Zealand's Lost Bush Wren; Native Oysters Born in Scotland's Dornoch Firth for the First Time in Over a Century; Lake Baikal, the World's Largest Freshwater Lake, Is Recovering After Decades of Drying",
-      "chapters": [
-        {
-          "url": "https://www.goodnewsnetwork.org/drug-may-actually-cure-high-blood-pressure-caused-by-hormones/",
-          "headline": "Hormone-Driven High Blood Pressure Eased for Up to Two Years After Drug Treatment Stopped",
-          "start": 8.26,
-          "duration": 91.18
-        },
-        {
-          "url": "https://www.rnz.co.nz/news/environment/2719790/the-last-bird-to-go-extinct-in-nz-has-lessons-for-saving-other-species",
-          "headline": "Ancient DNA Reveals a New Subspecies of New Zealand's Lost Bush Wren",
-          "start": 99.44,
-          "duration": 93.46
-        },
-        {
-          "url": "https://www.hw.ac.uk/news/2026/first-oysters-born-in-dornoch-firth-for-over-100-years",
-          "headline": "Native Oysters Born in Scotland's Dornoch Firth for the First Time in Over a Century",
-          "start": 192.9,
-          "duration": 108.02
-        },
-        {
-          "url": "https://phys.org/news/2026-11-world-largest-freshwater-lake-recovering.html",
-          "headline": "Lake Baikal, the World's Largest Freshwater Lake, Is Recovering After Decades of Drying",
-          "start": 300.92,
-          "duration": 98.16
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-22/happy-news-2026-11-22.mp3"
     }
   ],
-  "updated": "2026-12-22T21:17:34Z"
+  "updated": "2026-12-23T21:06:24Z"
 }

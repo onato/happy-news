@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:17:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:06:24 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 23 December 2026</title>
+      <description>Three good things: Man Spends Seven Years Walking Portugal's Coast, Collecting 1.6 Tons of Plastic and a Million Cigarette Butts; Ancient Forests Swallowed by the Sea Have Become 'Peat Reefs' Teeming With Marine Life; Manukau Harbour Recognised as an International Site for Migratory Shorebirds</description>
+      <itunes:summary>Three good things: Man Spends Seven Years Walking Portugal's Coast, Collecting 1.6 Tons of Plastic and a Million Cigarette Butts; Ancient Forests Swallowed by the Sea Have Become 'Peat Reefs' Teeming With Marine Life; Manukau Harbour Recognised as an International Site for Migratory Shorebirds</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 21:06:07 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-23/happy-news-2026-12-23.mp3" length="2190222" type="audio/mpeg" />
+      <itunes:duration>0:04:34</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 22 December 2026</title>
       <description>Four good things: Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband's Brain Cancer Diagnosis; Solar Panels Floating on Its Reservoir Now Power an Ohio Water Treatment Plant; Omaha Volunteers Help Chicago Man Find His Dog Sunny After He Bolted Hundreds of Miles From Home; Tiny Colorado Shrew Becomes the First New US Land Mammal Species Found in Nearly 90 Years</description>
@@ -298,18 +310,6 @@
       <pubDate>Tue, 24 Nov 2026 02:48:02 +0000</pubDate>
       <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-24/happy-news-2026-11-24.mp3" length="3763432" type="audio/mpeg" />
       <itunes:duration>0:07:50</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Happy News — 22 November 2026</title>
-      <description>Four good things: Hormone-Driven High Blood Pressure Eased for Up to Two Years After Drug Treatment Stopped; Ancient DNA Reveals a New Subspecies of New Zealand's Lost Bush Wren; Native Oysters Born in Scotland's Dornoch Firth for the First Time in Over a Century; Lake Baikal, the World's Largest Freshwater Lake, Is Recovering After Decades of Drying</description>
-      <itunes:summary>Four good things: Hormone-Driven High Blood Pressure Eased for Up to Two Years After Drug Treatment Stopped; Ancient DNA Reveals a New Subspecies of New Zealand's Lost Bush Wren; Native Oysters Born in Scotland's Dornoch Firth for the First Time in Over a Century; Lake Baikal, the World's Largest Freshwater Lake, Is Recovering After Decades of Drying</itunes:summary>
-      <link>https://www.onato.com/happy-news/</link>
-      <guid isPermaLink="false">happy-news-2026-11-22</guid>
-      <pubDate>Sun, 22 Nov 2026 21:35:50 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-22/happy-news-2026-11-22.mp3" length="3217289" type="audio/mpeg" />
-      <itunes:duration>0:06:42</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
