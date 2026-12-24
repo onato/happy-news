@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:06:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:04:21 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 24 December 2026</title>
+      <description>Three good things: Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River; Operation Christmas Drop Delivers a Record 300 Bundles to Remote Pacific Islands; Taranaki Sea Spurge Infestation Stamped Out</description>
+      <itunes:summary>Three good things: Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River; Operation Christmas Drop Delivers a Record 300 Bundles to Remote Pacific Islands; Taranaki Sea Spurge Infestation Stamped Out</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 21:04:06 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-24/happy-news-2026-12-24.mp3" length="1910409" type="audio/mpeg" />
+      <itunes:duration>0:03:59</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 23 December 2026</title>
       <description>Three good things: Man Spends Seven Years Walking Portugal's Coast, Collecting 1.6 Tons of Plastic and a Million Cigarette Butts; Ancient Forests Swallowed by the Sea Have Become 'Peat Reefs' Teeming With Marine Life; Manukau Harbour Recognised as an International Site for Migratory Shorebirds</description>

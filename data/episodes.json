@@ -1,6 +1,38 @@
 {
   "episodes": [
     {
+      "date": "2026-12-24",
+      "title": "Happy News \u2014 24 December 2026",
+      "runKey": "2026-12-24T21:30:00Z",
+      "published": "2026-12-24T21:04:06Z",
+      "duration": 238.65,
+      "bytes": 1910409,
+      "storyCount": 3,
+      "guid": "happy-news-2026-12-24",
+      "summary": "Three good things: Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River; Operation Christmas Drop Delivers a Record 300 Bundles to Remote Pacific Islands; Taranaki Sea Spurge Infestation Stamped Out",
+      "chapters": [
+        {
+          "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+          "headline": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+          "start": 8.5,
+          "duration": 86.64
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
+          "headline": "Operation Christmas Drop Delivers a Record 300 Bundles to Remote Pacific Islands",
+          "start": 95.14,
+          "duration": 76.68
+        },
+        {
+          "url": "https://www.rnz.co.nz/news/environment/3267340/taranaki-sea-spurge-infestation-stamped-out",
+          "headline": "Taranaki Sea Spurge Infestation Stamped Out",
+          "start": 171.82,
+          "duration": 63.92
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-24/happy-news-2026-12-24.mp3"
+    },
+    {
       "date": "2026-12-23",
       "title": "Happy News \u2014 23 December 2026",
       "runKey": "2026-12-23T21:30:00Z",
@@ -829,5 +861,5 @@
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-24/happy-news-2026-11-24.mp3"
     }
   ],
-  "updated": "2026-12-23T21:06:24Z"
+  "updated": "2026-12-24T21:04:20Z"
 }
