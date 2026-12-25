@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 21:04:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:08:29 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 25 December 2026</title>
+      <description>Two good things: 17-Year-Old 'Sock Kid' Collects and Donates More Than 20,000 Winter Items Over 10 Years; Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU</description>
+      <itunes:summary>Two good things: 17-Year-Old 'Sock Kid' Collects and Donates More Than 20,000 Winter Items Over 10 Years; Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 21:08:11 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-25/happy-news-2026-12-25.mp3" length="1583588" type="audio/mpeg" />
+      <itunes:duration>0:03:18</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 24 December 2026</title>
       <description>Three good things: Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River; Operation Christmas Drop Delivers a Record 300 Bundles to Remote Pacific Islands; Taranaki Sea Spurge Infestation Stamped Out</description>
@@ -310,18 +322,6 @@
       <pubDate>Wed, 25 Nov 2026 00:23:01 +0000</pubDate>
       <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-25/happy-news-2026-11-25.mp3" length="2118145" type="audio/mpeg" />
       <itunes:duration>0:04:25</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Happy News — 24 November 2026</title>
-      <description>Five good things: Eleven Chevron Skinks Return to Great Barrier Island After 30 Years in Auckland Zoo's Care; 'Retired' Pair of Critically Endangered Kākāriki Karaka Surprise Keepers With Two Clutches of Eggs; New Light Therapy Kills Gum Disease Bacteria While Sparing Beneficial Ones in Mice; World's First Museum Built Inside a Children's Hospital Opens in New Orleans, Fulfilling a Dying Boy's Wish</description>
-      <itunes:summary>Five good things: Eleven Chevron Skinks Return to Great Barrier Island After 30 Years in Auckland Zoo's Care; 'Retired' Pair of Critically Endangered Kākāriki Karaka Surprise Keepers With Two Clutches of Eggs; New Light Therapy Kills Gum Disease Bacteria While Sparing Beneficial Ones in Mice; World's First Museum Built Inside a Children's Hospital Opens in New Orleans, Fulfilling a Dying Boy's Wish</itunes:summary>
-      <link>https://www.onato.com/happy-news/</link>
-      <guid isPermaLink="false">happy-news-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 02:48:02 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-24/happy-news-2026-11-24.mp3" length="3763432" type="audio/mpeg" />
-      <itunes:duration>0:07:50</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

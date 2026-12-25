@@ -1,6 +1,32 @@
 {
   "episodes": [
     {
+      "date": "2026-12-25",
+      "title": "Happy News \u2014 25 December 2026",
+      "runKey": "2026-12-25T21:10:00Z",
+      "published": "2026-12-25T21:08:11Z",
+      "duration": 197.79,
+      "bytes": 1583588,
+      "storyCount": 2,
+      "guid": "happy-news-2026-12-25",
+      "summary": "Two good things: 17-Year-Old 'Sock Kid' Collects and Donates More Than 20,000 Winter Items Over 10 Years; Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+      "chapters": [
+        {
+          "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+          "headline": "17-Year-Old 'Sock Kid' Collects and Donates More Than 20,000 Winter Items Over 10 Years",
+          "start": 8.46,
+          "duration": 81.94
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+          "headline": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+          "start": 90.4,
+          "duration": 104.46
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-25/happy-news-2026-12-25.mp3"
+    },
+    {
       "date": "2026-12-24",
       "title": "Happy News \u2014 24 December 2026",
       "runKey": "2026-12-24T21:30:00Z",
@@ -815,51 +841,7 @@
         }
       ],
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-25/happy-news-2026-11-25.mp3"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "Happy News \u2014 24 November 2026",
-      "runKey": "2026-11-24T03:10:00Z",
-      "published": "2026-11-24T02:48:02Z",
-      "duration": 470.2,
-      "bytes": 3763432,
-      "storyCount": 5,
-      "guid": "happy-news-2026-11-24",
-      "summary": "Five good things: Eleven Chevron Skinks Return to Great Barrier Island After 30 Years in Auckland Zoo's Care; 'Retired' Pair of Critically Endangered K\u0101k\u0101riki Karaka Surprise Keepers With Two Clutches of Eggs; New Light Therapy Kills Gum Disease Bacteria While Sparing Beneficial Ones in Mice; World's First Museum Built Inside a Children's Hospital Opens in New Orleans, Fulfilling a Dying Boy's Wish",
-      "chapters": [
-        {
-          "url": "https://www.rnz.co.nz/news/te-manu-korihi/2762036/a-proud-moment-for-ngati-rehua-new-zealand-s-longest-lizard-returns-to-aotea-great-barrier-island",
-          "headline": "Eleven Chevron Skinks Return to Great Barrier Island After 30 Years in Auckland Zoo's Care",
-          "start": 8.38,
-          "duration": 100.76
-        },
-        {
-          "url": "https://www.rnz.co.nz/news/environment/2759969/retired-pair-of-critically-endangered-kakariki-karaka-stun-keepers-with-two-sets-of-eggs",
-          "headline": "'Retired' Pair of Critically Endangered K\u0101k\u0101riki Karaka Surprise Keepers With Two Clutches of Eggs",
-          "start": 109.14,
-          "duration": 87.48
-        },
-        {
-          "url": "https://www.sciencedaily.com/releases/2026/11/261123005356.htm",
-          "headline": "New Light Therapy Kills Gum Disease Bacteria While Sparing Beneficial Ones in Mice",
-          "start": 196.62,
-          "duration": 84.7
-        },
-        {
-          "url": "https://www.goodnewsnetwork.org/the-first-museum-built-in-a-childrens-hospital-fulfills-dying-boys-wish/",
-          "headline": "World's First Museum Built Inside a Children's Hospital Opens in New Orleans, Fulfilling a Dying Boy's Wish",
-          "start": 281.32,
-          "duration": 91.08
-        },
-        {
-          "url": "https://www.cp24.com/news/world/2026/11/18/200000-walruses-are-forced-ashore-in-alaska-as-sea-ice-melts-now-theres-a-plan-to-protect-them/",
-          "headline": "Nearly 50,000 Acres in Alaska Secured as Permanent Refuge for Pacific Walrus",
-          "start": 372.4,
-          "duration": 94.86
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-24/happy-news-2026-11-24.mp3"
     }
   ],
-  "updated": "2026-12-24T21:04:20Z"
+  "updated": "2026-12-25T21:08:29Z"
 }
