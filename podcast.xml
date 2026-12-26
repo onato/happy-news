@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:08:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:57:48 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 26 December 2026</title>
+      <description>Three good things: 81-Year-Old Lawn Mower Retires for the First Time After Viral Video Raises Over $580,000; Young Adventurer Finds 'Hugely Significant' Māori Kumete in Central Otago Cave; Kāpiti Urupā Protection Stands After No Appeals Lodged, Restoring Mana to Te Āti Awa Burial Ground</description>
+      <itunes:summary>Three good things: 81-Year-Old Lawn Mower Retires for the First Time After Viral Video Raises Over $580,000; Young Adventurer Finds 'Hugely Significant' Māori Kumete in Central Otago Cave; Kāpiti Urupā Protection Stands After No Appeals Lodged, Restoring Mana to Te Āti Awa Burial Ground</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 19:57:36 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-26/happy-news-2026-12-26.mp3" length="1912864" type="audio/mpeg" />
+      <itunes:duration>0:03:59</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 25 December 2026</title>
       <description>Two good things: 17-Year-Old 'Sock Kid' Collects and Donates More Than 20,000 Winter Items Over 10 Years; Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU</description>
@@ -310,18 +322,6 @@
       <pubDate>Thu, 26 Nov 2026 00:01:44 +0000</pubDate>
       <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-26/happy-news-2026-11-26.mp3" length="2772644" type="audio/mpeg" />
       <itunes:duration>0:05:46</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Happy News — 25 November 2026</title>
-      <description>Three good things: Releasing Wolbachia Mosquitoes Cuts Dengue by 68% in Brazilian Randomised Trial; Yap Island School Accepts Coconuts Instead of Tuition Fees; Northland's First Wind Farm, Kaiwaikawe, Officially Opens</description>
-      <itunes:summary>Three good things: Releasing Wolbachia Mosquitoes Cuts Dengue by 68% in Brazilian Randomised Trial; Yap Island School Accepts Coconuts Instead of Tuition Fees; Northland's First Wind Farm, Kaiwaikawe, Officially Opens</itunes:summary>
-      <link>https://www.onato.com/happy-news/</link>
-      <guid isPermaLink="false">happy-news-2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 00:23:01 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-25/happy-news-2026-11-25.mp3" length="2118145" type="audio/mpeg" />
-      <itunes:duration>0:04:25</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
