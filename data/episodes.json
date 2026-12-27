@@ -1,6 +1,26 @@
 {
   "episodes": [
     {
+      "date": "2026-12-27",
+      "title": "Happy News \u2014 27 December 2026",
+      "runKey": "2026-12-27T20:45:00Z",
+      "published": "2026-12-27T20:23:36Z",
+      "duration": 102.82,
+      "bytes": 823779,
+      "storyCount": 1,
+      "guid": "happy-news-2026-12-27",
+      "summary": "One good things: River Otters Are Back in Every Contiguous US State and Alaska, After a Century-Old Sighting in the Bronx",
+      "chapters": [
+        {
+          "url": "https://www.wisn.com/article/the-river-otter-had-a-remarkable-2026-a-comeback-tale-of-american-conservation/74746522",
+          "headline": "River Otters Are Back in Every Contiguous US State and Alaska, After a Century-Old Sighting in the Bronx",
+          "start": 8.12,
+          "duration": 91.74
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-27/happy-news-2026-12-27.mp3"
+    },
+    {
       "date": "2026-12-26",
       "title": "Happy News \u2014 26 December 2026",
       "runKey": "2026-12-26T20:05:00Z",
@@ -803,45 +823,7 @@
         }
       ],
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-27/happy-news-2026-11-27.mp3"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "Happy News \u2014 26 November 2026",
-      "runKey": "2026-11-26T00:10:00Z",
-      "published": "2026-11-26T00:01:44Z",
-      "duration": 346.36,
-      "bytes": 2772644,
-      "storyCount": 4,
-      "guid": "happy-news-2026-11-26",
-      "summary": "Four good things: Blind Dunedin Woman and Her Friend Finish Walking All 2000-Plus Streets in Greater Dunedin; 126 Acres of Cape Cod Salt Marsh Returned to Native American Ownership Near First Encounter Beach; Wellington's \u014ctari-Wilton's Bush, the World's First Native Plant Museum, Celebrates 100 Years; Jonathan the 194-Year-Old Tortoise Reveals Genetic Clues to a Long, Healthy Life",
-      "chapters": [
-        {
-          "url": "https://dailyencourager.co.nz/2000-streets-together/",
-          "headline": "Blind Dunedin Woman and Her Friend Finish Walking All 2000-Plus Streets in Greater Dunedin",
-          "start": 8.22,
-          "duration": 103.76
-        },
-        {
-          "url": "https://www.goodnewsnetwork.org/land-returned-indigenous-care-first-encounter-beach/",
-          "headline": "126 Acres of Cape Cod Salt Marsh Returned to Native American Ownership Near First Encounter Beach",
-          "start": 111.98,
-          "duration": 82.02
-        },
-        {
-          "url": "https://www.rnz.co.nz/news/environment/2753010/our-changing-world-a-century-of-native-plants-at-otari-wilton-s-bush",
-          "headline": "Wellington's \u014ctari-Wilton's Bush, the World's First Native Plant Museum, Celebrates 100 Years",
-          "start": 194.0,
-          "duration": 84.1
-        },
-        {
-          "url": "https://www.sciencedaily.com/releases/2026/11/261121221130.htm",
-          "headline": "Jonathan the 194-Year-Old Tortoise Reveals Genetic Clues to a Long, Healthy Life",
-          "start": 278.1,
-          "duration": 65.32
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-26/happy-news-2026-11-26.mp3"
     }
   ],
-  "updated": "2026-12-26T19:57:48Z"
+  "updated": "2026-12-27T20:23:44Z"
 }
