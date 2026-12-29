@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-29T00:30:00Z",
+  "updated": "2026-12-29T22:10:00Z",
   "stories": [
+    {
+      "headline": "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
+      "summary": "A Spanish nonprofit's IncuNest, a portable incubator costing about €350 to build, has now reached 37 countries. More than 5,000 premature babies have been treated in units that can run even on a car battery.",
+      "narrative": "A small Spanish nonprofit called Medical Open World has built a very cheap incubator for premature babies, and it is now being used in 37 countries.\n\nThe device is called the IncuNest. Hospitals in poorer countries usually struggle with three problems when it comes to incubators: they cost too much, they use too much electricity, and they are hard to move. The team designed around all three, using ordinary off-the-shelf electronics and 3D-printed parts. The materials come to roughly 350 euros, a fraction of what conventional machines cost.\n\nThe unit draws only about 130 watts to keep a baby warm, humid and clean, so it can run from unreliable mains power or even a car battery. That matters in clinics where the lights go out regularly.\n\nSo far 305 units have been sent out through hospitals and aid groups, in places including India and Senegal. Together they have run for around 81,000 hours and cared for more than 5,000 premature infants, many of whom previously had little more than a cardboard box and some foil wrap to keep them warm.\n\nThe project's lead, Pablo Sánchez Bergasa, received the Princess of Girona Award in 2025 for the work. It is good news because it shows a simple design change can put proper newborn care in reach of hospitals that were priced out of it.",
+      "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
+      "source": "Good News Network",
+      "published": "2026-12-29T00:00:00Z",
+      "category": "Health",
+      "added": "2026-12-29T22:10:00Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-bank-of-IncuNests-in-Togo-credit-Medical-Open-World-e1798536153982.jpg"
+    },
+    {
+      "headline": "Storm-Damaged Great Walks Reopen Ahead of Summer Rush",
+      "summary": "The Kepler, Routeburn and Milford tracks reopen after early-December storms wrecked bridges and huts' facilities. DOC rangers from around the country pitched in to repair them in time for the summer holidays.",
+      "narrative": "Three of New Zealand's most loved Great Walks are open again in time for the summer rush.\n\nIntense rain and wind hit the lower South Island in early December, closing or partly closing the Kepler, Routeburn and Milford tracks. The damage was widespread: slips, flooded tracks and access roads, destroyed bridges, broken toilet systems and fallen trees. In places, floodwater had only just receded.\n\nThe Department of Conservation brought in rangers from across the country to help local staff with repairs. Their efforts meant all three tracks could reopen before the busiest weeks of the season. The road between Lake Manapouri and Doubtful Sound, which suffered a major slip, has also reopened to one lane.\n\nSome fixes are temporary and work will continue into the new year, so walkers are advised to check DOC's website or a visitor centre for current conditions. Still, DOC's southern operations director Aaron Fleming described the trips as a once-in-a-lifetime experience for many visitors, and a quick, coordinated recovery means thousands of people will get to take them this summer.",
+      "url": "https://www.rnz.co.nz/news/environment/3300835/storm-damaged-great-walks-reopen-ahead-of-summer-rush",
+      "source": "RNZ",
+      "published": "2026-12-21T16:54:00+13:00",
+      "category": "Community",
+      "added": "2026-12-29T22:10:00Z",
+      "image": "https://media.rnztools.nz/rnz/image/upload/s--If5KBtWW--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JD9MR7_Kepler_Track_slip_has_filled_in_creek_credit_Luke_Bovill_DOC_jpg"
+    },
     {
       "headline": "Desert Bighorn Sheep Reintroduced to Utah's Snow Canyon Are All Alive Weeks Later",
       "summary": "Thirty desert bighorn sheep released at Snow Canyon State Park on December 1 were all still alive weeks later. It was the first return of the species to the area in about a century, and GPS collars are tracking how they settle in.",
@@ -2111,27 +2133,6 @@
       "url": "https://ethz.ch/en/news-and-events/eth-news/news/2026/10/new-method-makes-acrylic-glass-recycling-economically-viable.html",
       "source": "ETH Zurich",
       "published": "2026-10-19T09:00:00Z",
-      "category": "Science",
-      "added": "2026-10-21T20:05:00Z"
-    },
-    {
-      "headline": "Good Bitches Baking Wins Top Prize at the 2026 NZ Volunteering Awards",
-      "summary": "Good Bitches Baking took both major awards at the NZ Volunteering Awards in Rotorua. Its volunteers delivered more than 38,000 boxes of home baking to over 630 community organisations in a year.",
-      "narrative": "A baking charity run almost entirely by volunteers has swept the 2026 New Zealand Volunteering Awards. Good Bitches Baking won Volunteer Programme of the Year, and its volunteer manager, Sara Mitchell, took the Leader in Volunteer Engagement award, at the Volunteering New Zealand conference in Rotorua on October 16.\n\nThe idea is simple. Volunteers bake treats at home and deliver them to organisations that support people who are struggling, as a small sign that someone cares. Over the past year the programme, which has 32 chapters around the country, delivered 38,593 boxes to more than 630 organisations.\n\nBehind that sits a network of about 3,600 active volunteers, supported by a national team of just three full-time equivalent staff. Sara Mitchell was recognised for leading a new online induction process that makes it easier for newcomers to get started.\n\nThe runners-up were also worth noting. IHC's Volunteer Friendship Programme matched 437 volunteers with people with intellectual disabilities, contributing nearly 22,000 hours of company and support. And Cathy Knowsley of Orange Sky Aotearoa grew the Wellington volunteer community of the mobile laundry service to 679 people.\n\nIt is a good reminder that a great deal of New Zealand's everyday kindness is organised by ordinary people giving a few hours at a time.",
-      "url": "https://www.scoop.co.nz/stories/AK2610/S00509/winners-of-the-nz-volunteering-awards-2026-announced.htm",
-      "source": "Scoop (Volunteering New Zealand)",
-      "published": "2026-10-19T00:18:00Z",
-      "category": "Community",
-      "added": "2026-10-21T20:05:00Z",
-      "image": "https://mc-store1.s3.amazonaws.com/media/nn/www-scoop-co-nz/posts/Ps_C2SHYXdGKTRoX.jpg"
-    },
-    {
-      "headline": "Japan Launches MMX, the First Mission to Bring Back Samples From a Martian Moon",
-      "summary": "Japan's H3 rocket lifted off from Tanegashima carrying the MMX spacecraft, after years of delay. It is designed to study Mars's moons Phobos and Deimos and return a Phobos sample to Earth by 2031.",
-      "narrative": "Japan has successfully launched its Martian Moons eXploration mission, known as MMX, sending a spacecraft on its way to Mars. It lifted off on an H3 rocket from the Tanegashima Space Center on October 20 Japan time.\n\nThe mission was originally meant to fly in 2024, but problems with the H3 rocket pushed it back. That makes a clean launch a real milestone for the Japanese space agency JAXA, and for the rocket itself, which has now flown ten times.\n\nMMX will travel for about a year before arriving at Mars. It will then study both of the planet's small moons, Phobos and Deimos, and land on Phobos to collect a sample of its surface. If all goes to plan, that sample will be brought back to Earth by around 2031, making it the first ever sample returned from a moon of another planet.\n\nScientists are keen because the origin of Mars's moons is a long-running puzzle. They might be captured asteroids, or they might be debris thrown up by a giant impact on Mars. Material from Phobos could settle that and tell us more about how rocky planets like ours formed.\n\nThe journey is only beginning, but a successful launch after a long wait is a good day for space science.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/japan-launches-historic-mmx-sample-return-mission-to-mars-moon-phobos",
-      "source": "Space.com",
-      "published": "2026-10-20T00:00:00Z",
       "category": "Science",
       "added": "2026-10-21T20:05:00Z"
     }
