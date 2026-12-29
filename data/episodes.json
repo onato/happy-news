@@ -1,6 +1,32 @@
 {
   "episodes": [
     {
+      "date": "2026-12-29",
+      "title": "Happy News \u2014 29 December 2026",
+      "runKey": "2026-12-29T00:30:00Z",
+      "published": "2026-12-29T00:28:55Z",
+      "duration": 178.74,
+      "bytes": 1431142,
+      "storyCount": 2,
+      "guid": "happy-news-2026-12-29",
+      "summary": "Two good things: Desert Bighorn Sheep Reintroduced to Utah's Snow Canyon Are All Alive Weeks Later; Pittsburgh-Hatched Guam Kingfisher Released Into the Wild, Lifting Wild Population to 14",
+      "chapters": [
+        {
+          "url": "https://sltrib.com/news/2026/12/28/desert-bighorn-sheep-thriving",
+          "headline": "Desert Bighorn Sheep Reintroduced to Utah's Snow Canyon Are All Alive Weeks Later",
+          "start": 8.52,
+          "duration": 91.32
+        },
+        {
+          "url": "https://www.cbsnews.com/pittsburgh/news/guam-kingfisher-released-palymra-atoll-national-aviary/",
+          "headline": "Pittsburgh-Hatched Guam Kingfisher Released Into the Wild, Lifting Wild Population to 14",
+          "start": 99.84,
+          "duration": 75.96
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-29/happy-news-2026-12-29.mp3"
+    },
+    {
       "date": "2026-12-27",
       "title": "Happy News \u2014 27 December 2026",
       "runKey": "2026-12-27T20:45:00Z",
@@ -735,95 +761,7 @@
         }
       ],
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-29/happy-news-2026-11-29.mp3"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "Happy News \u2014 28 November 2026",
-      "runKey": "2026-11-28T22:40:00Z",
-      "published": "2026-11-28T22:25:30Z",
-      "duration": 358.74,
-      "bytes": 2871303,
-      "storyCount": 4,
-      "guid": "happy-news-2026-11-28",
-      "summary": "Four good things: New Zealand Marks a Decade of Sending Seeds to the Arctic Doomsday Vault; Tiny Light-Powered Robots Carry Brain Cancer Drugs Across the Blood-Brain Barrier in Mice; Virtual Volunteer Vending Machine in Tulsa Lets Anyone in the US Help Homeless People by Video Call; First Indigenous Tech Summit Brings Over 300 Leaders to Wellington",
-      "chapters": [
-        {
-          "url": "https://www.rnz.co.nz/news/environment/2859591/inside-the-nz-genebank-sending-seeds-to-the-arctic-circle-doomsday-vault",
-          "headline": "New Zealand Marks a Decade of Sending Seeds to the Arctic Doomsday Vault",
-          "start": 8.2,
-          "duration": 104.7
-        },
-        {
-          "url": "https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain/",
-          "headline": "Tiny Light-Powered Robots Carry Brain Cancer Drugs Across the Blood-Brain Barrier in Mice",
-          "start": 112.9,
-          "duration": 79.64
-        },
-        {
-          "url": "https://www.goodnewsnetwork.org/vending-machine-lets-anyone-in-the-country-volunteer-to-distribute-aid-to-homeless/",
-          "headline": "Virtual Volunteer Vending Machine in Tulsa Lets Anyone in the US Help Homeless People by Video Call",
-          "start": 192.54,
-          "duration": 78.46
-        },
-        {
-          "url": "https://www.rnz.co.nz/news/te-manu-korihi/2805226/hundreds-of-tech-leaders-join-first-ever-indigenous-tech-summit-in-wellington",
-          "headline": "First Indigenous Tech Summit Brings Over 300 Leaders to Wellington",
-          "start": 271.0,
-          "duration": 84.78
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-28/happy-news-2026-11-28.mp3"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Happy News \u2014 27 November 2026",
-      "runKey": "2026-11-27T23:59:00Z",
-      "published": "2026-11-27T23:58:17Z",
-      "duration": 404.19,
-      "bytes": 3235019,
-      "storyCount": 6,
-      "guid": "happy-news-2026-11-27",
-      "summary": "Six good things: Leatherback Turtles That Cross the Pacific to New Zealand Are Slowly Recovering, Satellite Study Finds; Bangladesh and India Ban Paraquat, a Pesticide Linked to Suicide; Voyaging Waka Gather in Northland to Pass On Traditional Navigation Knowledge; Texas Community Surprises Thanksgiving Cook Who Feeds 2,000 With a New Car",
-      "chapters": [
-        {
-          "url": "https://www.rnz.co.nz/news/environment/2852566/the-giant-turtles-travelling-12-000km-to-new-zealand-need-our-help",
-          "headline": "Leatherback Turtles That Cross the Pacific to New Zealand Are Slowly Recovering, Satellite Study Finds",
-          "start": 8.52,
-          "duration": 82.38
-        },
-        {
-          "url": "https://www.goodnewsnetwork.org/2-of-the-worlds-largest-rice-producers-ban-toxic-pesticide-linked-to-suicide/",
-          "headline": "Bangladesh and India Ban Paraquat, a Pesticide Linked to Suicide",
-          "start": 90.9,
-          "duration": 58.54
-        },
-        {
-          "url": "https://www.rnz.co.nz/news/regions_northland/2805247/nz-s-biggest-waka-festival-aims-to-pass-on-traditional-voyaging-knowledge",
-          "headline": "Voyaging Waka Gather in Northland to Pass On Traditional Navigation Knowledge",
-          "start": 149.44,
-          "duration": 66.26
-        },
-        {
-          "url": "https://www.goodnewsnetwork.org/town-rewards-a-woman-whose-thanksgiving-meal-feeds-thousands-with-a-new-car/",
-          "headline": "Texas Community Surprises Thanksgiving Cook Who Feeds 2,000 With a New Car",
-          "start": 215.7,
-          "duration": 59.32
-        },
-        {
-          "url": "https://www.rnz.co.nz/news/te-manu-korihi/2777586/pair-of-gottfried-lindauer-portraits-stolen-during-ram-raid-gifted-to-te-papa",
-          "headline": "Stolen Lindauer Portraits, Rescued From Mud and Mould, Gifted to Te Papa",
-          "start": 275.02,
-          "duration": 67.42
-        },
-        {
-          "url": "https://www.rnz.co.nz/news/te-manu-korihi/2767590/wherever-i-can-help-law-dream-realised-20-years-on",
-          "headline": "Grandmother Who Left School at 17 Pregnant Graduates With a Law Degree",
-          "start": 342.44,
-          "duration": 58.84
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-27/happy-news-2026-11-27.mp3"
     }
   ],
-  "updated": "2026-12-27T20:23:44Z"
+  "updated": "2026-12-29T00:29:09Z"
 }
