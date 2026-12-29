@@ -3,25 +3,25 @@
     {
       "date": "2026-12-29",
       "title": "Happy News \u2014 29 December 2026",
-      "runKey": "2026-12-29T00:30:00Z",
-      "published": "2026-12-29T00:28:55Z",
-      "duration": 178.74,
-      "bytes": 1431142,
+      "runKey": "2026-12-29T22:10:00Z",
+      "published": "2026-12-29T22:02:42Z",
+      "duration": 175.27,
+      "bytes": 1403259,
       "storyCount": 2,
       "guid": "happy-news-2026-12-29",
-      "summary": "Two good things: Desert Bighorn Sheep Reintroduced to Utah's Snow Canyon Are All Alive Weeks Later; Pittsburgh-Hatched Guam Kingfisher Released Into the Wild, Lifting Wild Population to 14",
+      "summary": "Two good things: New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries; Storm-Damaged Great Walks Reopen Ahead of Summer Rush",
       "chapters": [
         {
-          "url": "https://sltrib.com/news/2026/12/28/desert-bighorn-sheep-thriving",
-          "headline": "Desert Bighorn Sheep Reintroduced to Utah's Snow Canyon Are All Alive Weeks Later",
-          "start": 8.52,
-          "duration": 91.32
+          "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
+          "headline": "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
+          "start": 8.48,
+          "duration": 90.76
         },
         {
-          "url": "https://www.cbsnews.com/pittsburgh/news/guam-kingfisher-released-palymra-atoll-national-aviary/",
-          "headline": "Pittsburgh-Hatched Guam Kingfisher Released Into the Wild, Lifting Wild Population to 14",
-          "start": 99.84,
-          "duration": 75.96
+          "url": "https://www.rnz.co.nz/news/environment/3300835/storm-damaged-great-walks-reopen-ahead-of-summer-rush",
+          "headline": "Storm-Damaged Great Walks Reopen Ahead of Summer Rush",
+          "start": 99.24,
+          "duration": 73.1
         }
       ],
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-29/happy-news-2026-12-29.mp3"
@@ -763,5 +763,5 @@
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-29/happy-news-2026-11-29.mp3"
     }
   ],
-  "updated": "2026-12-29T00:29:09Z"
+  "updated": "2026-12-29T22:02:57Z"
 }
