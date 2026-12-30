@@ -1,6 +1,38 @@
 {
   "episodes": [
     {
+      "date": "2026-12-30",
+      "title": "Happy News \u2014 30 December 2026",
+      "runKey": "2026-12-30T21:55:00Z",
+      "published": "2026-12-30T21:56:11Z",
+      "duration": 295.33,
+      "bytes": 2363970,
+      "storyCount": 3,
+      "guid": "happy-news-2026-12-30",
+      "summary": "Three good things: Taranaki Kiwi Trust Marks 25 Years With 105 Kiwi Moved and More Than 5,600 Predators Trapped in a Year; Brazil's Amazon and Cerrado Deforestation Fall to Lowest Levels on Record; Arabian Caracals Return to Northwest Saudi Arabia for the First Time Since the 1990s",
+      "chapters": [
+        {
+          "url": "https://www.rnz.co.nz/news/environment/3383932/it-takes-a-village-to-save-a-kiwi-here-s-how-it-s-done",
+          "headline": "Taranaki Kiwi Trust Marks 25 Years With 105 Kiwi Moved and More Than 5,600 Predators Trapped in a Year",
+          "start": 8.28,
+          "duration": 109.3
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+          "headline": "Brazil's Amazon and Cerrado Deforestation Fall to Lowest Levels on Record",
+          "start": 117.58,
+          "duration": 92.06
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+          "headline": "Arabian Caracals Return to Northwest Saudi Arabia for the First Time Since the 1990s",
+          "start": 209.64,
+          "duration": 82.78
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-30/happy-news-2026-12-30.mp3"
+    },
+    {
       "date": "2026-12-29",
       "title": "Happy News \u2014 29 December 2026",
       "runKey": "2026-12-29T22:10:00Z",
@@ -735,33 +767,7 @@
         }
       ],
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-01/happy-news-2026-12-01.mp3"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "Happy News \u2014 29 November 2026",
-      "runKey": "2026-11-29T22:45:00Z",
-      "published": "2026-11-29T22:30:13Z",
-      "duration": 169.36,
-      "bytes": 1356056,
-      "storyCount": 2,
-      "guid": "happy-news-2026-11-29",
-      "summary": "Two good things: Species Down to Their Last 50 Animals Can Recover, Study of 141 Birds and Mammals Finds; Hannah Gapes of Rotorua Wins the NCAA Division I Cross Country Title",
-      "chapters": [
-        {
-          "url": "https://news.mongabay.com/short-article/2026/11/species-down-to-the-last-50-animals-can-recover-but-rarely-without-help/",
-          "headline": "Species Down to Their Last 50 Animals Can Recover, Study of 141 Birds and Mammals Finds",
-          "start": 8.36,
-          "duration": 93.98
-        },
-        {
-          "url": "https://www.rnz.co.nz/news/sport/2727379/new-zealand-athlete-wins-ncaa-title",
-          "headline": "Hannah Gapes of Rotorua Wins the NCAA Division I Cross Country Title",
-          "start": 102.34,
-          "duration": 64.1
-        }
-      ],
-      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-11-29/happy-news-2026-11-29.mp3"
     }
   ],
-  "updated": "2026-12-29T22:02:57Z"
+  "updated": "2026-12-30T21:56:34Z"
 }

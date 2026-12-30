@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:02:58 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:56:34 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 30 December 2026</title>
+      <description>Three good things: Taranaki Kiwi Trust Marks 25 Years With 105 Kiwi Moved and More Than 5,600 Predators Trapped in a Year; Brazil's Amazon and Cerrado Deforestation Fall to Lowest Levels on Record; Arabian Caracals Return to Northwest Saudi Arabia for the First Time Since the 1990s</description>
+      <itunes:summary>Three good things: Taranaki Kiwi Trust Marks 25 Years With 105 Kiwi Moved and More Than 5,600 Predators Trapped in a Year; Brazil's Amazon and Cerrado Deforestation Fall to Lowest Levels on Record; Arabian Caracals Return to Northwest Saudi Arabia for the First Time Since the 1990s</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 21:56:11 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-30/happy-news-2026-12-30.mp3" length="2363970" type="audio/mpeg" />
+      <itunes:duration>0:04:55</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 29 December 2026</title>
       <description>Two good things: New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries; Storm-Damaged Great Walks Reopen Ahead of Summer Rush</description>
@@ -298,18 +310,6 @@
       <pubDate>Tue, 01 Dec 2026 06:29:00 +0000</pubDate>
       <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-01/happy-news-2026-12-01.mp3" length="2020338" type="audio/mpeg" />
       <itunes:duration>0:04:12</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Happy News — 29 November 2026</title>
-      <description>Two good things: Species Down to Their Last 50 Animals Can Recover, Study of 141 Birds and Mammals Finds; Hannah Gapes of Rotorua Wins the NCAA Division I Cross Country Title</description>
-      <itunes:summary>Two good things: Species Down to Their Last 50 Animals Can Recover, Study of 141 Birds and Mammals Finds; Hannah Gapes of Rotorua Wins the NCAA Division I Cross Country Title</itunes:summary>
-      <link>https://www.onato.com/happy-news/</link>
-      <guid isPermaLink="false">happy-news-2026-11-29</guid>
-      <pubDate>Sun, 29 Nov 2026 22:30:13 +0000</pubDate>
-      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-11-29/happy-news-2026-11-29.mp3" length="1356056" type="audio/mpeg" />
-      <itunes:duration>0:02:49</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
