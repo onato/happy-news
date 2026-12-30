@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-29T22:10:00Z",
+  "updated": "2026-12-30T21:55:00Z",
   "stories": [
+    {
+      "headline": "Taranaki Kiwi Trust Marks 25 Years With 105 Kiwi Moved and More Than 5,600 Predators Trapped in a Year",
+      "summary": "Volunteers with the Taranaki Kiwi Trust gave almost 8,000 hours this year, translocating 105 kiwi and trapping over 5,600 predators across 27,000 hectares. Around 1,400 western brown kiwi now live in the area the trust protects, and the species has come off the threatened list.",
+      "narrative": "The Taranaki Kiwi Trust has turned 25, and its volunteers have wrapped up the anniversary year with some impressive numbers.\n\nAcross 2026, people working with the trust gave almost eight thousand hours of their time. They moved 105 kiwi to new homes and trapped more than five thousand six hundred predators across more than twenty-seven thousand hectares of bush. Within that area, an estimated fourteen hundred kiwi are now living.\n\nThe trust's manager, Celine Filbee, says the biggest milestone came around 2022, when the western brown kiwi was taken off the threatened species list. She is careful to credit the many groups working across the bird's range, not just her own. Kiwi have also been returned to Taranaki Maunga, where the trust began with a single trap line and now looks after eleven. Two hundred and seventeen birds have been released on the mountain since 2006, and another hundred and fifteen went to the Kaitake Range.\n\nThe effort is huge and mostly unseen. About six hundred and twenty-four people in roughly fourteen groups help protect kiwi around the region. Many of them never touch a bird. Some proofread the annual report, take meeting minutes or cook for trust events. Kevin Stokes, a kiwi handler and trainer of around eighteen years, recently won a volunteering award in New Plymouth.\n\nPredator Free New Zealand's chief executive says the trust was a trailblazer, starting before community conservation groups were common. Kiwi now roam farmland, and locals can hear them at night. Filbee is optimistic about the future, because so many people are invested in it.",
+      "url": "https://www.rnz.co.nz/news/environment/3383932/it-takes-a-village-to-save-a-kiwi-here-s-how-it-s-done",
+      "source": "RNZ",
+      "published": "2026-12-30T16:47:00+13:00",
+      "category": "Animals",
+      "added": "2026-12-30T21:55:00Z",
+      "image": "https://media.rnztools.nz/rnz/image/upload/s--3UvmSEyf--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JDH7IZ_kiwi2_jpeg"
+    },
+    {
+      "headline": "Brazil's Amazon and Cerrado Deforestation Fall to Lowest Levels on Record",
+      "summary": "Satellite data shows Amazon deforestation dropped 42% to its lowest since 1988, while the Cerrado savannah's fell 24% to a record low. Forest restoration areas also grew sharply, by 61% in the Amazon.",
+      "narrative": "Brazil has recorded its lowest deforestation since monitoring began, in both the Amazon rainforest and the neighbouring Cerrado savannah.\n\nBrazil's national space research institute, INPE, tracks forest loss by satellite. Between July 2025 and July 2026, the Amazon lost about 1,288 square miles of forest. That is a 42 percent drop on the previous twelve months, and the lowest figure since 1988. In the Cerrado, loss fell 24 percent to roughly 2,130 square miles, the lowest annual total on record.\n\nRestoration is growing too. A survey from Brazil's Restoration Observatory found mapped restoration areas in the Amazon rose 61 percent in a year, to around 63,800 hectares. In the Cerrado they rose 35 percent. Counting the Atlantic Forest as well, Brazil's restoration work has tripled over five years.\n\nPart of the Cerrado gain is likely tied to a project called Araticum, which aims to restore about two million hectares of savannah and recently won a UN World Restoration Flagship award.\n\nThere is a caution: a developing El Niño could bring hotter, drier weather to the Amazon in 2027, raising fire risk. But for now, the numbers show that protecting and restoring forest can work at huge scale.",
+      "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+      "source": "Good News Network",
+      "published": "2026-12-30T00:00:00Z",
+      "category": "Environment",
+      "added": "2026-12-30T21:55:00Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Amazon-rainforest-near-Manaus-credit-Neil-Palmer-CIAT-CC-2.0.-via-Flickr.jpg"
+    },
+    {
+      "headline": "Arabian Caracals Return to Northwest Saudi Arabia for the First Time Since the 1990s",
+      "summary": "Two caracals, one the first born in Saudi Arabia's breeding program, were placed in the Prince Mohammed Bin Salman Royal Reserve. They are the first predators in the ReWild Arabia effort to restore 23 large animals.",
+      "narrative": "A wild cat has been brought back to a corner of Saudi Arabia where it hasn't been recorded since the 1990s.\n\nConservationists moved two Arabian caracals, a male called Ater and a female called Aziza, into the Prince Mohammed Bin Salman Royal Reserve. Aziza was the first cat born in a national breeding program that started in 2022, while Ater was wild-caught to join it.\n\nThey are the first predators released under ReWild Arabia, which aims to restore twenty-three large animal species across the country's deserts. Fifteen have already been released into the reserve, which covers about six million acres.\n\nThe cats are being prepared carefully. They live in quiet enclosures, are watched by camera, and have been training on live hares. If judged ready, they will spend two to three months in a soft-release enclosure before going free. Those who aren't ready will join the breeding program instead.\n\nThe caracal is listed as least concern globally but is critically endangered in Saudi Arabia. Its return was made possible by habitat protection, ranger patrols and rebuilding prey. Managers see it as a first step toward bringing back larger predators like leopards and cheetahs.",
+      "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+      "source": "Good News Network",
+      "published": "2026-12-30T00:00:00Z",
+      "category": "Animals",
+      "added": "2026-12-30T21:55:00Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Caracal.jpg"
+    },
     {
       "headline": "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
       "summary": "A Spanish nonprofit's IncuNest, a portable incubator costing about €350 to build, has now reached 37 countries. More than 5,000 premature babies have been treated in units that can run even on a car battery.",
@@ -2104,37 +2137,6 @@
       "category": "Environment",
       "added": "2026-10-22T19:55:00Z",
       "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Land-clearned-in-South-Papua-for-rice-and-sugar-cultivation-credit-Yusuf-Wahil-Mighty-Earth-324x160.jpg"
-    },
-    {
-      "headline": "Strangers Rally to Help 86-Year-Old Finish the 62-Foot Boat He Began Building in 1987",
-      "summary": "Dale, 86, of Mineral Wells, Texas, has spent four decades welding a steel boat in his yard. After visitors shared his dream online, a fundraiser raised more than $41,000 in days to help get it to the water.",
-      "narrative": "In a front yard in Mineral Wells, Texas, an 86-year-old man named Dale has been building a boat since 1987. It is 62 feet of welded steel with four staterooms, about three quarters finished, and his plan was always to sail it to Alaska.\n\nAge has made it impossible to finish alone, and a steep hill between the boat and the road means heavy machinery is needed to move it. Then three English visitors, including content creator Laurence Benson, dropped in unannounced after hearing about it. Dale climbed a ladder he hadn't used in years to show them the deck, and Benson was struck by how undimmed his passion was.\n\nBenson and friends started a fundraiser to pay for finishing work, equipment and transport to a launch site. Within days more than 1,500 donors had given over $41,000 toward a $45,000 goal, and Benson is working with Dale's family on next steps. About $50,000 is expected to be needed overall.\n\nThe boat has not yet touched the water, but a forty-year dream now has real momentum behind it.",
-      "url": "https://www.goodnewsnetwork.org/total-strangers-help-86-year-old-man-make-40-year-dream-reality/",
-      "source": "Good News Network",
-      "published": "2026-10-21T08:00:00Z",
-      "category": "Community",
-      "added": "2026-10-22T19:55:00Z",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/benfhhh-324x160.jpg"
-    },
-    {
-      "headline": "FDA Approves First Antisense Drug for Chronic Hepatitis B, Opening a Path Off Lifelong Treatment for Some Patients",
-      "summary": "The US FDA has approved Hibsago, the first antisense oligonucleotide medicine for chronic hepatitis B. In two placebo-controlled trials, 24% of patients became able to stop their existing medicine, and 19% still had the virus controlled 24 weeks after stopping all treatment.",
-      "narrative": "The US Food and Drug Administration has approved a new kind of medicine for chronic hepatitis B, a liver infection that hundreds of millions of people live with worldwide. The drug is called Hibsago, made by GSK, and it is the first of its type, an antisense oligonucleotide, to be cleared for this condition.\n\nUntil now, most people with chronic hepatitis B have relied on daily antiviral pills that hold the virus down but rarely clear it, which usually means taking them for life. Hibsago is aimed at a different goal, which doctors call a functional cure: getting the virus under lasting control so that treatment can stop.\n\nThe medicine is given as an injection under the skin for up to 24 weeks, alongside the patient's existing antivirals. It is approved for certain adults without cirrhosis who have already been on antivirals for at least six months and whose viral levels are suppressed.\n\nThe results from two placebo-controlled trials are the heart of the story. About one in four people on Hibsago, 24 percent, met the criteria to stop their regular medicine, compared with none of those given a placebo. And 24 weeks after stopping all hepatitis B treatment, 19 percent of the Hibsago group still had the virus controlled, with the key surface protein undetectable in their blood.\n\nThere are cautions. The label carries a boxed warning about serious liver reactions and low platelet counts, and not everyone will respond. But for a condition where finishing treatment has long been out of reach, a drug that gives even a minority of patients that chance is a genuine step forward, and the regulator granted it fast-track and breakthrough status along the way.",
-      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
-      "source": "US FDA",
-      "published": "2026-10-20T12:00:00Z",
-      "category": "Health",
-      "added": "2026-10-21T20:05:00Z"
-    },
-    {
-      "headline": "Swiss Researchers Find a Low-Energy Way to Recycle Acrylic Glass Back Into New Plastic",
-      "summary": "ETH Zurich chemists have developed a solvent-free method that breaks acrylic glass down into its original building blocks with up to 98% yield. It works at about half the temperature of earlier methods and can handle dyed or impure plastic.",
-      "narrative": "Acrylic glass, better known by the brand name Plexiglas, is used in everything from windows to car lights, but it has been hard to recycle in a way that makes economic sense. Most of it ends up burned or buried. Researchers at ETH Zurich, led by Professor Athina Anastasaki, now report a method that could change that, published in the journal Nature Chemistry.\n\nThe trick is to break the plastic back down into its original molecular building blocks, called monomers, which can then be rebuilt into fresh, virgin-quality material. Older approaches needed temperatures around 400 degrees Celsius. The new one starts at just over 200 degrees, uses no solvents, and relies on a single cheap, commercially available chemical to drive the reaction.\n\nThe yield is striking: up to 98 percent of the plastic can be recovered as monomers. Even more usefully, the output stays very pure when the starting material is dyed or contaminated, which is exactly the messy waste real recycling plants receive.\n\nThe process is designed to fit existing industrial equipment, which makes it easier for companies to adopt. ETH has filed a patent and is looking for industry partners to scale it up. At the moment it only works for acrylic glass, but the team plans to test whether the same idea can be applied to other plastics such as polystyrene.\n\nIt is early-stage lab work, but it is a concrete result, and a practical one, in the long effort to keep useful plastics in circulation rather than in landfill.",
-      "url": "https://ethz.ch/en/news-and-events/eth-news/news/2026/10/new-method-makes-acrylic-glass-recycling-economically-viable.html",
-      "source": "ETH Zurich",
-      "published": "2026-10-19T09:00:00Z",
-      "category": "Science",
-      "added": "2026-10-21T20:05:00Z"
     }
   ]
 }
