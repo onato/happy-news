@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-30T21:55:00Z",
+  "updated": "2026-12-31T21:50:00Z",
   "stories": [
+    {
+      "headline": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-Year Analysis Shows",
+      "summary": "Oregon State University researchers studied a century of tree-ring data from 144 species in about 500 forests worldwide. They found trees are taking in roughly 25% more carbon dioxide through photosynthesis than they did in 1901. The result gives climate modellers a real-world benchmark for forest carbon uptake.",
+      "narrative": "A team of international researchers led from Oregon State University has looked back across more than a hundred years of tree-ring records, and the picture they found is an encouraging one for the planet's forests.\n\nThe researchers analysed rings from 144 tree species growing in around 500 forests worldwide. Because the chemistry locked into each ring records how efficiently a tree was using carbon and water in that year, the team could reconstruct how photosynthesis has changed since 1901.\n\nTheir conclusion is that forests are now drawing in about a quarter more carbon dioxide than they did at the start of the twentieth century. More than sixty percent of the improvement in how efficiently trees use water comes from them photosynthesising more, rather than from simply closing their pores to save moisture.\n\nThe response varies by region. Boreal forests, the vast northern belts of conifers, showed the strongest relative reaction to rising carbon dioxide and warmer temperatures, while tropical forests showed the biggest absolute gains in photosynthesis.\n\nThe researchers are careful to say that more photosynthesis does not automatically mean faster growth or more stored carbon. But lead author Marja Haagsma noted that forests already absorb about a quarter of human carbon emissions each year, and the senior author, Christopher Still, said the findings are suggestive of higher growth.\n\nThe work also exposes a gap in current computer models, which show a slight decline in leaf-level photosynthesis over the same period. That mismatch gives scientists a clear benchmark for improving projections of the future carbon and water cycle, which is a useful step forward.",
+      "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+      "source": "Good News Network",
+      "published": "2026-12-31T00:00:00Z",
+      "category": "Science",
+      "added": "2026-12-31T21:50:00Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Tree-rings-photo-by-Andrew-Merschel-OSU.jpg"
+    },
+    {
+      "headline": "Private Landowners in South Africa's 'Flower Kingdom' Volunteer Their Properties to Conservation",
+      "summary": "Between April and December, landowners in South Africa's Western Cape Floral Region committed more than 22,000 acres of private land to new nature reserves. The region is home to about 9,500 plant species, roughly 70% found nowhere else on Earth.",
+      "narrative": "In the far southwest of South Africa lies the Western Cape Floral Region, the smallest of the world's six plant kingdoms yet the richest for its size. Around seventy percent of its roughly 9,500 plant species grow nowhere else on Earth, and UNESCO recognised it as a natural heritage site in 2004.\n\nThis year, private landowners there chose to protect more of it. Working through CapeNature's Biodiversity Stewardship Program, they committed more than 22,000 acres of their own land to new nature reserves between April and December.\n\nThe new reserves include Oranjevlei on the West Coast, which shelters a critically endangered and poorly protected type of vegetation and forms part of a coastal corridor. Kruisrivier sits along a river corridor that lets wildlife travel between existing protected areas. Sewejaarskop in the northern West Coast protects threatened and endemic plants and animals.\n\nThe largest declaration of the year was Driekuil, which adjoins an existing CapeNature reserve and so extends a large connected block of protected land with varied soils, terrain and seasonal pans for plants, birds and reptiles.\n\nCapeNature's acting chief executive said every one of the reserves exists because a landowner chose to make a long-term commitment to nature. It is good news because the protection comes from willing partnership rather than enforcement, and because connecting reserves into corridors gives wildlife and rare plants far better odds of surviving.",
+      "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+      "source": "Good News Network",
+      "published": "2026-12-31T00:00:00Z",
+      "category": "Environment",
+      "added": "2026-12-31T21:50:00Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Countryside-in-Sewejaarskop-Nature-Reserve-part-of-the-Western-Cape-Floral-Region-credit-CapeNature-released.jpg"
+    },
+    {
+      "headline": "Lost in the Woods, a Trail of Hot Dogs Brought a Woman's Beloved Dog Home",
+      "summary": "Tucker, a border collie mix, vanished from an Adirondack trail on October 11 and spent weeks roaming, even travelling with a coyote family. Neighbours in Newcomb, New York, finally lured him into a crate with a hot dog trail.",
+      "narrative": "Sam Talbot was resting on an Adirondack trail with her dog Tucker, a border collie and Labrador mix who had already climbed twenty of the region's peaks, when he chased something into the woods on October 11 and did not come back.\n\nTalbot searched until dark, then drove the four hours home to make flyers and rally the internet. Sightings came in from rangers, hikers and hunters, and she plotted each one on a map. A drone photo even showed Tucker travelling with a female coyote and her three pups.\n\nWeeks later he had wandered about sixteen miles away into Essex County, and the story had spread through nearby communities, including Newcomb. Over Halloween weekend, neighbours Tammy Larabee and Linda Piper spotted him on Piper's front porch, though he bolted when approached.\n\nPiper then set a trap, laying a trail of hot dogs that led into a crate, and it worked soon afterwards. Larabee said he was gentle and not at all frightened. Talbot still plans to climb all 46 Adirondack peaks with him.",
+      "url": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+      "source": "Good News Network",
+      "published": "2026-12-31T00:00:00Z",
+      "category": "Animals",
+      "added": "2026-12-31T21:50:00Z"
+    },
     {
       "headline": "Taranaki Kiwi Trust Marks 25 Years With 105 Kiwi Moved and More Than 5,600 Predators Trapped in a Year",
       "summary": "Volunteers with the Taranaki Kiwi Trust gave almost 8,000 hours this year, translocating 105 kiwi and trapping over 5,600 predators across 27,000 hectares. Around 1,400 western brown kiwi now live in the area the trust protects, and the species has come off the threatened list.",
@@ -2105,38 +2137,6 @@
       "category": "Environment",
       "added": "2026-10-23T20:00:00Z",
       "image": "https://gray-kpho-prod.gtv-cdn.com/resizer/v2/QAKZVKUMZVCAZM4PTLEQZ7YMK4.jpg"
-    },
-    {
-      "headline": "Sanctuary Mountain Maungatautari Marks 25 Years With New Kākāpō and Giant Wētā",
-      "summary": "Waikato's predator-free Sanctuary Mountain Maungatautari celebrated its 25th birthday by releasing 122 Māhoenui giant wētā and two juvenile kākāpō hatched this year. The mountain now supports more than 730 species, kept safe by a 47km predator-proof fence and hundreds of volunteers.",
-      "narrative": "In the Waikato, between Cambridge and Putāruru, an old volcano has spent a quarter of a century as a refuge for native wildlife, and this week it marked the milestone in style.\n\nSanctuary Mountain Maungatautari covers about 3400 hectares and is ringed by a 47 kilometre predator-proof fence. For its 25th anniversary, the sanctuary welcomed 122 Māhoenui giant wētā, one of the country's most threatened insects, along with two young male kākāpō that hatched this year. Three kākāpō in total are expected to be released onto the mountain, weather permitting.\n\nThe sanctuary has been a home for male kākāpō since 2023, and the birds are tracked by GPS. The mountain now supports more than 730 species, including fifteen native species brought back through iwi-to-iwi agreements. At its peak, around 400 volunteers helped to build and look after the place.\n\nIt has not been easy. The sanctuary nearly closed in 2024 and at one point had only three weeks of cash flow. Now a small team of staff and volunteers is working toward a thousand-year vision for the mountain, which will depend on steady long-term funding.\n\nStill, for a project that almost went under, a birthday that brings in some of the country's rarest wildlife is a hopeful sign that community-led conservation can last.",
-      "url": "https://www.nzherald.co.nz/waikato-news/news/sanctuary-mountain-maungatautari-marks-25-years-of-conservation-work/XTAKN52XWNAKDPAPX2FGFWIRCM/",
-      "source": "NZ Herald",
-      "published": "2026-10-22T05:00:00Z",
-      "category": "Environment",
-      "added": "2026-10-22T19:55:00Z"
-    },
-    {
-      "headline": "Samoan Island's Native Wildlife Rebounds After Invasive Rats and Pigs Removed",
-      "summary": "A year after rats and feral pigs were removed from Nu'utele Island in Samoa, native seedlings are spreading and shy ground doves are nesting again. Locals can now grow giant taro where crops once failed.",
-      "narrative": "Off the coast of Samoa, a small island called Nu'utele is showing how quickly nature can recover once the right pressure is lifted.\n\nThe island holds one of Samoa's most pristine native forests and the country's largest population of the shy ground dove. But invasive rats and feral pigs had been damaging it, with pigs churning up the soil so that young native plants could not take root.\n\nBetween March 2025 and May 2026, field teams made twelve expeditions and spent more than 130 days on the island, baiting and trapping rats and hunting pigs. They worked with Samoa's environment ministry, regional agencies, the nonprofit Island Conservation and local landowners from nearby Aleipata. Former New Zealand rugby player Glen Osborne joined the final pig-hunting teams.\n\nThe results are already visible. Native seedlings, some knee-high, are carpeting the forest floor. A month after the rats were removed, researchers found several shy ground dove nests with eggs, and they also recorded a Samoan starling nest and breeding by the endemic flycatcher and whistler. A land crab species new to the island turned up too, and nearby villagers can again grow and harvest giant taro.\n\nThe next step is to bring back the threatened Mao, a native forest bird, as part of a 2032 restoration target. The recovery is so far based on observations rather than hard counts, but long-term monitoring is planned.",
-      "url": "https://www.goodnewsnetwork.org/samoan-island-witnesses-explosion-of-native-wildlife-following-removal-of-invasive-rats-and-pigs/",
-      "source": "Good News Network",
-      "published": "2026-10-22T08:00:00Z",
-      "category": "Environment",
-      "added": "2026-10-22T19:55:00Z",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Credit-Island-Conservation-Cozette-Romero.jpg"
-    },
-    {
-      "headline": "Indonesia Halts Giant Rice-Estate Project, Sparing Around 4 Million Acres of Forest and Peatland",
-      "summary": "Indonesia says it will no longer clear rainforest and peatland in Kalimantan and South Papua for rice and sugarcane, after reaching rice self-sufficiency about three years early. Future farming will go on already-degraded land instead.",
-      "narrative": "Indonesia has stepped back from a plan that had been described as the world's largest deforestation project, and roughly four million acres of forest, swamp and peatland may now be spared.\n\nThe scheme aimed to turn huge areas of Kalimantan on Borneo and South Papua on New Guinea into rice and sugarcane farmland. At a sustainability forum in Jakarta in early October, the president's special envoy for climate and energy, Hashim Djojohadikusumo, said about 4.4 million acres of forest earmarked for rice would stay untouched. The reason given is that Indonesia reached rice self-sufficiency around three years ahead of schedule, helped by incentives, better crop varieties and fertiliser subsidies.\n\nOfficials say future subsidised agriculture will be placed on degraded land, of which the country has more than 28 million acres. Since 2024, about 90,000 acres had already been converted, according to satellite analysis by the group Mighty Earth, so the decision comes before most of the damage was done.\n\nThe habitats at stake include orangutans, proboscis monkeys and clouded leopards, and the peatlands of South Papua store enormous amounts of carbon. Mighty Earth called the decision globally significant and says it will monitor how it is carried out. Some reporting is hedged about whether the project is paused or ended for good, but the stated policy is a clear change of direction.",
-      "url": "https://www.goodnewsnetwork.org/indonesia-calls-an-early-halt-to-worlds-largest-deforestation-project-saving-potentially-4-million-acres/",
-      "source": "Good News Network",
-      "published": "2026-10-22T08:00:00Z",
-      "category": "Environment",
-      "added": "2026-10-22T19:55:00Z",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/10/Land-clearned-in-South-Papua-for-rice-and-sugar-cultivation-credit-Yusuf-Wahil-Mighty-Earth-324x160.jpg"
     }
   ]
 }
