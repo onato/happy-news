@@ -1,6 +1,38 @@
 {
   "episodes": [
     {
+      "date": "2026-12-31",
+      "title": "Happy News \u2014 31 December 2026",
+      "runKey": "2026-12-31T21:50:00Z",
+      "published": "2026-12-31T21:45:00Z",
+      "duration": 287.0,
+      "bytes": 2297339,
+      "storyCount": 3,
+      "guid": "happy-news-2026-12-31",
+      "summary": "Three good things: Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-Year Analysis Shows; Private Landowners in South Africa's 'Flower Kingdom' Volunteer Their Properties to Conservation; Lost in the Woods, a Trail of Hot Dogs Brought a Woman's Beloved Dog Home",
+      "chapters": [
+        {
+          "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+          "headline": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-Year Analysis Shows",
+          "start": 8.54,
+          "duration": 109.1
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+          "headline": "Private Landowners in South Africa's 'Flower Kingdom' Volunteer Their Properties to Conservation",
+          "start": 117.64,
+          "duration": 97.16
+        },
+        {
+          "url": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+          "headline": "Lost in the Woods, a Trail of Hot Dogs Brought a Woman's Beloved Dog Home",
+          "start": 214.8,
+          "duration": 69.28
+        }
+      ],
+      "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-31/happy-news-2026-12-31.mp3"
+    },
+    {
       "date": "2026-12-30",
       "title": "Happy News \u2014 30 December 2026",
       "runKey": "2026-12-30T21:55:00Z",
@@ -769,5 +801,5 @@
       "url": "https://github.com/onato/happy-news/releases/download/audio-2026-12-01/happy-news-2026-12-01.mp3"
     }
   ],
-  "updated": "2026-12-30T21:56:34Z"
+  "updated": "2026-12-31T21:45:12Z"
 }

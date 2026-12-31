@@ -5,7 +5,7 @@
     <link>https://www.onato.com/happy-news/</link>
     <description>A short daily audio digest of genuinely good news, read aloud each morning. Collected and narrated automatically. Artwork: smile icon by Culai Lai from Noun Project (CC BY 3.0).</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:56:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:45:13 +0000</lastBuildDate>
     <generator>happy-news</generator>
     <atom:link href="https://www.onato.com/happy-news/podcast.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Happy News</itunes:author>
@@ -25,6 +25,18 @@
       <title>Happy News</title>
       <link>https://www.onato.com/happy-news/</link>
     </image>
+    <item>
+      <title>Happy News — 31 December 2026</title>
+      <description>Three good things: Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-Year Analysis Shows; Private Landowners in South Africa's 'Flower Kingdom' Volunteer Their Properties to Conservation; Lost in the Woods, a Trail of Hot Dogs Brought a Woman's Beloved Dog Home</description>
+      <itunes:summary>Three good things: Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-Year Analysis Shows; Private Landowners in South Africa's 'Flower Kingdom' Volunteer Their Properties to Conservation; Lost in the Woods, a Trail of Hot Dogs Brought a Woman's Beloved Dog Home</itunes:summary>
+      <link>https://www.onato.com/happy-news/</link>
+      <guid isPermaLink="false">happy-news-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 21:45:00 +0000</pubDate>
+      <enclosure url="https://github.com/onato/happy-news/releases/download/audio-2026-12-31/happy-news-2026-12-31.mp3" length="2297339" type="audio/mpeg" />
+      <itunes:duration>0:04:47</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Happy News — 30 December 2026</title>
       <description>Three good things: Taranaki Kiwi Trust Marks 25 Years With 105 Kiwi Moved and More Than 5,600 Predators Trapped in a Year; Brazil's Amazon and Cerrado Deforestation Fall to Lowest Levels on Record; Arabian Caracals Return to Northwest Saudi Arabia for the First Time Since the 1990s</description>
